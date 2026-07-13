@@ -1,0 +1,13 @@
+{
+  "total_sites": 1,
+  "elapsed_seconds": 6.57,
+  "sites": [
+    {
+      "domain": "quotes.toscrape.com",
+      "seed_url": "https://quotes.toscrape.com",
+      "pages_scraped": 5,
+      "pages_failed": 0,
+      "output_dir": "output/quotes.toscrape.com"
+    }
+  ]
+}

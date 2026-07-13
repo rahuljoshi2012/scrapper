@@ -1,0 +1,9 @@
+2026-07-13 16:40:58 [INFO] quotes.toscrape.com — === Starting crawl: https://quotes.toscrape.com ===
+2026-07-13 16:40:59 [INFO] quotes.toscrape.com — Crawl delay: 1.0 s
+2026-07-13 16:40:59 [INFO] quotes.toscrape.com — Scraping: https://quotes.toscrape.com
+2026-07-13 16:41:01 [INFO] quotes.toscrape.com — Scraping: https://quotes.toscrape.com/
+2026-07-13 16:41:01 [INFO] quotes.toscrape.com — Scraping: https://quotes.toscrape.com/login
+2026-07-13 16:41:02 [INFO] quotes.toscrape.com — Scraping: https://quotes.toscrape.com/author/Albert-Einstein
+2026-07-13 16:41:03 [INFO] quotes.toscrape.com — Scraping: https://quotes.toscrape.com/tag/change/page/1/
+2026-07-13 16:41:04 [INFO] quotes.toscrape.com — Saved combined JSON → output/quotes.toscrape.com/website_data.json
+2026-07-13 16:41:04 [INFO] quotes.toscrape.com — === Crawl complete: quotes.toscrape.com | scraped=5, failed=0 ===

@@ -1,0 +1,1197 @@
+{
+  "url": "https://www.paisabazaar.com/",
+  "title": null,
+  "meta": {
+    "description": null,
+    "keywords": null,
+    "author": null,
+    "robots": null,
+    "og": {},
+    "twitter": {}
+  },
+  "sections": [
+    {
+      "heading": "Main",
+      "level": "h1",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "div": "Internal Server Error.",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "India's best platform for Loans, Cards & Investments",
+      "level": "h1",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "pb_feature_text": "One Stop for all Financial Solutions",
+              "_type": "item"
+            },
+            {
+              "pb_feature_text": "Quick, easy & hassle free",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "To check your Offer , Enter OTP sent to 9XXXXXXXXX"
+        },
+        {
+          "type": "text",
+          "value": "Incorrect OTP"
+        },
+        {
+          "type": "text",
+          "value": "Incorrect Mobile Number"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "product_card": "Cashback Offer Personal Loan",
+              "product_card_inner": "Cashback Offer",
+              "product_badge": "Cashback Offer",
+              "product_name": "Personal Loan",
+              "_type": "item"
+            },
+            {
+              "product_card": "Free Lounge Credit Cards",
+              "product_card_inner": "Free Lounge",
+              "product_badge": "Free Lounge",
+              "product_name": "Credit Cards",
+              "_type": "item"
+            },
+            {
+              "product_card": "Cashback Offer Business Loan",
+              "product_card_inner": "Cashback Offer",
+              "product_badge": "Cashback Offer",
+              "product_name": "Business Loan",
+              "_type": "item"
+            },
+            {
+              "product_card": "Home Loan",
+              "product_name": "Home Loan",
+              "_type": "item"
+            },
+            {
+              "product_card": "Loan Against Property",
+              "product_name": "Loan Against Property",
+              "_type": "item"
+            },
+            {
+              "product_card": "100% Approval FD Credit Cards",
+              "product_card_inner": "100% Approval",
+              "product_badge": "100% Approval",
+              "product_name": "FD Credit Cards",
+              "_type": "item"
+            },
+            {
+              "product_card": "Instant Personal Loan",
+              "product_name": "Instant Personal Loan",
+              "_type": "item"
+            },
+            {
+              "product_card": "UPI Credit Card",
+              "product_name": "UPI Credit Card",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "product_card": "CIBIL Score Check",
+              "product_name": "CIBIL Score Check",
+              "_type": "item"
+            },
+            {
+              "product_card": "Credit Health Pro",
+              "product_name": "Credit Health Pro",
+              "_type": "item"
+            },
+            {
+              "product_card": "Video Credit Report",
+              "product_name": "Video Credit Report",
+              "_type": "item"
+            },
+            {
+              "product_card": "PB Money",
+              "product_name": "PB Money",
+              "_type": "item"
+            },
+            {
+              "product_card": "Credit Card Bill",
+              "product_name": "Credit Card Bill",
+              "_type": "item"
+            },
+            {
+              "product_card": "FASTag Recharge",
+              "product_name": "FASTag Recharge",
+              "_type": "item"
+            },
+            {
+              "product_card": "Mobile Recharge",
+              "product_name": "Mobile Recharge",
+              "_type": "item"
+            },
+            {
+              "product_card": "Explore More",
+              "product_name": "Explore More",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "product_card": "Invest & Earn Bonds SEBI Regulated",
+              "product_card_inner": "Invest & Earn",
+              "product_badge": "Invest & Earn",
+              "product_name": "Bonds SEBI Regulated",
+              "span": "SEBI Regulated",
+              "_type": "item"
+            },
+            {
+              "product_card": "Newly Launched Fixed Deposits Earn upto 8.5%",
+              "product_card_inner": "Newly Launched",
+              "product_badge": "Newly Launched",
+              "product_name": "Fixed Deposits Earn upto 8.5%",
+              "span": "Earn upto 8.5%",
+              "_type": "item"
+            },
+            {
+              "product_card": "Tax Free Plans* Market Linked Plans",
+              "product_card_inner": "Tax Free Plans*",
+              "product_badge": "Tax Free Plans*",
+              "product_name": "Market Linked Plans",
+              "_type": "item"
+            },
+            {
+              "product_card": "National Pension Scheme",
+              "product_name": "National Pension Scheme",
+              "span": "Pension Scheme",
+              "_type": "item"
+            },
+            {
+              "product_card": "Upto 25% Discount Health Insurance",
+              "product_card_inner": "Upto 25% Discount",
+              "product_badge": "Upto 25% Discount",
+              "product_name": "Health Insurance",
+              "_type": "item"
+            },
+            {
+              "product_card": "Upto 15% Discount Term Life Insurance",
+              "product_card_inner": "Upto 15% Discount",
+              "product_badge": "Upto 15% Discount",
+              "product_name": "Term Life Insurance",
+              "_type": "item"
+            },
+            {
+              "product_card": "Lowest Price Car Insurance",
+              "product_card_inner": "Lowest Price",
+              "product_badge": "Lowest Price",
+              "product_name": "Car Insurance",
+              "_type": "item"
+            },
+            {
+              "product_card": "All Insurance Products",
+              "product_name": "All Insurance Products",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "product_card": "Upto 25% Discount Health Insurance",
+              "product_card_inner": "Upto 25% Discount",
+              "product_badge": "Upto 25% Discount",
+              "product_name": "Health Insurance",
+              "_type": "item"
+            },
+            {
+              "product_card": "Upto 15% Discount Term Life Insurance",
+              "product_card_inner": "Upto 15% Discount",
+              "product_badge": "Upto 15% Discount",
+              "product_name": "Term Life Insurance",
+              "_type": "item"
+            },
+            {
+              "product_card": "Lowest Price Car Insurance",
+              "product_card_inner": "Lowest Price",
+              "product_badge": "Lowest Price",
+              "product_name": "Car Insurance",
+              "_type": "item"
+            },
+            {
+              "product_card": "Retirement Plans",
+              "product_name": "Retirement Plans",
+              "_type": "item"
+            },
+            {
+              "product_card": "Two Wheeler Insurance",
+              "product_name": "Two Wheeler Insurance",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Please wait… we are processing your request"
+        }
+      ]
+    },
+    {
+      "heading": "Get the Paisabazaar App",
+      "level": "h2",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "span": "Get Credit Score worth ₹1200 absolutely FREE",
+              "b": "FREE",
+              "_type": "item"
+            },
+            {
+              "span": "Access to Exclusive Pre-Approved offers based on your profile",
+              "b": "Exclusive Pre-Approved",
+              "_type": "item"
+            },
+            {
+              "span": "Highest Chances of Approval every time you apply for a Loan & Credit Card",
+              "b": "Credit Card",
+              "_type": "item"
+            },
+            {
+              "span": "Get ASSURED REWARDS on every transaction",
+              "b": "ASSURED REWARDS",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "We are available on both"
+        },
+        {
+          "type": "text",
+          "value": "*Cash is an XpressCash program by RBL Bank"
+        }
+      ]
+    },
+    {
+      "heading": "Compare, Choose and Apply for personal credit products on Paisabazaar",
+      "level": "h3",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "col_sm_6",
+          "items": [
+            {
+              "pb_feature": "Wide Choice We have partnerships with large banks, NBFCs and fintech lenders who offer a wide choice of products on our platform",
+              "h3": "Wide Choice",
+              "p": "We have partnerships with large banks, NBFCs and fintech lenders who offer a wide choice of products on our platform",
+              "_type": "col_sm_6"
+            },
+            {
+              "pb_feature": "Easy Access to Credit Our algorithm-based technology provides access to multiple credit offers, ease of comparison and unbiased advice",
+              "h3": "Easy Access to Credit",
+              "p": "Our algorithm-based technology provides access to multiple credit offers, ease of comparison and unbiased advice",
+              "_type": "col_sm_6"
+            },
+            {
+              "pb_feature": "Safe & Secure Your data is completely safe with us. We are ISO/IEC 27001:2022 certified & have built industry-best controls to keep your information secure.",
+              "h3": "Safe & Secure",
+              "p": "Your data is completely safe with us. We are ISO/IEC 27001:2022 certified & have built industry-best controls to keep your information secure.",
+              "link_color": "ISO/IEC 27001:2022 certified",
+              "link_color_url": "https://www.bsigroup.com/en-GB/products-and-services/assessment-and-certification/validation-and-verification/client-directory-profile/PAISA_-0047619098-000",
+              "_type": "col_sm_6"
+            },
+            {
+              "pb_feature": "Customer First We have a dedicated and highly trained team of experts who work hard every day to help you take the best financial decisions",
+              "h3": "Customer First",
+              "p": "We have a dedicated and highly trained team of experts who work hard every day to help you take the best financial decisions",
+              "_type": "col_sm_6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Wide Choice",
+      "level": "h3",
+      "content": [
+        {
+          "type": "text",
+          "value": "We have partnerships with large banks, NBFCs and fintech lenders who offer a wide choice of products on our platform"
+        }
+      ]
+    },
+    {
+      "heading": "Easy Access to Credit",
+      "level": "h3",
+      "content": [
+        {
+          "type": "text",
+          "value": "Our algorithm-based technology provides access to multiple credit offers, ease of comparison and unbiased advice"
+        }
+      ]
+    },
+    {
+      "heading": "Safe & Secure",
+      "level": "h3",
+      "content": [
+        {
+          "type": "text",
+          "value": "Your data is completely safe with us. We are ISO/IEC 27001:2022 certified & have built industry-best controls to keep your information secure."
+        }
+      ]
+    },
+    {
+      "heading": "Customer First",
+      "level": "h3",
+      "content": [
+        {
+          "type": "text",
+          "value": "We have a dedicated and highly trained team of experts who work hard every day to help you take the best financial decisions"
+        }
+      ]
+    },
+    {
+      "heading": "Why Customers Choose Us",
+      "level": "h3",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "b": "30+ lenders",
+              "_type": "item"
+            },
+            {
+              "b": "Pre-Approved Loans",
+              "_type": "item"
+            },
+            {
+              "b": "Instant",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "embla__slide_video",
+          "items": [
+            {
+              "customer_video": "Harish Saini New Delhi",
+              "video_frame": "Harish Saini New Delhi",
+              "customer_name": "Harish Saini New Delhi",
+              "_type": "embla__slide_video"
+            },
+            {
+              "customer_video": "Varshney Gupta New Delhi",
+              "video_frame": "Varshney Gupta New Delhi",
+              "customer_name": "Varshney Gupta New Delhi",
+              "_type": "embla__slide_video"
+            },
+            {
+              "customer_video": "Dr. Brahmanand Dube Gurgaon",
+              "video_frame": "Dr. Brahmanand Dube Gurgaon",
+              "customer_name": "Dr. Brahmanand Dube Gurgaon",
+              "_type": "embla__slide_video"
+            },
+            {
+              "customer_video": "Mr. Pawan Agarwal Delhi",
+              "video_frame": "Mr. Pawan Agarwal Delhi",
+              "customer_name": "Mr. Pawan Agarwal Delhi",
+              "_type": "embla__slide_video"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What our customers say",
+      "level": "h3",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "embla__slide_testimonials",
+          "items": [
+            {
+              "testimonial_box": "Paying Credit Card Bills Is Easier Now! I had three different credit card bills due within 48 hours. Usually, this means logging into multiple banking apps and dealing with slow processing times. But last month, I tried Paisabazaar. The process was incredibly smooth; it fetched my details instantly and I cleared all three bills in under two minutes. And the best part is that I got cashback on every single payment. It felt great getting cashback just for paying my dues on time. Aarti Mittal 5-June-2026",
+              "testimonial_title": "Paying Credit Card Bills Is Easier Now!",
+              "testimonial_text": "I had three different credit card bills due within 48 hours. Usually, this means logging into multiple banking apps and dealing with slow processing times. But last month, I tried Paisabazaar. The process was incredibly smooth; it fetched my details instantly and I cleared all three bills in under two minutes. And the best part is that I got cashback on every single payment. It felt great getting cashback just for paying my dues on time.",
+              "customer_info_row": "Aarti Mittal 5-June-2026",
+              "customer_info": "Aarti Mittal 5-June-2026",
+              "div": "Aarti Mittal 5-June-2026",
+              "p": "Aarti Mittal",
+              "span": "5-June-2026",
+              "_type": "embla__slide_testimonials"
+            },
+            {
+              "testimonial_box": "It's a great app for utility bill payments. Earlier I used to use this app for just checking my credit score but now I also pay all my broadband, mobile, credit card and other utility bills from here. It is convenient too because I don't want fill my phone with unnecessary apps. I have used other recharge apps but this one wins the game as it processes payments smoothly without any delays or other issues. Cashback is another perk that I got when I recently paid my Airtel broadband bill using this app. And this cashback was not limited to just broadband bill payment, on every bill payment and mobile recharge I will receive the cashback in my Pb wallet, which I can use anytime in future in my next recharge or bill payment which means more savings for me. Aakash Raj 1-june-2026",
+              "testimonial_title": "It's a great app for utility bill payments.",
+              "testimonial_text": "Earlier I used to use this app for just checking my credit score but now I also pay all my broadband, mobile, credit card and other utility bills from here. It is convenient too because I don't want fill my phone with unnecessary apps. I have used other recharge apps but this one wins the game as it processes payments smoothly without any delays or other issues. Cashback is another perk that I got when I recently paid my Airtel broadband bill using this app. And this cashback was not limited to just broadband bill payment, on every bill payment and mobile recharge I will receive the cashback in my Pb wallet, which I can use anytime in future in my next recharge or bill payment which means more savings for me.",
+              "customer_info_row": "Aakash Raj 1-june-2026",
+              "customer_info": "Aakash Raj 1-june-2026",
+              "div": "Aakash Raj 1-june-2026",
+              "p": "Aakash Raj",
+              "span": "1-june-2026",
+              "_type": "embla__slide_testimonials"
+            },
+            {
+              "testimonial_box": "Best App for Bill Payments!!!! Paisabazaar app has made tracking and paying my utility bills absolutely easy. Instead of jumping between different apps, I can see all my dues at one place and pay them without facing any issues or hassles. At least in the last 2 months I have not faced any kind of issue regarding payments. Another plus about paying through this app is that I get cashback on every bill that I pay that can be redeemed in future, which is again a major win for me. The app is also secure, reliable...has a simple and clean interface and is easy for anyone to use. Rohan Sinha 23-May-2026",
+              "testimonial_title": "Best App for Bill Payments!!!!",
+              "testimonial_text": "Paisabazaar app has made tracking and paying my utility bills absolutely easy. Instead of jumping between different apps, I can see all my dues at one place and pay them without facing any issues or hassles. At least in the last 2 months I have not faced any kind of issue regarding payments. Another plus about paying through this app is that I get cashback on every bill that I pay that can be redeemed in future, which is again a major win for me. The app is also secure, reliable...has a simple and clean interface and is easy for anyone to use.",
+              "customer_info_row": "Rohan Sinha 23-May-2026",
+              "customer_info": "Rohan Sinha 23-May-2026",
+              "div": "Rohan Sinha 23-May-2026",
+              "p": "Rohan Sinha",
+              "span": "23-May-2026",
+              "_type": "embla__slide_testimonials"
+            },
+            {
+              "testimonial_box": "Useful App for Multi Mobile Recharges I usually handle mobile recharges for my parents and younger brother, so I end up doing multiple recharges every month. What I liked about this app is that I could quickly find the correct plans without spending time searching online or switching between different mobile network apps. Recently recharged two numbers in one sitting and both transactions went through smoothly. The cashback helped save a little money too. Overall, the experience was good and convenient. Anu Bhatt 12-May-2026",
+              "testimonial_title": "Useful App for Multi Mobile Recharges",
+              "testimonial_text": "I usually handle mobile recharges for my parents and younger brother, so I end up doing multiple recharges every month. What I liked about this app is that I could quickly find the correct plans without spending time searching online or switching between different mobile network apps. Recently recharged two numbers in one sitting and both transactions went through smoothly. The cashback helped save a little money too. Overall, the experience was good and convenient.",
+              "customer_info_row": "Anu Bhatt 12-May-2026",
+              "customer_info": "Anu Bhatt 12-May-2026",
+              "div": "Anu Bhatt 12-May-2026",
+              "p": "Anu Bhatt",
+              "span": "12-May-2026",
+              "_type": "embla__slide_testimonials"
+            },
+            {
+              "testimonial_box": "My Trust in Paisabazaar has Increased I would like to take a moment to share my sincere feedback regarding the support I received from your team. The executive who assisted me was extremely professional, polite, and knowledgeable. They patiently understood my concern, explained the process clearly, and guided me step by step toward the right solution. I truly appreciate the transparency, timely responses, and genuine effort shown to help me. Because of this positive experience, my trust in Paisabazaar has increased even more. Such dedicated employees are a real asset to your organization, and they reflect the strong customer-first values of your company. Thank you to the entire Paisabazaar team for delivering such excellent service. Please convey my special appreciation to the concerned employee for their outstanding support. Kindly convey my special thanks and appreciation to Mr. Evinish ji (Employee Code: EW34265) for their outstanding support. Thank you to the entire Paisabazaar team for such excellent service. Lalit Mavi 22nd Jan 2026",
+              "testimonial_title": "My Trust in Paisabazaar has Increased",
+              "testimonial_text": "I would like to take a moment to share my sincere feedback regarding the support I received from your team. The executive who assisted me was extremely professional, polite, and knowledgeable. They patiently understood my concern, explained the process clearly, and guided me step by step toward the right solution. I truly appreciate the transparency, timely responses, and genuine effort shown to help me. Because of this positive experience, my trust in Paisabazaar has increased even more. Such dedicated employees are a real asset to your organization, and they reflect the strong customer-first values of your company. Thank you to the entire Paisabazaar team for delivering such excellent service. Please convey my special appreciation to the concerned employee for their outstanding support. Kindly convey my special thanks and appreciation to Mr. Evinish ji (Employee Code: EW34265) for their outstanding support. Thank you to the entire Paisabazaar team for such excellent service.",
+              "customer_info_row": "Lalit Mavi 22nd Jan 2026",
+              "customer_info": "Lalit Mavi 22nd Jan 2026",
+              "div": "Lalit Mavi 22nd Jan 2026",
+              "p": "Lalit Mavi",
+              "span": "22nd Jan 2026",
+              "_type": "embla__slide_testimonials"
+            },
+            {
+              "testimonial_box": "Best Advisor for Personal Loan I would like to share my feedback regarding my recent interaction with Mr. Vipin Singh (employee id EW12967) After discussing the financial matters with him, I felt very satisfied with his approach and professionalism. He explained everything clearly, handled the discussion patiently, and ensured that all concerns were addressed effectively. His communication skills, positive attitude, and dedication towards his responsibilities truly reflect his commitment to the organization. Overall, it was a very good experience interacting with him, and I believe his efforts and work ethic make him a deserving candidate for appraisal consideration. Once again I truly appreciate his effort and I am a very happy customer after interaction. Thank you for your time and support. Amitesh Anand 20th Jan 2026",
+              "testimonial_title": "Best Advisor for Personal Loan",
+              "testimonial_text": "I would like to share my feedback regarding my recent interaction with Mr. Vipin Singh (employee id EW12967) After discussing the financial matters with him, I felt very satisfied with his approach and professionalism. He explained everything clearly, handled the discussion patiently, and ensured that all concerns were addressed effectively. His communication skills, positive attitude, and dedication towards his responsibilities truly reflect his commitment to the organization. Overall, it was a very good experience interacting with him, and I believe his efforts and work ethic make him a deserving candidate for appraisal consideration. Once again I truly appreciate his effort and I am a very happy customer after interaction. Thank you for your time and support.",
+              "customer_info_row": "Amitesh Anand 20th Jan 2026",
+              "customer_info": "Amitesh Anand 20th Jan 2026",
+              "div": "Amitesh Anand 20th Jan 2026",
+              "p": "Amitesh Anand",
+              "span": "20th Jan 2026",
+              "_type": "embla__slide_testimonials"
+            },
+            {
+              "testimonial_box": "Hassle-free Business Loan I would like to take a moment to sincerely appreciate Rohit Kumar's (EW25946) continuous support and clear communication. Your timely responses, cooperation, and willingness to help have made a significant difference and contributed greatly to smooth coordination and successful outcomes. Your professionalism and positive approach are truly commendable, and it has been a pleasure working with you. Thank you for your dedication and for maintaining such effective communication throughout. Looking forward to continued collaboration. MD Gausar Alam 18th Jan 2026",
+              "testimonial_title": "Hassle-free Business Loan",
+              "testimonial_text": "I would like to take a moment to sincerely appreciate Rohit Kumar's (EW25946) continuous support and clear communication. Your timely responses, cooperation, and willingness to help have made a significant difference and contributed greatly to smooth coordination and successful outcomes. Your professionalism and positive approach are truly commendable, and it has been a pleasure working with you. Thank you for your dedication and for maintaining such effective communication throughout. Looking forward to continued collaboration.",
+              "customer_info_row": "MD Gausar Alam 18th Jan 2026",
+              "customer_info": "MD Gausar Alam 18th Jan 2026",
+              "div": "MD Gausar Alam 18th Jan 2026",
+              "p": "MD Gausar Alam",
+              "span": "18th Jan 2026",
+              "_type": "embla__slide_testimonials"
+            },
+            {
+              "testimonial_box": "Best Place for Taking Loans I contacted customer care with a few queries, and I am very satisfied with the support I received. The representative was polite, patient, and explained everything clearly. My questions were resolved properly, and the overall experience was smooth and helpful. Thank you for the excellent customer service Kokil Barnwal 17th Jan 2026",
+              "testimonial_title": "Best Place for Taking Loans",
+              "testimonial_text": "I contacted customer care with a few queries, and I am very satisfied with the support I received. The representative was polite, patient, and explained everything clearly. My questions were resolved properly, and the overall experience was smooth and helpful. Thank you for the excellent customer service",
+              "customer_info_row": "Kokil Barnwal 17th Jan 2026",
+              "customer_info": "Kokil Barnwal 17th Jan 2026",
+              "div": "Kokil Barnwal 17th Jan 2026",
+              "p": "Kokil Barnwal",
+              "span": "17th Jan 2026",
+              "_type": "embla__slide_testimonials"
+            },
+            {
+              "testimonial_box": "Excellent Support for CIBIL Report I would like to express my sincere appreciation to Mr. Vasu and the other representatives who assisted me today in downloading my CIBIL report. I had been facing challenges with this issue for the past two days, despite multiple attempts. However, Mr. Vasu and the supporting team were extremely patient, knowledgeable, and efficient, and they resolved the issue within just a few minutes. Their clarity of explanation and prompt assistance made the entire process smooth and hassle-free. Thank you for the excellent support and customer service. Such professionalism and dedication truly reflect the quality of service provided by Paisabazaar. Once again, my sincere thanks to Mr. Vasu and the team. Sindhu Gowda 16th Jan 2026",
+              "testimonial_title": "Excellent Support for CIBIL Report",
+              "testimonial_text": "I would like to express my sincere appreciation to Mr. Vasu and the other representatives who assisted me today in downloading my CIBIL report. I had been facing challenges with this issue for the past two days, despite multiple attempts. However, Mr. Vasu and the supporting team were extremely patient, knowledgeable, and efficient, and they resolved the issue within just a few minutes. Their clarity of explanation and prompt assistance made the entire process smooth and hassle-free. Thank you for the excellent support and customer service. Such professionalism and dedication truly reflect the quality of service provided by Paisabazaar. Once again, my sincere thanks to Mr. Vasu and the team.",
+              "customer_info_row": "Sindhu Gowda 16th Jan 2026",
+              "customer_info": "Sindhu Gowda 16th Jan 2026",
+              "div": "Sindhu Gowda 16th Jan 2026",
+              "p": "Sindhu Gowda",
+              "span": "16th Jan 2026",
+              "_type": "embla__slide_testimonials"
+            },
+            {
+              "testimonial_box": "Perfect for Loan Solutions Recently I had a conversation with Mr. Harsh ji. Thanks Mr. Harsh ji for providing a better solution in a very short period of time with very nice behaviour. Thank You very much. Amit Chahal 15th Jan 2026",
+              "testimonial_title": "Perfect for Loan Solutions",
+              "testimonial_text": "Recently I had a conversation with Mr. Harsh ji. Thanks Mr. Harsh ji for providing a better solution in a very short period of time with very nice behaviour. Thank You very much.",
+              "customer_info_row": "Amit Chahal 15th Jan 2026",
+              "customer_info": "Amit Chahal 15th Jan 2026",
+              "div": "Amit Chahal 15th Jan 2026",
+              "p": "Amit Chahal",
+              "span": "15th Jan 2026",
+              "_type": "embla__slide_testimonials"
+            },
+            {
+              "testimonial_box": "Stress-free Laon Borrowing Process There was a complication with my KYC verification. Paisabazaar’s Shazeb handled it swiftly and professionally. He ensured that I received regular updates, explained the resolution steps clearly, and most importantly, resolved the issue quickly. His prompt assistance and communication made the entire experience smooth and stress-free. Thanks to his efforts, the loan process was completed without further delays. Abhishek Thakura 14th Jan 2026",
+              "testimonial_title": "Stress-free Laon Borrowing Process",
+              "testimonial_text": "There was a complication with my KYC verification. Paisabazaar’s Shazeb handled it swiftly and professionally. He ensured that I received regular updates, explained the resolution steps clearly, and most importantly, resolved the issue quickly. His prompt assistance and communication made the entire experience smooth and stress-free. Thanks to his efforts, the loan process was completed without further delays.",
+              "customer_info_row": "Abhishek Thakura 14th Jan 2026",
+              "customer_info": "Abhishek Thakura 14th Jan 2026",
+              "div": "Abhishek Thakura 14th Jan 2026",
+              "p": "Abhishek Thakura",
+              "span": "14th Jan 2026",
+              "_type": "embla__slide_testimonials"
+            },
+            {
+              "testimonial_box": "Best Support for Loan Approval After facing multiple rejections from several banks, I was beginning to lose hope. However, Seema from Paisabazaar went above and beyond to guide me through the process, understand my situation, and ensure that my loan application was successfully approved. Her professionalism, patience, and dedication truly made the difference. Abdul Shaikh 13th Jan 2026",
+              "testimonial_title": "Best Support for Loan Approval",
+              "testimonial_text": "After facing multiple rejections from several banks, I was beginning to lose hope. However, Seema from Paisabazaar went above and beyond to guide me through the process, understand my situation, and ensure that my loan application was successfully approved. Her professionalism, patience, and dedication truly made the difference.",
+              "customer_info_row": "Abdul Shaikh 13th Jan 2026",
+              "customer_info": "Abdul Shaikh 13th Jan 2026",
+              "div": "Abdul Shaikh 13th Jan 2026",
+              "p": "Abdul Shaikh",
+              "span": "13th Jan 2026",
+              "_type": "embla__slide_testimonials"
+            },
+            {
+              "testimonial_box": "Got Hassle-free Loan Here I had the opportunity to interact with Ms. Yashi Saxena from Paisabazaar while applying for a loan. I am extremely satisfied with her guidance, support, and professionalism throughout the process. She explained each step very clearly, helped me understand the details, and ensured that the process went smoothly. Her assistance made my loan journey hassle-free. Jitendra Waskel 11th Jan 2026",
+              "testimonial_title": "Got Hassle-free Loan Here",
+              "testimonial_text": "I had the opportunity to interact with Ms. Yashi Saxena from Paisabazaar while applying for a loan. I am extremely satisfied with her guidance, support, and professionalism throughout the process. She explained each step very clearly, helped me understand the details, and ensured that the process went smoothly. Her assistance made my loan journey hassle-free.",
+              "customer_info_row": "Jitendra Waskel 11th Jan 2026",
+              "customer_info": "Jitendra Waskel 11th Jan 2026",
+              "div": "Jitendra Waskel 11th Jan 2026",
+              "p": "Jitendra Waskel",
+              "span": "11th Jan 2026",
+              "_type": "embla__slide_testimonials"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Paying Credit Card Bills Is Easier Now!",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "I had three different credit card bills due within 48 hours. Usually, this means logging into multiple banking apps and dealing with slow processing times. But last month, I tried Paisabazaar. The process was incredibly smooth; it fetched my details instantly and I cleared all three bills in under two minutes. And the best part is that I got cashback on every single payment. It felt great getting cashback just for paying my dues on time."
+        },
+        {
+          "type": "text",
+          "value": "Aarti Mittal"
+        }
+      ]
+    },
+    {
+      "heading": "It's a great app for utility bill payments.",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Earlier I used to use this app for just checking my credit score but now I also pay all my broadband, mobile, credit card and other utility bills from here. It is convenient too because I don't want fill my phone with unnecessary apps. I have used other recharge apps but this one wins the game as it processes payments smoothly without any delays or other issues. Cashback is another perk that I got when I recently paid my Airtel broadband bill using this app. And this cashback was not limited to just broadband bill payment, on every bill payment and mobile recharge I will receive the cashback in my Pb wallet, which I can use anytime in future in my next recharge or bill payment which means more savings for me."
+        },
+        {
+          "type": "text",
+          "value": "Aakash Raj"
+        }
+      ]
+    },
+    {
+      "heading": "Best App for Bill Payments!!!!",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Paisabazaar app has made tracking and paying my utility bills absolutely easy. Instead of jumping between different apps, I can see all my dues at one place and pay them without facing any issues or hassles. At least in the last 2 months I have not faced any kind of issue regarding payments. Another plus about paying through this app is that I get cashback on every bill that I pay that can be redeemed in future, which is again a major win for me. The app is also secure, reliable...has a simple and clean interface and is easy for anyone to use."
+        },
+        {
+          "type": "text",
+          "value": "Rohan Sinha"
+        }
+      ]
+    },
+    {
+      "heading": "Useful App for Multi Mobile Recharges",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "I usually handle mobile recharges for my parents and younger brother, so I end up doing multiple recharges every month. What I liked about this app is that I could quickly find the correct plans without spending time searching online or switching between different mobile network apps. Recently recharged two numbers in one sitting and both transactions went through smoothly. The cashback helped save a little money too. Overall, the experience was good and convenient."
+        },
+        {
+          "type": "text",
+          "value": "Anu Bhatt"
+        }
+      ]
+    },
+    {
+      "heading": "My Trust in Paisabazaar has Increased",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "I would like to take a moment to share my sincere feedback regarding the support I received from your team. The executive who assisted me was extremely professional, polite, and knowledgeable. They patiently understood my concern, explained the process clearly, and guided me step by step toward the right solution. I truly appreciate the transparency, timely responses, and genuine effort shown to help me. Because of this positive experience, my trust in Paisabazaar has increased even more. Such dedicated employees are a real asset to your organization, and they reflect the strong customer-first values of your company. Thank you to the entire Paisabazaar team for delivering such excellent service. Please convey my special appreciation to the concerned employee for their outstanding support. Kindly convey my special thanks and appreciation to Mr. Evinish ji (Employee Code: EW34265) for their outstanding support. Thank you to the entire Paisabazaar team for such excellent service."
+        },
+        {
+          "type": "text",
+          "value": "Lalit Mavi"
+        }
+      ]
+    },
+    {
+      "heading": "Best Advisor for Personal Loan",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "I would like to share my feedback regarding my recent interaction with Mr. Vipin Singh (employee id EW12967) After discussing the financial matters with him, I felt very satisfied with his approach and professionalism. He explained everything clearly, handled the discussion patiently, and ensured that all concerns were addressed effectively. His communication skills, positive attitude, and dedication towards his responsibilities truly reflect his commitment to the organization. Overall, it was a very good experience interacting with him, and I believe his efforts and work ethic make him a deserving candidate for appraisal consideration. Once again I truly appreciate his effort and I am a very happy customer after interaction. Thank you for your time and support."
+        },
+        {
+          "type": "text",
+          "value": "Amitesh Anand"
+        }
+      ]
+    },
+    {
+      "heading": "Hassle-free Business Loan",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "I would like to take a moment to sincerely appreciate Rohit Kumar's (EW25946) continuous support and clear communication. Your timely responses, cooperation, and willingness to help have made a significant difference and contributed greatly to smooth coordination and successful outcomes. Your professionalism and positive approach are truly commendable, and it has been a pleasure working with you. Thank you for your dedication and for maintaining such effective communication throughout. Looking forward to continued collaboration."
+        },
+        {
+          "type": "text",
+          "value": "MD Gausar Alam"
+        }
+      ]
+    },
+    {
+      "heading": "Best Place for Taking Loans",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "I contacted customer care with a few queries, and I am very satisfied with the support I received. The representative was polite, patient, and explained everything clearly. My questions were resolved properly, and the overall experience was smooth and helpful. Thank you for the excellent customer service"
+        },
+        {
+          "type": "text",
+          "value": "Kokil Barnwal"
+        }
+      ]
+    },
+    {
+      "heading": "Excellent Support for CIBIL Report",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "I would like to express my sincere appreciation to Mr. Vasu and the other representatives who assisted me today in downloading my CIBIL report. I had been facing challenges with this issue for the past two days, despite multiple attempts. However, Mr. Vasu and the supporting team were extremely patient, knowledgeable, and efficient, and they resolved the issue within just a few minutes. Their clarity of explanation and prompt assistance made the entire process smooth and hassle-free. Thank you for the excellent support and customer service. Such professionalism and dedication truly reflect the quality of service provided by Paisabazaar. Once again, my sincere thanks to Mr. Vasu and the team."
+        },
+        {
+          "type": "text",
+          "value": "Sindhu Gowda"
+        }
+      ]
+    },
+    {
+      "heading": "Perfect for Loan Solutions",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Recently I had a conversation with Mr. Harsh ji. Thanks Mr. Harsh ji for providing a better solution in a very short period of time with very nice behaviour. Thank You very much."
+        },
+        {
+          "type": "text",
+          "value": "Amit Chahal"
+        }
+      ]
+    },
+    {
+      "heading": "Stress-free Laon Borrowing Process",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "There was a complication with my KYC verification. Paisabazaar’s Shazeb handled it swiftly and professionally. He ensured that I received regular updates, explained the resolution steps clearly, and most importantly, resolved the issue quickly. His prompt assistance and communication made the entire experience smooth and stress-free. Thanks to his efforts, the loan process was completed without further delays."
+        },
+        {
+          "type": "text",
+          "value": "Abhishek Thakura"
+        }
+      ]
+    },
+    {
+      "heading": "Best Support for Loan Approval",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "After facing multiple rejections from several banks, I was beginning to lose hope. However, Seema from Paisabazaar went above and beyond to guide me through the process, understand my situation, and ensure that my loan application was successfully approved. Her professionalism, patience, and dedication truly made the difference."
+        },
+        {
+          "type": "text",
+          "value": "Abdul Shaikh"
+        }
+      ]
+    },
+    {
+      "heading": "Got Hassle-free Loan Here",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "I had the opportunity to interact with Ms. Yashi Saxena from Paisabazaar while applying for a loan. I am extremely satisfied with her guidance, support, and professionalism throughout the process. She explained each step very clearly, helped me understand the details, and ensured that the process went smoothly. Her assistance made my loan journey hassle-free."
+        },
+        {
+          "type": "text",
+          "value": "Jitendra Waskel"
+        }
+      ]
+    },
+    {
+      "heading": "Plan Smart with Calculators",
+      "level": "h3",
+      "content": [
+        {
+          "type": "text",
+          "value": "Explore our easy-to-use Loan Eligibility, EMI and Investment Calculators. Easily check eligibility, calculate EMIs & returns for planning and making smarter financial decisions. Choose a calculator to get started:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "calculator_links",
+          "items": [
+            {
+              "calculator_links_head": "Loan EMI Calculators",
+              "h4": "Loan EMI Calculators",
+              "ul": "Personal Loan EMI Calculator Business Loan EMI Calculator Home Loan EMI Calculator Mudra Loan EMI Calculator",
+              "li": "Personal Loan EMI Calculator",
+              "a": "Personal Loan EMI Calculator",
+              "a_url": "https://www.paisabazaar.com/business-loan/mudra-loan-emi-calculator/?utm_source=organic&utm_medium=HomeCalc&utm_campaign=seo_homepage&utm_content=homepage",
+              "_type": "calculator_links"
+            },
+            {
+              "calculator_links_head": "Loan Eligibility Calculators",
+              "h4": "Loan Eligibility Calculators",
+              "ul": "Personal Loan Eligibility Calculator Home Loan Eligibility Calculator Personal Loan Prepayment Calculator Home Loan Prepayment Calculator",
+              "li": "Personal Loan Eligibility Calculator",
+              "a": "Personal Loan Eligibility Calculator",
+              "a_url": "https://www.paisabazaar.com/home-loan/prepayment-calculator/?utm_source=organic&utm_medium=HomeCalc&utm_campaign=seo_homepage&utm_content=homepage",
+              "_type": "calculator_links"
+            },
+            {
+              "calculator_links_head": "Investment Calculators",
+              "h4": "Investment Calculators",
+              "ul": "Fixed Deposit Calculator Post Office FD Calculator Daily SIP Calculator SIP Calculator",
+              "li": "Post Office FD Calculator",
+              "a": "Post Office FD Calculator",
+              "a_url": "https://www.paisabazaar.com/sip-calculator/?utm_source=organic&utm_medium=HomeCalc&utm_campaign=seo_homepage&utm_content=homepage",
+              "_type": "calculator_links"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Loan EMI Calculators",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "a": "Personal Loan EMI Calculator",
+              "a_url": "https://www.paisabazaar.com/personal-loan-emi-calculator/?utm_source=organic&utm_medium=HomeCalc&utm_campaign=seo_homepage&utm_content=homepage",
+              "_type": "item"
+            },
+            {
+              "a": "Business Loan EMI Calculator",
+              "a_url": "https://www.paisabazaar.com/business-loan/emi-calculator/?utm_source=organic&utm_medium=HomeCalc&utm_campaign=seo_homepage&utm_content=homepage",
+              "_type": "item"
+            },
+            {
+              "a": "Home Loan EMI Calculator",
+              "a_url": "https://www.paisabazaar.com/home-loan-emi-calculator/?utm_source=organic&utm_medium=HomeCalc&utm_campaign=seo_homepage&utm_content=homepage",
+              "_type": "item"
+            },
+            {
+              "a": "Mudra Loan EMI Calculator",
+              "a_url": "https://www.paisabazaar.com/business-loan/mudra-loan-emi-calculator/?utm_source=organic&utm_medium=HomeCalc&utm_campaign=seo_homepage&utm_content=homepage",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Loan Eligibility Calculators",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "a": "Personal Loan Eligibility Calculator",
+              "a_url": "https://www.paisabazaar.com/personal-loan/eligibility-calculator/?utm_source=organic&utm_medium=HomeCalc&utm_campaign=seo_homepage&utm_content=homepage",
+              "_type": "item"
+            },
+            {
+              "a": "Home Loan Eligibility Calculator",
+              "a_url": "https://www.paisabazaar.com/home-loan/home-loan-eligibility-calculator/?utm_source=organic&utm_medium=HomeCalc&utm_campaign=seo_homepage&utm_content=homepage",
+              "_type": "item"
+            },
+            {
+              "a": "Personal Loan Prepayment Calculator",
+              "a_url": "https://www.paisabazaar.com/personal-loan/prepayment-calculator/?utm_source=organic&utm_medium=HomeCalc&utm_campaign=seo_homepage&utm_content=homepage",
+              "_type": "item"
+            },
+            {
+              "a": "Home Loan Prepayment Calculator",
+              "a_url": "https://www.paisabazaar.com/home-loan/prepayment-calculator/?utm_source=organic&utm_medium=HomeCalc&utm_campaign=seo_homepage&utm_content=homepage",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Investment Calculators",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "a": "Fixed Deposit Calculator",
+              "a_url": "https://www.paisabazaar.com/fd-fixed-deposit-calculator/?utm_source=organic&utm_medium=HomeCalc&utm_campaign=seo_homepage&utm_content=homepage",
+              "_type": "item"
+            },
+            {
+              "a": "Post Office FD Calculator",
+              "a_url": "https://www.paisabazaar.com/fixed-deposit/post-office-fd-calculator/?utm_source=organic&utm_medium=HomeCalc&utm_campaign=seo_homepage&utm_content=homepage",
+              "_type": "item"
+            },
+            {
+              "a": "Daily SIP Calculator",
+              "a_url": "https://www.paisabazaar.com/daily-sip-calculator/?utm_source=organic&utm_medium=HomeCalc&utm_campaign=seo_homepage&utm_content=homepage",
+              "_type": "item"
+            },
+            {
+              "a": "SIP Calculator",
+              "a_url": "https://www.paisabazaar.com/sip-calculator/?utm_source=organic&utm_medium=HomeCalc&utm_campaign=seo_homepage&utm_content=homepage",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "About Us",
+      "level": "h3",
+      "content": [
+        {
+          "type": "text",
+          "value": "How we are building a strong Paisabazaar Brand"
+        }
+      ]
+    },
+    {
+      "heading": "Work with Us",
+      "level": "h3",
+      "content": [
+        {
+          "type": "text",
+          "value": "Want to Join Team Paisabazaar?"
+        }
+      ]
+    },
+    {
+      "heading": "Our partners from across the industry",
+      "level": "h3",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "_L",
+          "items": [
+            {
+              "db": "Unsecured Loans",
+              "_type": "_L"
+            },
+            {
+              "db": "Credit Card",
+              "_type": "_L"
+            },
+            {
+              "db": "Home Loan",
+              "_type": "_L"
+            },
+            {
+              "db": "Credit Bureau",
+              "_type": "_L"
+            },
+            {
+              "db": "Credit Improvement",
+              "_type": "_L"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "alt": "Paisabazaar",
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/plain-white-screen.png"
+    },
+    {
+      "alt": "percentageIcon",
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/percentageIcon.svg"
+    },
+    {
+      "alt": "clockIcon",
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/clockIcon.svg"
+    },
+    {
+      "alt": null,
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/webBureauAcquisitionBanner.png?version=9"
+    },
+    {
+      "alt": null,
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/mwebBureauAcquisitionBanner.png?version=9"
+    },
+    {
+      "alt": null,
+      "src": "https://static.paisabazaar.com/media/icons/products/personalLoanTile.png"
+    },
+    {
+      "alt": null,
+      "src": "https://static.paisabazaar.com/media/icons/products/creditCardTile.png?version=3"
+    },
+    {
+      "alt": "NPS",
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/CCFD_icon.png"
+    },
+    {
+      "alt": null,
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/bharatConnect.svg"
+    },
+    {
+      "alt": null,
+      "src": "https://static.paisabazaar.com/media/icons/products/creditScoreTileFree.png?v=1"
+    },
+    {
+      "alt": null,
+      "src": "https://static.paisabazaar.com/media/icons/products/mobileRecharge.svg"
+    },
+    {
+      "alt": null,
+      "src": "https://static.paisabazaar.com/media/icons/products/bondsTile.svg"
+    },
+    {
+      "alt": "NPS",
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/nationalPensionSchemeTile.png"
+    },
+    {
+      "alt": null,
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/modal_close.svg"
+    },
+    {
+      "alt": "loader",
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/dot_loader.gif"
+    },
+    {
+      "alt": "warning icon",
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/toast-warning.png"
+    },
+    {
+      "alt": null,
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/get_app_icon1.png"
+    },
+    {
+      "alt": null,
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/get_app_icon2.png"
+    },
+    {
+      "alt": null,
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/get_app_icon3.png"
+    },
+    {
+      "alt": null,
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/get_app_icon4.png"
+    },
+    {
+      "alt": "scan",
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/pb_qr_code.png"
+    },
+    {
+      "alt": "scan",
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/gp.svg"
+    },
+    {
+      "alt": "scan",
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/as.svg"
+    },
+    {
+      "alt": "scan",
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/gp.svg"
+    },
+    {
+      "alt": "scan",
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/as.svg"
+    },
+    {
+      "alt": null,
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/mobile-app-img.png?version=1"
+    },
+    {
+      "alt": "paisasave-card",
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/paisasave-card.png"
+    },
+    {
+      "alt": "paisasave-card",
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/paisasave-card-mob.png"
+    },
+    {
+      "alt": "duet-card",
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/duet-card.svg"
+    },
+    {
+      "alt": "duet-card",
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/duet-card-mob.svg"
+    },
+    {
+      "alt": "credible",
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/credible.svg"
+    },
+    {
+      "alt": "trustworthy",
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/trustworthy.svg"
+    },
+    {
+      "alt": "secure",
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/secure.svg"
+    },
+    {
+      "alt": "helpful",
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/helpful.svg"
+    },
+    {
+      "alt": "Video thumbnail",
+      "src": "https://img.youtube.com/vi/HDL5PVUqeLo/hqdefault.jpg"
+    },
+    {
+      "alt": "Video thumbnail",
+      "src": "https://img.youtube.com/vi/wziTkcWh4cU/hqdefault.jpg"
+    },
+    {
+      "alt": "Video thumbnail",
+      "src": "https://img.youtube.com/vi/pp6U2pb7xyI/hqdefault.jpg"
+    },
+    {
+      "alt": "Video thumbnail",
+      "src": "https://img.youtube.com/vi/efmPEg3xI6Y/hqdefault.jpg"
+    },
+    {
+      "alt": null,
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/review-user.svg"
+    },
+    {
+      "alt": null,
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/review-user.svg"
+    },
+    {
+      "alt": null,
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/review-user.svg"
+    },
+    {
+      "alt": null,
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/review-user.svg"
+    },
+    {
+      "alt": null,
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/review-user.svg"
+    },
+    {
+      "alt": null,
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/review-user.svg"
+    },
+    {
+      "alt": null,
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/review-user.svg"
+    },
+    {
+      "alt": null,
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/review-user.svg"
+    },
+    {
+      "alt": null,
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/review-user.svg"
+    },
+    {
+      "alt": null,
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/review-user.svg"
+    },
+    {
+      "alt": null,
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/review-user.svg"
+    },
+    {
+      "alt": null,
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/review-user.svg"
+    },
+    {
+      "alt": null,
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/review-user.svg"
+    },
+    {
+      "alt": null,
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/calculator_icon2.svg"
+    },
+    {
+      "alt": null,
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/calculator_icon3.svg"
+    },
+    {
+      "alt": null,
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/calculator_icon1.svg"
+    },
+    {
+      "alt": "about_us_Illustration",
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/about_us_Illustration.svg"
+    },
+    {
+      "alt": "work_with_us_illustration",
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/work_with_us_illustration.svg"
+    },
+    {
+      "alt": "arrow-upwards",
+      "src": "https://www.paisabazaar.com/PBHP/assets/images/arrow-upwards.svg"
+    }
+  ],
+  "tables": [],
+  "structured_data": [],
+  "canonical_url": null
+}

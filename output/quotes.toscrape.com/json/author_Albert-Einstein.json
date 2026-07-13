@@ -1,0 +1,53 @@
+{
+  "url": "http://quotes.toscrape.com/author/Albert-Einstein/",
+  "title": "Quotes to Scrape",
+  "meta": {
+    "description": null,
+    "keywords": null,
+    "author": null,
+    "robots": null,
+    "viewport": null,
+    "og": {},
+    "twitter": {}
+  },
+  "headings": [
+    {
+      "level": "h1",
+      "text": "Quotes to Scrape"
+    },
+    {
+      "level": "h3",
+      "text": "Albert Einstein"
+    }
+  ],
+  "paragraphs": [
+    "Login",
+    "Born: March 14, 1879 in Ulm, Germany",
+    "Description:",
+    "Quotes by: GoodReads.com",
+    "Made with ❤ by Zyte"
+  ],
+  "links": [
+    {
+      "text": "Quotes to Scrape",
+      "href": "http://quotes.toscrape.com/"
+    },
+    {
+      "text": "Login",
+      "href": "http://quotes.toscrape.com/login"
+    },
+    {
+      "text": "GoodReads.com",
+      "href": "https://www.goodreads.com/quotes"
+    },
+    {
+      "text": "Zyte",
+      "href": "https://www.zyte.com"
+    }
+  ],
+  "images": [],
+  "tables": [],
+  "lists": [],
+  "structured_data": [],
+  "canonical_url": null
+}

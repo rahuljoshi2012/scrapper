@@ -1,0 +1,115 @@
+{
+  "url": "https://quotes.toscrape.com/tag/change/page/1/",
+  "title": "Quotes to Scrape",
+  "meta": {
+    "description": null,
+    "keywords": null,
+    "author": null,
+    "robots": null,
+    "viewport": null,
+    "og": {},
+    "twitter": {}
+  },
+  "headings": [
+    {
+      "level": "h1",
+      "text": "Quotes to Scrape"
+    },
+    {
+      "level": "h2",
+      "text": "Top Ten tags"
+    },
+    {
+      "level": "h3",
+      "text": "Viewing tag: change"
+    }
+  ],
+  "paragraphs": [
+    "Login",
+    "Quotes by: GoodReads.com",
+    "Made with ❤ by Zyte"
+  ],
+  "links": [
+    {
+      "text": "Quotes to Scrape",
+      "href": "https://quotes.toscrape.com/"
+    },
+    {
+      "text": "Login",
+      "href": "https://quotes.toscrape.com/login"
+    },
+    {
+      "text": "change",
+      "href": "https://quotes.toscrape.com/tag/change/page/1/"
+    },
+    {
+      "text": "(about)",
+      "href": "https://quotes.toscrape.com/author/Albert-Einstein"
+    },
+    {
+      "text": "deep-thoughts",
+      "href": "https://quotes.toscrape.com/tag/deep-thoughts/page/1/"
+    },
+    {
+      "text": "thinking",
+      "href": "https://quotes.toscrape.com/tag/thinking/page/1/"
+    },
+    {
+      "text": "world",
+      "href": "https://quotes.toscrape.com/tag/world/page/1/"
+    },
+    {
+      "text": "love",
+      "href": "https://quotes.toscrape.com/tag/love/"
+    },
+    {
+      "text": "inspirational",
+      "href": "https://quotes.toscrape.com/tag/inspirational/"
+    },
+    {
+      "text": "life",
+      "href": "https://quotes.toscrape.com/tag/life/"
+    },
+    {
+      "text": "humor",
+      "href": "https://quotes.toscrape.com/tag/humor/"
+    },
+    {
+      "text": "books",
+      "href": "https://quotes.toscrape.com/tag/books/"
+    },
+    {
+      "text": "reading",
+      "href": "https://quotes.toscrape.com/tag/reading/"
+    },
+    {
+      "text": "friendship",
+      "href": "https://quotes.toscrape.com/tag/friendship/"
+    },
+    {
+      "text": "friends",
+      "href": "https://quotes.toscrape.com/tag/friends/"
+    },
+    {
+      "text": "truth",
+      "href": "https://quotes.toscrape.com/tag/truth/"
+    },
+    {
+      "text": "simile",
+      "href": "https://quotes.toscrape.com/tag/simile/"
+    },
+    {
+      "text": "GoodReads.com",
+      "href": "https://www.goodreads.com/quotes"
+    },
+    {
+      "text": "Zyte",
+      "href": "https://www.zyte.com"
+    }
+  ],
+  "images": [],
+  "tables": [],
+  "lists": [],
+  "structured_data": [],
+  "canonical_url": null
+}

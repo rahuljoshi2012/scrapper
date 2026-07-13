@@ -1,0 +1,361 @@
+{
+  "url": "https://select.finology.in/broker/glossary",
+  "title": "Stock Market Glossary: Key Stock Market & Investment Terms Explained",
+  "meta": {
+    "description": "Explore a detailed glossary of stock market, financial, and investment terms with clear definitions designed to enhance your financial literacy.",
+    "keywords": "Financial terms, important financial terms, important financial definitions, Stock market term, financial glossary, financial terminology, basic financial terminology",
+    "author": null,
+    "robots": null,
+    "viewport": "width=device-width, initial-scale=1",
+    "og": {},
+    "twitter": {}
+  },
+  "headings": [
+    {
+      "level": "h1",
+      "text": "Stock Market Glossary"
+    },
+    {
+      "level": "h4",
+      "text": "2-in-1 Account:"
+    },
+    {
+      "level": "h4",
+      "text": "3-in-1 Account:"
+    },
+    {
+      "level": "h4",
+      "text": "After Market Order (AMO):"
+    },
+    {
+      "level": "h4",
+      "text": "Buy Today and Sell Tomorrow (BTST):"
+    },
+    {
+      "level": "h4",
+      "text": "CDSL TPIN:"
+    },
+    {
+      "level": "h4",
+      "text": "Clearing charges:"
+    },
+    {
+      "level": "h4",
+      "text": "Commodity:"
+    },
+    {
+      "level": "h4",
+      "text": "Demat Account:"
+    },
+    {
+      "level": "h4",
+      "text": "DPR based square-off:"
+    },
+    {
+      "level": "h4",
+      "text": "Equity:"
+    },
+    {
+      "level": "h4",
+      "text": "Exposure:"
+    },
+    {
+      "level": "h4",
+      "text": "Futures:"
+    },
+    {
+      "level": "h4",
+      "text": "Good Till Cancelled Order(GTC):"
+    },
+    {
+      "level": "h4",
+      "text": "Leg in trading:"
+    },
+    {
+      "level": "h4",
+      "text": "Limit order:"
+    },
+    {
+      "level": "h4",
+      "text": "Margin:"
+    },
+    {
+      "level": "h4",
+      "text": "Market order:"
+    },
+    {
+      "level": "h4",
+      "text": "Options:"
+    },
+    {
+      "level": "h4",
+      "text": "Securities Transaction Tax (STT):"
+    },
+    {
+      "level": "h4",
+      "text": "Sell Today Buy Tomorrow (STBT):"
+    },
+    {
+      "level": "h4",
+      "text": "Settlement:"
+    },
+    {
+      "level": "h4",
+      "text": "Stamp duty:"
+    },
+    {
+      "level": "h4",
+      "text": "Trading Account:"
+    },
+    {
+      "level": "h4",
+      "text": "Trading Platform:"
+    },
+    {
+      "level": "h5",
+      "text": "Finology"
+    },
+    {
+      "level": "h5",
+      "text": "Select"
+    },
+    {
+      "level": "h5",
+      "text": "Credit Card"
+    },
+    {
+      "level": "h5",
+      "text": "Help"
+    },
+    {
+      "level": "h6",
+      "text": "Why Select?"
+    }
+  ],
+  "paragraphs": [
+    "An aggregation of Demat and trading account which is opened and linked together to invest in stocks, mutual funds, bonds etc for seamless transactions.",
+    "An aggregation of a savings bank, Demat and trading account which is opened and linked together to invest in stocks, mutual funds, bonds etc for hassle-free transactions.",
+    "It is an advance order that allows traders to place buy/sell orders after regular market hours for the next day trading.",
+    "Normally, the shares get credited to your DEMAT account after 2 days. BTST authorizes you to sell shares before they are credited into your Demat account.",
+    "A unique six-digit password that allows a broker to debit the given stocks from your Demat account associated with CDSL, within 90 days.",
+    "A small amount charged by Clearing houses for executing your transactions using their own facilities. Clearing houses are required to minimize the risk of default on payments.",
+    "Commodity refers to essential goods or primary goods that one can group under standard headings. Example: gold, silver, nickel etc",
+    "A depository where the digital copies of stocks are stored and managed. Think of it as what bank accounts act to your money; the same is Demat account to your stocks.",
+    "Daily Price Range (DPR) is the maximum variation allowed in a specific share during a trading session. Once the maximum permissible limit gets hit in either direction, then the trading on that specific share gets suspended.",
+    "An equity refers to the partial ownership of the company which is received upon buying the shares of that certain company.",
+    "Exposure is the amount of money an investor or trader can stand to lose when they invest in any security like shares, mutual funds etc It is also known as a limit.",
+    "It is a contract for securities such as shares or commodities that are bought at a predetermined price. However, the final delivery and payment are made later.",
+    "A type of order that is placed by an investor and is used to get the trade executed at the desired price for a certain desired quantity within some time interval. The trade remains in effect until executed or revoked by the investor.",
+    "A leg refers to an instance taken in trading. It refers to an instance; For example: Suppose you want to buy 10 shares of a company, then this could be your first leg and selling those 10 shares could be a second leg.",
+    "Limit order is used when an investor wants to buy or sell the security at a specific price.",
+    "The additional money that can be borrowed from a broker when you lack funds to place your trade. The security you buy acts as collateral.",
+    "It is used when an investor wants to buy/sell a security at the current market price.",
+    "It authorizes an investor to buy or sell shares at a specific strike price within a certain time interval, as long as the contract is in effect.",
+    "STT is a direct tax levied by the Government of India on every transaction of securities (excluding currency and commodities) listed on the stock exchanges in India.",
+    "It is used in short selling and allows customers to sell the shares which are not in their Demat account at that moment. However, they can buy them the next day.",
+    "It is a bilateral process where the buyer gets the security in its DEMAT account, and the seller receives its money in the trading account. It is the last step of the transaction and generally takes 2 days to get executed.",
+    "It is a tax that the Government collects on legal documents that are involved in the process of transfer of assets or properties. Here the stocks, currency derivatives and commodities are assets.",
+    "A transaction account where your cash and securities are held. It is used to place buy and sell orders for your securities in the market.",
+    "Set of software & applications offered by brokers that enable traders and investors to place their trades and helps them track accounts.",
+    "Select understands market trends and users' temperaments. That's why you can never go wrong with it.",
+    "Follow us:",
+    "Informed decision-making on your part is Select's utmost priority. That's why it works as a one-stop shop with multiple money-saving verticals for you. With credible data, technically advanced tools and independent reviews, Select eases the selection process in your major money matters.",
+    "Investment Advisory Disclosure:",
+    "In terms of the regulatory requirements, you as a user can either avail of our distribution/facilitation services or investment advisory services and not both. The Company shall make all endeavours to ensure segregation of the distribution and advisory activities by not offering both to the same user by placing appropriate post-login disablement/accessibility blocking checks on the website.",
+    "However, as a user, it is your responsibility not to subscribe to / avail of the distribution services of this platform in case any of the following is a user of our group company’s product “Finology Reserve” -",
+    "• You yourself;",
+    "• Your dependent family member (i.e. your spouse, parents or children who invest using your money); or",
+    "• family members on whom you are dependent (i.e. spouse, parents or children whose money you invest)",
+    "At any point in time, if it is found that you have been availing services of “SELECT” and ”RESERVE” or any other advisory product, together in any of the manner specified above, then in that case the company (including its group companies) have the sole right to decide upon stopping any one service immediately.",
+    "Select is a platform of Finology Technologies Private Limited. | © 2026 All Rights Reserved. Disclaimer | Terms | Privacy"
+  ],
+  "links": [
+    {
+      "text": null,
+      "href": "https://select.finology.in/"
+    },
+    {
+      "text": "All Stock Brokers",
+      "href": "https://select.finology.in/broker"
+    },
+    {
+      "text": "Find My Broker",
+      "href": "https://select.finology.in/broker/find"
+    },
+    {
+      "text": "Broker Comparison",
+      "href": "https://select.finology.in/broker/compare"
+    },
+    {
+      "text": "Brokerage Calculators",
+      "href": "https://select.finology.in/broker/calculator"
+    },
+    {
+      "text": "Demat Account",
+      "href": "https://select.finology.in/broker/demat-account-opening"
+    },
+    {
+      "text": "Brokerage Comparison",
+      "href": "https://select.finology.in/broker/brokerage-comparison"
+    },
+    {
+      "text": "Broker Customer Reviews",
+      "href": "https://select.finology.in/broker/broker-customer-reviews"
+    },
+    {
+      "text": "Stock Market Glossary",
+      "href": "https://select.finology.in/broker/glossary"
+    },
+    {
+      "text": "All Credit Cards",
+      "href": "https://select.finology.in/credit-card"
+    },
+    {
+      "text": "Card Genie",
+      "href": "https://select.finology.in/card-genie"
+    },
+    {
+      "text": "Card Issuers",
+      "href": "https://select.finology.in/credit-card-issuer"
+    },
+    {
+      "text": "Card Comparison",
+      "href": "https://select.finology.in/compare-credit-card"
+    },
+    {
+      "text": "Application Status",
+      "href": "https://select.finology.in/credit-card-application-status"
+    },
+    {
+      "text": "Credit Card Calculators",
+      "href": "https://select.finology.in/credit-card/calculators"
+    },
+    {
+      "text": "Credit Card Glossary",
+      "href": "https://select.finology.in/credit-card-glossary"
+    },
+    {
+      "text": "Check Credit Score",
+      "href": "https://select.finology.in/check-credit-score"
+    },
+    {
+      "text": "Discover",
+      "href": "https://select.finology.in/articles"
+    },
+    {
+      "text": "Account",
+      "href": "https://select.finology.in/app/account/my-brokers"
+    },
+    {
+      "text": "Select",
+      "href": "https://select.finology.in"
+    },
+    {
+      "text": "Demat account",
+      "href": "https://select.finology.in/broker/demat-account-opening?utm_source=select&utm_medium=stock-market-glossary-content&utm_campaign=select-interlinking&utm_content=stock-market-glossary-content&utm_term=demat-account-opening"
+    },
+    {
+      "text": "brokers",
+      "href": "https://select.finology.in/broker?utm_source=select&utm_medium=stock-market-glossary-content&utm_campaign=select-interlinking&utm_content=stock-market-glossary-content&utm_term=stock-broker"
+    },
+    {
+      "text": "Finology Subscriptions",
+      "href": "https://www.finology.in/subscribe"
+    },
+    {
+      "text": "Recipe",
+      "href": "https://recipe.finology.in"
+    },
+    {
+      "text": "Quest",
+      "href": "https://quest.finology.in"
+    },
+    {
+      "text": "Ticker",
+      "href": "https://ticker.finology.in"
+    },
+    {
+      "text": "Insider",
+      "href": "https://insider.finology.in"
+    },
+    {
+      "text": "My Rewards",
+      "href": "https://select.finology.in/app/account/my-rewards"
+    },
+    {
+      "text": "Methodology",
+      "href": "https://select.finology.in/methodology"
+    },
+    {
+      "text": "FAQs",
+      "href": "https://select.finology.in/broker/faq"
+    },
+    {
+      "text": null,
+      "href": "https://twitter.com/Select_Finology"
+    },
+    {
+      "text": null,
+      "href": "https://facebook.com/myfinology"
+    },
+    {
+      "text": null,
+      "href": "https://www.instagram.com/select_finology/"
+    },
+    {
+      "text": null,
+      "href": "https://youtube.com/pranjalkamra"
+    },
+    {
+      "text": "Disclaimer",
+      "href": "https://select.finology.in/disclaimer"
+    },
+    {
+      "text": "Terms",
+      "href": "https://www.finology.in/terms"
+    },
+    {
+      "text": "Privacy",
+      "href": "https://www.finology.in/privacy"
+    }
+  ],
+  "images": [
+    {
+      "alt": null,
+      "src": "https://www.facebook.com/tr?id=230598415012625&ev=PageView&noscript=1"
+    },
+    {
+      "alt": null,
+      "src": "https://select.finology.in/images/New-Select-Logo.svg?v=YBEVj54F0AmQi38ASk_Cr9CRQR3-kI-wBq2BgkwUzYI"
+    },
+    {
+      "alt": null,
+      "src": "https://select.finology.in/images/select-logo-white.svg?v=uCs5Q-TesoApwZzf23eX5BdjWXplqlUU3EjzttFtL3I"
+    }
+  ],
+  "tables": [],
+  "lists": [
+    {
+      "type": "ul",
+      "items": [
+        "Home (current)",
+        "Brokers All Stock Brokers Find My Broker Broker Comparison Brokerage Calculators Demat Account Brokerage Comparison Broker Customer Reviews Stock Market Glossary",
+        "Credit Cards All Credit Cards Card Genie Card Issuers Card Comparison Application Status Credit Card Calculators Credit Card Glossary Check Credit Score",
+        "Discover",
+        "Account"
+      ]
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Select >",
+        "Stock Brokers >",
+        "Stock Market Glossary"
+      ]
+    }
+  ],
+  "structured_data": [
+    "{\r\n\t\t\t\t\"@context\": \"https://schema.org\",\r\n\t\t\t\t\"@type\": \"WebPage\",\r\n\t\t\t\t\"name\": \"Stock Market Glossary: Key Stock Market &amp; Investment Terms Explained\",\r\n\t\t\t\t\"description\": \"Explore a detailed glossary of stock market, financial, and investment terms with clear definitions designed to enhance your financial literacy.\",\r\n\t\t\t\t\"url\": \"https://select.finology.in/broker/glossary\",\r\n\t\t\t\t\"publisher\": {\r\n\t\t\t\t\t\"@type\": \"Organization\",\r\n\t\t\t\t\t\"name\": \"Finology Select\",\r\n\t\t\t\t\t\"url\": \"https://select.finology.in/\",\r\n\t\t\t\t\t\"logo\": {\r\n\t\t\t\t\t\t\"@type\": \"ImageObject\",\r\n\t\t\t\t\t\t\"contentUrl\": \"https://select.finology.in/images/New-Select-Logo.svg\"\r\n\t\t\t\t\t}\r\n\t\t\t\t}\r\n\t\t\t}"
+  ],
+  "canonical_url": "https://select.finology.in/broker/glossary"
+}
