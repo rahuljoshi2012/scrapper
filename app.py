@@ -80,18 +80,60 @@ class JobState:
         }
 
         self._q: queue.Queue = queue.Queue()
+        # Keep a replay log so late-connecting SSE clients don't miss events
+        self._log: list[dict] = []
+        self._log_lock = threading.Lock()
 
     def emit(self, event: str, data: dict) -> None:
-        self._q.put({"event": event, "data": data})
+        item = {"event": event, "data": data}
+        with self._log_lock:
+            self._log.append(item)
+        self._q.put(item)
 
     def sse_stream(self):
-        """Yield SSE-formatted strings until the job finishes."""
+        """
+        Yield SSE-formatted strings until the job finishes.
+
+        If the job already finished before this stream was opened (fast scrapes
+        complete in <1s, before the browser opens the EventSource connection),
+        replay the full event log immediately so the UI gets all events.
+        """
+        # Snapshot how many events exist right now
+        with self._log_lock:
+            replayed_count = len(self._log)
+            for item in self._log:
+                yield f"event: {item['event']}\ndata: {json.dumps(item['data'])}\n\n"
+            already_done = self.status == "done"
+
+        # If job finished before we even opened the stream, we're done
+        if already_done:
+            return
+
+        # Stream live events, skipping any already replayed from the log
+        seen = replayed_count
         while True:
             try:
                 item = self._q.get(timeout=25)
             except queue.Empty:
                 yield ": ping\n\n"
+                # Re-check if job finished while we were waiting
+                if self.status == "done":
+                    # Flush any remaining log entries we haven't sent yet
+                    with self._log_lock:
+                        remaining = self._log[seen:]
+                    for leftover in remaining:
+                        yield f"event: {leftover['event']}\ndata: {json.dumps(leftover['data'])}\n\n"
+                    return
                 continue
+
+            # Skip if this event was already covered by the replay above
+            with self._log_lock:
+                current_count = len(self._log)
+            if current_count <= seen:
+                seen += 1
+                continue
+            seen += 1
+
             yield f"event: {item['event']}\ndata: {json.dumps(item['data'])}\n\n"
             if item["event"] in ("job_done", "job_error"):
                 break
