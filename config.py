@@ -24,7 +24,8 @@ class ScraperConfig:
     """Exponential backoff multiplier between retries (seconds)."""
 
     user_agent: str = (
-        "Mozilla/5.0 (compatible; PythonScraper/1.0; +https://github.com/scraper)"
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+        "(KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
     )
     """HTTP User-Agent header sent with every request."""
 

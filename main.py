@@ -94,7 +94,7 @@ def parse_args(argv: "list[str] | None" = None) -> argparse.Namespace:
     )
     parser.add_argument(
         "--user-agent",
-        default="Mozilla/5.0 (compatible; PythonScraper/1.0)",
+        default="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
         metavar="UA",
         help="HTTP User-Agent string.",
     )
