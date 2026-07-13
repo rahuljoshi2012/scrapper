@@ -214,3 +214,43 @@
 2026-07-13 17:10:40 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/business-loan/mudra-loan/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navBLNeed_Mudra&utm_title=web_desktop
 2026-07-13 17:10:42 [INFO] paisabazaar.com — Saved combined JSON → output/paisabazaar.com/website_data.json
 2026-07-13 17:10:42 [INFO] paisabazaar.com — === Crawl complete: paisabazaar.com | scraped=50, failed=0 ===
+2026-07-13 18:24:30 [INFO] paisabazaar.com — === Starting crawl: https://www.paisabazaar.com ===
+2026-07-13 18:24:31 [INFO] paisabazaar.com — Crawl delay: 1.0 s
+2026-07-13 18:24:31 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com
+2026-07-13 18:24:35 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/cibil-credit-report/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navCS_Home&utm_title=web_desktop
+2026-07-13 18:24:35 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/cibil/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navCS_CIBIL&utm_title=web_desktop
+2026-07-13 18:24:35 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/credit-score/what-is-experian-credit-information-report/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navCS_Experian&utm_title=web_desktop
+2026-07-13 18:24:35 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/credit-score/what-is-equifax-credit-report/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navCS_Equifax&utm_title=web_desktop
+2026-07-13 18:24:35 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/credit-score/crif-highmark-credit-score/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navCS_CRIF&utm_title=web_desktop
+2026-07-13 18:24:38 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/cibil/how-to-check-cibil-score-by-pan-card/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navCS_PAN&utm_title=web_desktop
+2026-07-13 18:24:38 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/cibil-report/cibil-score-sbi-loans/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navCS_SBI&utm_title=web_desktop
+2026-07-13 18:24:38 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/credit-report/ways-to-improve-your-cibil-score/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navCS_scoreIncrease&utm_title=web_desktop
+2026-07-13 18:24:38 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/credit-score/cibil-score-for-personal-loan/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navCS_PL&utm_title=web_desktop
+2026-07-13 18:24:39 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/cibil/how-to-resolve-cibil-dispute/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navCS_dispute&utm_title=web_desktop
+2026-07-13 18:24:39 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPL_Home&utm_title=web_desktop
+2026-07-13 18:24:39 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/pre-approved-loan/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPL_PLPA&utm_title=web_desktop
+2026-07-13 18:24:41 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/interest-rates/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPL_PLRate&utm_title=web_desktop
+2026-07-13 18:24:41 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/personal-loan-apps-instant-cash-loan/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPL_App&utm_title=web_desktop
+2026-07-13 18:24:41 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/personal-loans-bad-cibil-credit-score-holders/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPL_Cibil&utm_title=web_desktop
+2026-07-13 18:24:42 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/personal-loan-balance-transfer/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPL_PLBT&utm_title=web_desktop
+2026-07-13 18:24:42 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/credit-card/loan-on-credit-card-in-india/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPL_CCLoan&utm_title=web_desktop
+2026-07-13 18:24:43 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/5-lakh/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPLAmount_5L&utm_title=web_desktop
+2026-07-13 18:24:44 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/10-lakh/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPLAmount_10L&utm_title=web_desktop
+2026-07-13 18:24:45 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/20-lakh-personal-loan-plamt/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPLAmount_20L&utm_title=web_desktop
+2026-07-13 18:24:45 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/30-lakh-personal-loan-plamt/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPLAmount_30L&utm_title=web_desktop
+2026-07-13 18:24:45 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/40-lakh-personal-loan-plamt/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPLAmount_40L&utm_title=web_desktop
+2026-07-13 18:24:45 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/50-lakh-personal-loan-plamt/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPLAmount_50L&utm_title=web_desktop
+2026-07-13 18:24:46 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/personal-loan-for-salaried-employees/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPLEmp_Sal&utm_title=web_desktop
+2026-07-13 18:24:47 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/personal-loan-self-employed/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPLEmp_SE&utm_title=web_desktop
+2026-07-13 18:24:47 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/for-pensioners/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPLEmp_Senior&utm_title=web_desktop
+2026-07-13 18:24:48 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/personal-loan-students/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPLEmp_Student&utm_title=web_desktop
+2026-07-13 18:24:49 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/doctors/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPLEmp_Doctor&utm_title=web_desktop
+2026-07-13 18:24:49 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/for-women/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPLEmp_Women&utm_title=web_desktop
+2026-07-13 18:24:49 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/for-medical-emergency/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPLNeed_Medical&utm_title=web_desktop
+2026-07-13 18:24:50 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/travel-loan/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPLNeed_Travel&utm_title=web_desktop
+2026-07-13 18:24:51 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/debt-consolidation-loan/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPLNd_Debt&utm_title=web_desktop
+2026-07-13 18:24:52 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/marriage-loans/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPLNeed_Wedding&utm_title=web_desktop
+2026-07-13 18:24:52 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/overdraft-facility/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPLNeed_Overdraft&utm_title=web_desktop
+2026-07-13 18:24:52 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/flexi-loan/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPLNeed_Flexi&utm_title=web_desktop
+2026-07-13 18:24:54 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/short-term-loans/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navPLNeed_STPL&utm_title=web_desktop
+2026-07-13 18:24:54 [INFO] paisabazaar.com — Scraping: https://www.paisabazaar.com/personal-loan/term-loan/?pbTerm=hpNav&utm_term=Home_Page&utm_medium=web_hp_navBLNeed_TermLoan&utm_title=web_desktop

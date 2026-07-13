@@ -401,7 +401,7 @@
       "canonical_url": null
     },
     {
-      "url": "https://www.axis.bank.in/",
+      "url": "https://www.axis.bank.in/nri",
       "title": null,
       "meta": {
         "description": null,
@@ -418,7 +418,7 @@
       "canonical_url": null
     },
     {
-      "url": "https://www.axis.bank.in/nri",
+      "url": "https://www.axis.bank.in/",
       "title": null,
       "meta": {
         "description": null,
@@ -1754,6 +1754,23 @@
       "canonical_url": null
     },
     {
+      "url": "https://www.axis.bank.in/agri-and-rural",
+      "title": null,
+      "meta": {
+        "description": null,
+        "keywords": null,
+        "author": null,
+        "robots": null,
+        "og": {},
+        "twitter": {}
+      },
+      "sections": [],
+      "images": [],
+      "tables": [],
+      "structured_data": [],
+      "canonical_url": null
+    },
+    {
       "url": "https://www.axis.bank.in/ibu-gift-city",
       "title": null,
       "meta": {
@@ -1772,23 +1789,6 @@
     },
     {
       "url": "https://www.axis.bank.in/about-us/dil-se-open",
-      "title": null,
-      "meta": {
-        "description": null,
-        "keywords": null,
-        "author": null,
-        "robots": null,
-        "og": {},
-        "twitter": {}
-      },
-      "sections": [],
-      "images": [],
-      "tables": [],
-      "structured_data": [],
-      "canonical_url": null
-    },
-    {
-      "url": "https://www.axis.bank.in/agri-and-rural",
       "title": null,
       "meta": {
         "description": null,
@@ -1904,7 +1904,7 @@
       "canonical_url": null
     },
     {
-      "url": "https://www.axis.bank.in/bank-smart/open-by-axis-bank",
+      "url": "https://www.axis.bank.in/Ibu-gift-city",
       "title": null,
       "meta": {
         "description": null,
@@ -1921,7 +1921,7 @@
       "canonical_url": null
     },
     {
-      "url": "https://www.axis.bank.in/Ibu-gift-city",
+      "url": "https://www.axis.bank.in/bank-smart/open-by-axis-bank",
       "title": null,
       "meta": {
         "description": null,
@@ -2108,7 +2108,7 @@
       "canonical_url": null
     },
     {
-      "url": "https://www.axis.bank.in/banking-programs",
+      "url": "https://www.axis.bank.in/accounts/safe-custody",
       "title": null,
       "meta": {
         "description": null,
@@ -2125,7 +2125,24 @@
       "canonical_url": null
     },
     {
-      "url": "https://www.axis.bank.in/accounts/safe-custody",
+      "url": "https://www.axis.bank.in/accounts/pension-disbursement-account",
+      "title": null,
+      "meta": {
+        "description": null,
+        "keywords": null,
+        "author": null,
+        "robots": null,
+        "og": {},
+        "twitter": {}
+      },
+      "sections": [],
+      "images": [],
+      "tables": [],
+      "structured_data": [],
+      "canonical_url": null
+    },
+    {
+      "url": "https://www.axis.bank.in/banking-programs",
       "title": null,
       "meta": {
         "description": null,
@@ -2160,23 +2177,6 @@
     },
     {
       "url": "https://www.axis.bank.in/accounts/savings-account/priority-digital-savings-account",
-      "title": null,
-      "meta": {
-        "description": null,
-        "keywords": null,
-        "author": null,
-        "robots": null,
-        "og": {},
-        "twitter": {}
-      },
-      "sections": [],
-      "images": [],
-      "tables": [],
-      "structured_data": [],
-      "canonical_url": null
-    },
-    {
-      "url": "https://www.axis.bank.in/accounts/pension-disbursement-account",
       "title": null,
       "meta": {
         "description": null,
@@ -2278,6 +2278,23 @@
       "canonical_url": null
     },
     {
+      "url": "https://www.axis.bank.in/accounts/savings-account/liberty-savings-account",
+      "title": null,
+      "meta": {
+        "description": null,
+        "keywords": null,
+        "author": null,
+        "robots": null,
+        "og": {},
+        "twitter": {}
+      },
+      "sections": [],
+      "images": [],
+      "tables": [],
+      "structured_data": [],
+      "canonical_url": null
+    },
+    {
       "url": "https://www.axis.bank.in/accounts/savings-account/easy-access-savings-account",
       "title": null,
       "meta": {
@@ -2296,23 +2313,6 @@
     },
     {
       "url": "https://www.axis.bank.in/accounts/savings-account/sahaj-savings-account",
-      "title": null,
-      "meta": {
-        "description": null,
-        "keywords": null,
-        "author": null,
-        "robots": null,
-        "og": {},
-        "twitter": {}
-      },
-      "sections": [],
-      "images": [],
-      "tables": [],
-      "structured_data": [],
-      "canonical_url": null
-    },
-    {
-      "url": "https://www.axis.bank.in/accounts/savings-account/liberty-savings-account",
       "title": null,
       "meta": {
         "description": null,
@@ -2380,7 +2380,7 @@
       "canonical_url": null
     },
     {
-      "url": "https://www.axis.bank.in/accounts/savings-account/future-stars-savings-account",
+      "url": "https://www.axis.bank.in/accounts/savings-account/senior-privilege-savings-account",
       "title": null,
       "meta": {
         "description": null,
@@ -2397,7 +2397,7 @@
       "canonical_url": null
     },
     {
-      "url": "https://www.axis.bank.in/accounts/savings-account/senior-privilege-savings-account",
+      "url": "https://www.axis.bank.in/accounts/savings-account/future-stars-savings-account",
       "title": null,
       "meta": {
         "description": null,
@@ -2431,7 +2431,7 @@
       "canonical_url": null
     },
     {
-      "url": "https://www.axis.bank.in/accounts/salary-account/easy-access-salary-account",
+      "url": "https://www.axis.bank.in/accounts/savings-account/pension-savings-account",
       "title": null,
       "meta": {
         "description": null,
@@ -2448,7 +2448,7 @@
       "canonical_url": null
     },
     {
-      "url": "https://www.axis.bank.in/accounts/savings-account/pension-savings-account",
+      "url": "https://www.axis.bank.in/accounts/salary-account/easy-access-salary-account",
       "title": null,
       "meta": {
         "description": null,
