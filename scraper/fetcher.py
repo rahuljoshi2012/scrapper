@@ -152,10 +152,23 @@ class PageFetcher:
                     )
 
                 if response.status_code == 200:
+                    # response.text uses requests' guessed encoding, which
+                    # defaults to ISO-8859-1 when the server omits a charset.
+                    # That corrupts UTF-8 characters (₹, Hindi, em-dashes …).
+                    # We override with the charset from the Content-Type header
+                    # if present, otherwise fall back to apparent_encoding
+                    # (chardet/charset-normalizer detection), then utf-8.
+                    declared = response.encoding or ""
+                    # requests sets encoding to ISO-8859-1 when none is declared
+                    # for text/html — don't trust that; use detection instead.
+                    if declared.lower() in ("", "iso-8859-1", "latin-1"):
+                        detected = response.apparent_encoding or "utf-8"
+                        response.encoding = detected
+                    html_text = response.text
                     return FetchResult(
                         url=response.url,
                         status_code=response.status_code,
-                        html=response.text,
+                        html=html_text,
                         content_type=content_type,
                     )
 

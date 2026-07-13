@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: scrapper
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    # --timeout 0  disables the 120-s worker kill that cuts off SSE streams
+    # --threads 8  allows concurrent requests within the single worker
+    startCommand: gunicorn app:app --workers 1 --threads 8 --timeout 0
+    envVars:
+      - key: OUTPUT_DIR
+        value: /tmp/scraper_output

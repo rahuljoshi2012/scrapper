@@ -12,6 +12,7 @@ GET  /api/download/<job_id>/<dom>   Download JSON for one domain (plain .json fi
 from __future__ import annotations
 
 import json
+import os
 import queue
 import threading
 import time
@@ -27,8 +28,19 @@ from scraper.utils import sanitise_domain, normalise_url
 
 # ── App setup ──────────────────────────────────────────────────────────────
 app = Flask(__name__)
-OUTPUT_ROOT = Path("output")
-OUTPUT_ROOT.mkdir(exist_ok=True)
+
+# On Render (and most PaaS), the project directory is read-only after deploy.
+# Use /tmp which is always writable, or fall back to a local "output" folder
+# for local development.
+_OUTPUT_ENV = os.environ.get("OUTPUT_DIR")
+if _OUTPUT_ENV:
+    OUTPUT_ROOT = Path(_OUTPUT_ENV)
+elif not os.access(Path("output").parent, os.W_OK):
+    OUTPUT_ROOT = Path("/tmp/scraper_output")
+else:
+    OUTPUT_ROOT = Path("output")
+
+OUTPUT_ROOT.mkdir(parents=True, exist_ok=True)
 
 
 @app.after_request

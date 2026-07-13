@@ -1,769 +1,1898 @@
 {
   "url": "https://select.finology.in/broker/demat-account-opening",
-  "title": "Step-by-Step Demat Account Opening Guide for Top Brokers",
+  "title": null,
   "meta": {
-    "description": "Find a step-by-step guide to open a Demat account with top stock brokers in India. From documentation to activation, streamline your investing journey.",
-    "keywords": "open demat account, open demat account online, demat account charges, free demat account opening online, how to open demat account",
+    "description": null,
+    "keywords": null,
     "author": null,
     "robots": null,
-    "viewport": "width=device-width, initial-scale=1",
     "og": {},
     "twitter": {}
   },
-  "headings": [
+  "sections": [
     {
+      "heading": "Main",
       "level": "h1",
-      "text": "Demat Account Opening"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "nav_link": "Home (current)",
+              "nav_link_url": "https://select.finology.in/",
+              "sr_only": "(current)",
+              "_type": "item"
+            },
+            {
+              "nav_link": "Discover",
+              "nav_link_url": "https://select.finology.in/articles",
+              "_type": "item"
+            },
+            {
+              "nav_link": "Account",
+              "nav_link_url": "https://select.finology.in/app/account/my-brokers",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fw_600": "Select",
+              "fw_600_url": "https://select.finology.in",
+              "span": "Select",
+              "_type": "item"
+            },
+            {
+              "fw_600": "Stock Brokers",
+              "fw_600_url": "https://select.finology.in/broker",
+              "span": "Stock Brokers",
+              "_type": "item"
+            },
+            {
+              "span": "Demat Account Opening",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
-      "level": "h2",
-      "text": "🤔 HOW TO OPEN DEMAT ACCOUNT ONLINE"
-    },
-    {
-      "level": "h2",
-      "text": "Demat Account Opening Process"
-    },
-    {
-      "level": "h2",
-      "text": "What is a Demat Account?"
-    },
-    {
-      "level": "h2",
-      "text": "Why Do You Need a Demat Account?"
-    },
-    {
-      "level": "h2",
-      "text": "Types of Demat Accounts"
-    },
-    {
-      "level": "h2",
-      "text": "Documents Required for Demat Account Opening"
-    },
-    {
-      "level": "h2",
-      "text": "How to Open a Demat Account Online: Step-by-Step Guide"
-    },
-    {
-      "level": "h2",
-      "text": "How can Finology Select help you open a Demat account?"
-    },
-    {
-      "level": "h2",
-      "text": "Benefits of Opening a Demat Account Online"
-    },
-    {
-      "level": "h2",
-      "text": "How to Choose the Best Demat Account?"
-    },
-    {
+      "heading": "Step by Step Guides",
       "level": "h3",
-      "text": "Step by Step Guides"
+      "content": [
+        {
+          "type": "text",
+          "value": "Do you think opening demat account is a herculean task? No, definitely not. Yes, they are complex, but our step by step guides make them easy like anything. Go on and choose a broker."
+        }
+      ]
     },
     {
-      "level": "h4",
-      "text": "Groww"
-    },
-    {
-      "level": "h4",
-      "text": "Zerodha"
-    },
-    {
-      "level": "h4",
-      "text": "Angel One"
-    },
-    {
-      "level": "h4",
-      "text": "Upstox"
-    },
-    {
-      "level": "h4",
-      "text": "ICICI Direct"
-    },
-    {
-      "level": "h4",
-      "text": "HDFC Securities"
-    },
-    {
-      "level": "h4",
-      "text": "Kotak Securities"
-    },
-    {
-      "level": "h4",
-      "text": "Motilal Oswal"
-    },
-    {
-      "level": "h4",
-      "text": "Paytm Money"
-    },
-    {
-      "level": "h4",
-      "text": "Mirae Asset Sharekhan"
-    },
-    {
-      "level": "h4",
-      "text": "5paisa"
-    },
-    {
-      "level": "h4",
-      "text": "IIFL"
-    },
-    {
-      "level": "h4",
-      "text": "Axis Direct"
-    },
-    {
-      "level": "h4",
-      "text": "Dhan"
-    },
-    {
-      "level": "h4",
-      "text": "Choice"
-    },
-    {
-      "level": "h4",
-      "text": "Nuvama"
-    },
-    {
-      "level": "h4",
-      "text": "FYERS"
-    },
-    {
-      "level": "h4",
-      "text": "m.Stock"
-    },
-    {
-      "level": "h4",
-      "text": "Alice Blue"
-    },
-    {
-      "level": "h4",
-      "text": "Anand Rathi"
-    },
-    {
-      "level": "h4",
-      "text": "Shoonya"
-    },
-    {
-      "level": "h4",
-      "text": "Samco"
-    },
-    {
-      "level": "h4",
-      "text": "Bajaj Broking"
-    },
-    {
-      "level": "h4",
-      "text": "TradeSmart Online"
-    },
-    {
-      "level": "h4",
-      "text": "Stoxkart"
-    },
-    {
-      "level": "h5",
-      "text": "Frequently Asked Questions"
-    },
-    {
-      "level": "h5",
-      "text": "1.  What is a Demat Account?"
-    },
-    {
-      "level": "h5",
-      "text": "2.  How to open a Demat account?"
-    },
-    {
-      "level": "h5",
-      "text": "3.  Can I open a Demat account online?"
-    },
-    {
-      "level": "h5",
-      "text": "4.  What are the minimum and maximum age limits for opening a Demat account?"
-    },
-    {
-      "level": "h5",
-      "text": "5.  What are the charges of a Demat account?"
-    },
-    {
-      "level": "h5",
-      "text": "6.  How can I open a Demat account for free?"
-    },
-    {
-      "level": "h5",
-      "text": "7.  Can I open a Demat account without Aadhaar?"
-    },
-    {
-      "level": "h5",
-      "text": "8.  Can a Pvt. Ltd company open a Demat account?"
-    },
-    {
-      "level": "h5",
-      "text": "9.  What are the features and benefits of Demat accounts?"
-    },
-    {
-      "level": "h5",
-      "text": "10.  How much time does it take to open a Demat account?"
-    },
-    {
-      "level": "h5",
-      "text": "11.  Can I link a Demat & trading account?"
-    },
-    {
-      "level": "h5",
-      "text": "12.  Can we buy shares without a Demat account?"
-    },
-    {
-      "level": "h5",
-      "text": "13.  Can Demat accounts be transferred?"
-    },
-    {
-      "level": "h5",
-      "text": "14.  What are a 2 in 1 account & 3 in 1 account?"
-    },
-    {
-      "level": "h5",
-      "text": "Finology"
-    },
-    {
-      "level": "h5",
-      "text": "Select"
-    },
-    {
-      "level": "h5",
-      "text": "Credit Card"
-    },
-    {
-      "level": "h5",
-      "text": "Help"
-    },
-    {
+      "heading": "WHAT ALL IS THERE",
       "level": "h6",
-      "text": "WHAT ALL IS THERE"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "col_12",
+          "items": [
+            {
+              "card": "Groww Account Opening Charge ₹0 Account Opening Guide",
+              "card_body": "Groww Account Opening Charge ₹0 Account Opening Guide",
+              "w_75": "Groww Account Opening Charge ₹0",
+              "fs_125": "Groww",
+              "small": "Account Opening Charge",
+              "text_black": "₹0",
+              "no_gutters": "Account Opening Guide",
+              "col_12": "Account Opening Guide",
+              "btn": "Account Opening Guide",
+              "btn_url": "https://select.finology.in/broker/groww/account-opening-process",
+              "_type": "col_12"
+            },
+            {
+              "card": "Zerodha Account Opening Charge Free Account Opening Guide",
+              "card_body": "Zerodha Account Opening Charge Free Account Opening Guide",
+              "w_75": "Zerodha Account Opening Charge Free",
+              "fs_125": "Zerodha",
+              "small": "Account Opening Charge",
+              "text_black": "Free",
+              "no_gutters": "Account Opening Guide",
+              "col_12": "Account Opening Guide",
+              "btn": "Account Opening Guide",
+              "btn_url": "https://select.finology.in/broker/zerodha/account-opening-process",
+              "_type": "col_12"
+            },
+            {
+              "card": "Angel One Account Opening Charge ₹0 Account Opening Guide",
+              "card_body": "Angel One Account Opening Charge ₹0 Account Opening Guide",
+              "w_75": "Angel One Account Opening Charge ₹0",
+              "fs_125": "Angel One",
+              "small": "Account Opening Charge",
+              "text_black": "₹0",
+              "no_gutters": "Account Opening Guide",
+              "col_12": "Account Opening Guide",
+              "btn": "Account Opening Guide",
+              "btn_url": "https://select.finology.in/broker/angel-one/account-opening-process",
+              "_type": "col_12"
+            },
+            {
+              "card": "Upstox Account Opening Charge ₹0 Account Opening Guide",
+              "card_body": "Upstox Account Opening Charge ₹0 Account Opening Guide",
+              "w_75": "Upstox Account Opening Charge ₹0",
+              "fs_125": "Upstox",
+              "small": "Account Opening Charge",
+              "text_black": "₹0",
+              "no_gutters": "Account Opening Guide",
+              "col_12": "Account Opening Guide",
+              "btn": "Account Opening Guide",
+              "btn_url": "https://select.finology.in/broker/upstox/account-opening-process",
+              "_type": "col_12"
+            },
+            {
+              "card": "ICICI Direct Account Opening Charge ₹0 Account Opening Guide",
+              "card_body": "ICICI Direct Account Opening Charge ₹0 Account Opening Guide",
+              "w_75": "ICICI Direct Account Opening Charge ₹0",
+              "fs_125": "ICICI Direct",
+              "small": "Account Opening Charge",
+              "text_black": "₹0",
+              "no_gutters": "Account Opening Guide",
+              "col_12": "Account Opening Guide",
+              "btn": "Account Opening Guide",
+              "btn_url": "https://select.finology.in/broker/icici-direct/account-opening-process",
+              "_type": "col_12"
+            },
+            {
+              "card": "HDFC Securities Account Opening Charge ₹0 Account Opening Guide",
+              "card_body": "HDFC Securities Account Opening Charge ₹0 Account Opening Guide",
+              "w_75": "HDFC Securities Account Opening Charge ₹0",
+              "fs_125": "HDFC Securities",
+              "small": "Account Opening Charge",
+              "text_black": "₹0",
+              "no_gutters": "Account Opening Guide",
+              "col_12": "Account Opening Guide",
+              "btn": "Account Opening Guide",
+              "btn_url": "https://select.finology.in/broker/hdfc-securities/account-opening-process",
+              "_type": "col_12"
+            },
+            {
+              "card": "Kotak Securities Account Opening Charge ₹99 Account Opening Guide",
+              "card_body": "Kotak Securities Account Opening Charge ₹99 Account Opening Guide",
+              "w_75": "Kotak Securities Account Opening Charge ₹99",
+              "fs_125": "Kotak Securities",
+              "small": "Account Opening Charge",
+              "text_black": "₹99",
+              "no_gutters": "Account Opening Guide",
+              "col_12": "Account Opening Guide",
+              "btn": "Account Opening Guide",
+              "btn_url": "https://select.finology.in/broker/kotak-securities/account-opening-process",
+              "_type": "col_12"
+            },
+            {
+              "card": "Motilal Oswal Account Opening Charge Free Account Opening Guide",
+              "card_body": "Motilal Oswal Account Opening Charge Free Account Opening Guide",
+              "w_75": "Motilal Oswal Account Opening Charge Free",
+              "fs_125": "Motilal Oswal",
+              "small": "Account Opening Charge",
+              "text_black": "Free",
+              "no_gutters": "Account Opening Guide",
+              "col_12": "Account Opening Guide",
+              "btn": "Account Opening Guide",
+              "btn_url": "https://select.finology.in/broker/motilal-oswal/account-opening-process",
+              "_type": "col_12"
+            },
+            {
+              "card": "Paytm Money Account Opening Charge Free Account Opening Guide",
+              "card_body": "Paytm Money Account Opening Charge Free Account Opening Guide",
+              "w_75": "Paytm Money Account Opening Charge Free",
+              "fs_125": "Paytm Money",
+              "small": "Account Opening Charge",
+              "text_black": "Free",
+              "no_gutters": "Account Opening Guide",
+              "col_12": "Account Opening Guide",
+              "btn": "Account Opening Guide",
+              "btn_url": "https://select.finology.in/broker/paytm-money/account-opening-process",
+              "_type": "col_12"
+            },
+            {
+              "card": "Mirae Asset Sharekhan Account Opening Charge Free Account Opening Guide",
+              "card_body": "Mirae Asset Sharekhan Account Opening Charge Free Account Opening Guide",
+              "w_75": "Mirae Asset Sharekhan Account Opening Charge Free",
+              "fs_125": "Mirae Asset Sharekhan",
+              "small": "Account Opening Charge",
+              "text_black": "Free",
+              "no_gutters": "Account Opening Guide",
+              "col_12": "Account Opening Guide",
+              "btn": "Account Opening Guide",
+              "btn_url": "https://select.finology.in/broker/mirae-asset-sharekhan/account-opening-process",
+              "_type": "col_12"
+            },
+            {
+              "card": "5paisa Account Opening Charge Free Account Opening Guide",
+              "card_body": "5paisa Account Opening Charge Free Account Opening Guide",
+              "w_75": "5paisa Account Opening Charge Free",
+              "fs_125": "5paisa",
+              "small": "Account Opening Charge",
+              "text_black": "Free",
+              "no_gutters": "Account Opening Guide",
+              "col_12": "Account Opening Guide",
+              "btn": "Account Opening Guide",
+              "btn_url": "https://select.finology.in/broker/5paisa/account-opening-process",
+              "_type": "col_12"
+            },
+            {
+              "card": "IIFL Account Opening Charge Free Account Opening Guide",
+              "card_body": "IIFL Account Opening Charge Free Account Opening Guide",
+              "w_75": "IIFL Account Opening Charge Free",
+              "fs_125": "IIFL",
+              "small": "Account Opening Charge",
+              "text_black": "Free",
+              "no_gutters": "Account Opening Guide",
+              "col_12": "Account Opening Guide",
+              "btn": "Account Opening Guide",
+              "btn_url": "https://select.finology.in/broker/iifl/account-opening-process",
+              "_type": "col_12"
+            },
+            {
+              "card": "Axis Direct Account Opening Charge ₹ 499 Account Opening Guide",
+              "card_body": "Axis Direct Account Opening Charge ₹ 499 Account Opening Guide",
+              "w_75": "Axis Direct Account Opening Charge ₹ 499",
+              "fs_125": "Axis Direct",
+              "small": "Account Opening Charge",
+              "text_black": "₹ 499",
+              "no_gutters": "Account Opening Guide",
+              "col_12": "Account Opening Guide",
+              "btn": "Account Opening Guide",
+              "btn_url": "https://select.finology.in/broker/axis-direct/account-opening-process",
+              "_type": "col_12"
+            },
+            {
+              "card": "Dhan Account Opening Charge Free Account Opening Guide",
+              "card_body": "Dhan Account Opening Charge Free Account Opening Guide",
+              "w_75": "Dhan Account Opening Charge Free",
+              "fs_125": "Dhan",
+              "small": "Account Opening Charge",
+              "text_black": "Free",
+              "no_gutters": "Account Opening Guide",
+              "col_12": "Account Opening Guide",
+              "btn": "Account Opening Guide",
+              "btn_url": "https://select.finology.in/broker/dhan/account-opening-process",
+              "_type": "col_12"
+            },
+            {
+              "card": "Choice Account Opening Charge Free Account Opening Guide",
+              "card_body": "Choice Account Opening Charge Free Account Opening Guide",
+              "w_75": "Choice Account Opening Charge Free",
+              "fs_125": "Choice",
+              "small": "Account Opening Charge",
+              "text_black": "Free",
+              "no_gutters": "Account Opening Guide",
+              "col_12": "Account Opening Guide",
+              "btn": "Account Opening Guide",
+              "btn_url": "https://select.finology.in/broker/choice/account-opening-process",
+              "_type": "col_12"
+            },
+            {
+              "card": "Nuvama Account Opening Charge Free Account Opening Guide",
+              "card_body": "Nuvama Account Opening Charge Free Account Opening Guide",
+              "w_75": "Nuvama Account Opening Charge Free",
+              "fs_125": "Nuvama",
+              "small": "Account Opening Charge",
+              "text_black": "Free",
+              "no_gutters": "Account Opening Guide",
+              "col_12": "Account Opening Guide",
+              "btn": "Account Opening Guide",
+              "btn_url": "https://select.finology.in/broker/nuvama/account-opening-process",
+              "_type": "col_12"
+            },
+            {
+              "card": "FYERS Account Opening Charge Free Account Opening Guide",
+              "card_body": "FYERS Account Opening Charge Free Account Opening Guide",
+              "w_75": "FYERS Account Opening Charge Free",
+              "fs_125": "FYERS",
+              "small": "Account Opening Charge",
+              "text_black": "Free",
+              "no_gutters": "Account Opening Guide",
+              "col_12": "Account Opening Guide",
+              "btn": "Account Opening Guide",
+              "btn_url": "https://select.finology.in/broker/fyers/account-opening-process",
+              "_type": "col_12"
+            },
+            {
+              "card": "m.Stock Account Opening Charge ₹0 Account Opening Guide",
+              "card_body": "m.Stock Account Opening Charge ₹0 Account Opening Guide",
+              "w_75": "m.Stock Account Opening Charge ₹0",
+              "fs_125": "m.Stock",
+              "small": "Account Opening Charge",
+              "text_black": "₹0",
+              "no_gutters": "Account Opening Guide",
+              "col_12": "Account Opening Guide",
+              "btn": "Account Opening Guide",
+              "btn_url": "https://select.finology.in/broker/mstock/account-opening-process",
+              "_type": "col_12"
+            },
+            {
+              "card": "Alice Blue Account Opening Charge Free Account Opening Guide",
+              "card_body": "Alice Blue Account Opening Charge Free Account Opening Guide",
+              "w_75": "Alice Blue Account Opening Charge Free",
+              "fs_125": "Alice Blue",
+              "small": "Account Opening Charge",
+              "text_black": "Free",
+              "no_gutters": "Account Opening Guide",
+              "col_12": "Account Opening Guide",
+              "btn": "Account Opening Guide",
+              "btn_url": "https://select.finology.in/broker/alice-blue/account-opening-process",
+              "_type": "col_12"
+            },
+            {
+              "card": "Anand Rathi Account Opening Charge Free Account Opening Guide",
+              "card_body": "Anand Rathi Account Opening Charge Free Account Opening Guide",
+              "w_75": "Anand Rathi Account Opening Charge Free",
+              "fs_125": "Anand Rathi",
+              "small": "Account Opening Charge",
+              "text_black": "Free",
+              "no_gutters": "Account Opening Guide",
+              "col_12": "Account Opening Guide",
+              "btn": "Account Opening Guide",
+              "btn_url": "https://select.finology.in/broker/anand-rathi/account-opening-process",
+              "_type": "col_12"
+            },
+            {
+              "card": "Shoonya Account Opening Charge ₹0 Account Opening Guide",
+              "card_body": "Shoonya Account Opening Charge ₹0 Account Opening Guide",
+              "w_75": "Shoonya Account Opening Charge ₹0",
+              "fs_125": "Shoonya",
+              "small": "Account Opening Charge",
+              "text_black": "₹0",
+              "no_gutters": "Account Opening Guide",
+              "col_12": "Account Opening Guide",
+              "btn": "Account Opening Guide",
+              "btn_url": "https://select.finology.in/broker/shoonya/account-opening-process",
+              "_type": "col_12"
+            },
+            {
+              "card": "Samco Account Opening Charge Free Account Opening Guide",
+              "card_body": "Samco Account Opening Charge Free Account Opening Guide",
+              "w_75": "Samco Account Opening Charge Free",
+              "fs_125": "Samco",
+              "small": "Account Opening Charge",
+              "text_black": "Free",
+              "no_gutters": "Account Opening Guide",
+              "col_12": "Account Opening Guide",
+              "btn": "Account Opening Guide",
+              "btn_url": "https://select.finology.in/broker/samco/account-opening-process",
+              "_type": "col_12"
+            },
+            {
+              "card": "Bajaj Broking Account Opening Charge Free Account Opening Guide",
+              "card_body": "Bajaj Broking Account Opening Charge Free Account Opening Guide",
+              "w_75": "Bajaj Broking Account Opening Charge Free",
+              "fs_125": "Bajaj Broking",
+              "small": "Account Opening Charge",
+              "text_black": "Free",
+              "no_gutters": "Account Opening Guide",
+              "col_12": "Account Opening Guide",
+              "btn": "Account Opening Guide",
+              "btn_url": "https://select.finology.in/broker/bajaj-broking/account-opening-process",
+              "_type": "col_12"
+            },
+            {
+              "card": "TradeSmart Online Account Opening Charge Free Account Opening Guide",
+              "card_body": "TradeSmart Online Account Opening Charge Free Account Opening Guide",
+              "w_75": "TradeSmart Online Account Opening Charge Free",
+              "fs_125": "TradeSmart Online",
+              "small": "Account Opening Charge",
+              "text_black": "Free",
+              "no_gutters": "Account Opening Guide",
+              "col_12": "Account Opening Guide",
+              "btn": "Account Opening Guide",
+              "btn_url": "https://select.finology.in/broker/tradesmart-online/account-opening-process",
+              "_type": "col_12"
+            },
+            {
+              "card": "Stoxkart Account Opening Charge ₹0 Account Opening Guide",
+              "card_body": "Stoxkart Account Opening Charge ₹0 Account Opening Guide",
+              "w_75": "Stoxkart Account Opening Charge ₹0",
+              "fs_125": "Stoxkart",
+              "small": "Account Opening Charge",
+              "text_black": "₹0",
+              "no_gutters": "Account Opening Guide",
+              "col_12": "Account Opening Guide",
+              "btn": "Account Opening Guide",
+              "btn_url": "https://select.finology.in/broker/stoxkart/account-opening-process",
+              "_type": "col_12"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Demat Account Opening Process",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "value": "Click on PDF Icon to download as PDF, click on Account Opening Guide to view the guide online or click on Full Details to read full review of a broker from this list."
+        }
+      ]
+    },
+    {
+      "heading": "Groww",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        }
+      ]
+    },
+    {
+      "heading": "Zerodha",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        }
+      ]
+    },
+    {
+      "heading": "Angel One",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        }
+      ]
+    },
+    {
+      "heading": "Upstox",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        }
+      ]
+    },
+    {
+      "heading": "ICICI Direct",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        }
+      ]
+    },
+    {
+      "heading": "HDFC Securities",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        }
+      ]
+    },
+    {
+      "heading": "Kotak Securities",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        }
+      ]
+    },
+    {
+      "heading": "Motilal Oswal",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        }
+      ]
+    },
+    {
+      "heading": "Paytm Money",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        }
+      ]
+    },
+    {
+      "heading": "Mirae Asset Sharekhan",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        }
+      ]
+    },
+    {
+      "heading": "5paisa",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        }
+      ]
+    },
+    {
+      "heading": "IIFL",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        }
+      ]
+    },
+    {
+      "heading": "Axis Direct",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        }
+      ]
+    },
+    {
+      "heading": "Dhan",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        }
+      ]
+    },
+    {
+      "heading": "Choice",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        }
+      ]
+    },
+    {
+      "heading": "Nuvama",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        }
+      ]
+    },
+    {
+      "heading": "FYERS",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        }
+      ]
+    },
+    {
+      "heading": "m.Stock",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        }
+      ]
+    },
+    {
+      "heading": "Alice Blue",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        }
+      ]
+    },
+    {
+      "heading": "Anand Rathi",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        }
+      ]
+    },
+    {
+      "heading": "Shoonya",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        }
+      ]
+    },
+    {
+      "heading": "Samco",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        }
+      ]
+    },
+    {
+      "heading": "Bajaj Broking",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        }
+      ]
+    },
+    {
+      "heading": "TradeSmart Online",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        }
+      ]
+    },
+    {
+      "heading": "Stoxkart",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "strong": "Key features of a Demat account include:",
+              "_type": "item"
+            },
+            {
+              "strong": "Regular Demat Account:",
+              "_type": "item"
+            },
+            {
+              "strong": "Repatriable Demat Account:",
+              "_type": "item"
+            },
+            {
+              "strong": "Non-Repatriable Demat Account:",
+              "_type": "item"
+            },
+            {
+              "strong": "Choose the Right Broker:",
+              "a": "right stockbroker",
+              "a_url": "https://select.finology.in/broker",
+              "span": "right stockbroker",
+              "_type": "item"
+            },
+            {
+              "strong": "Submit Your Documents:",
+              "_type": "item"
+            },
+            {
+              "strong": "Complete the Demat Account Opening Form:",
+              "_type": "item"
+            },
+            {
+              "strong": "Verification Process:",
+              "_type": "item"
+            },
+            {
+              "strong": "Receive Your Demat Account Number:",
+              "_type": "item"
+            },
+            {
+              "strong": "comparison tools",
+              "a": "comparison tools",
+              "a_url": "https://select.finology.in/compare",
+              "span": "comparison tools",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "In today's digital age, investing in the stock market has become more accessible than ever, and one essential tool every investor needs is a Demat account. Whether you are a beginner or a seasoned trader, having a Demat account makes managing your investments seamless, efficient, and secure. But with multiple options available, many people ask, how do I open a Demat account or which is the best Demat account for me?"
+        },
+        {
+          "type": "text",
+          "value": "This detailed guide walks you through everything you need to know—from understanding a Demat account and its benefits to a step-by-step process on opening a Demat account online."
+        }
+      ]
+    },
+    {
+      "heading": "What is a Demat Account?",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "value": "A Demat account, short for \"Dematerialised account\" is an electronic account used to hold financial securities such as stocks, bonds, mutual funds, and other assets in digital form. Before the introduction of Demat accounts, physical certificates were required to prove ownership of shares. However, with the advent of technology, holding securities electronically has simplified trading and investment processes."
+        },
+        {
+          "type": "text",
+          "value": "Key features of a Demat account include:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "p": "Safety and Security: No risk of losing physical certificates.",
+              "strong": "Safety and Security:",
+              "_type": "item"
+            },
+            {
+              "p": "Simplified Trading: Quick and easy buying, selling, and transfer of securities.",
+              "strong": "Simplified Trading:",
+              "_type": "item"
+            },
+            {
+              "p": "All-In-One Management: You can hold multiple types of investments (stocks, bonds, mutual funds) under one account.",
+              "strong": "All-In-One Management:",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Safety and Security: No risk of losing physical certificates."
+        },
+        {
+          "type": "text",
+          "value": "Simplified Trading: Quick and easy buying, selling, and transfer of securities."
+        },
+        {
+          "type": "text",
+          "value": "All-In-One Management: You can hold multiple types of investments (stocks, bonds, mutual funds) under one account."
+        }
+      ]
+    },
+    {
+      "heading": "Why Do You Need a Demat Account?",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "value": "Investing in the stock market without a Demat account is almost impossible today. Here are the key reasons why opening a Demat account is essential:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "p": "Safe Storage of Investments: Your shares are stored digitally, ensuring their safety from damage, theft, or loss.",
+              "strong": "Safe Storage of Investments:",
+              "_type": "item"
+            },
+            {
+              "p": "Easy Access to Trading: A Demat account allows you to trade seamlessly. Buy or sell shares with a few clicks without dealing with the physical exchange of documents.",
+              "strong": "Easy Access to Trading:",
+              "_type": "item"
+            },
+            {
+              "p": "Participation in IPOs and Bonds: Having a Demat account is necessary if you want to invest in Initial Public Offerings (IPOs) or government/corporate bonds.",
+              "strong": "Participation in IPOs and Bonds:",
+              "_type": "item"
+            },
+            {
+              "p": "Ease of Transfer: You can easily transfer securities between accounts and to other investors without paperwork hassles.",
+              "strong": "Ease of Transfer:",
+              "_type": "item"
+            },
+            {
+              "p": "Portfolio Consolidation: A Demat account lets you hold all your financial assets in one place, giving you better control and visibility over your investments.",
+              "strong": "Portfolio Consolidation:",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Safe Storage of Investments: Your shares are stored digitally, ensuring their safety from damage, theft, or loss."
+        },
+        {
+          "type": "text",
+          "value": "Easy Access to Trading: A Demat account allows you to trade seamlessly. Buy or sell shares with a few clicks without dealing with the physical exchange of documents."
+        },
+        {
+          "type": "text",
+          "value": "Participation in IPOs and Bonds: Having a Demat account is necessary if you want to invest in Initial Public Offerings (IPOs) or government/corporate bonds."
+        },
+        {
+          "type": "text",
+          "value": "Ease of Transfer: You can easily transfer securities between accounts and to other investors without paperwork hassles."
+        },
+        {
+          "type": "text",
+          "value": "Portfolio Consolidation: A Demat account lets you hold all your financial assets in one place, giving you better control and visibility over your investments."
+        }
+      ]
+    },
+    {
+      "heading": "Types of Demat Accounts",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "value": "Before opening a Demat account, it's important to understand the types available based on your needs:"
+        },
+        {
+          "type": "text",
+          "value": "1. Regular Demat Account: Best suited for Indian residents who want to trade shares, bonds, and mutual funds."
+        },
+        {
+          "type": "text",
+          "value": "2. Repatriable Demat Account: This type of Demat account allows NRIs (Non-Resident Indians) to transfer funds abroad. It requires linking with an NRE (Non-Resident External) bank account."
+        },
+        {
+          "type": "text",
+          "value": "3. Non-Repatriable Demat Account: NRIs can use this account to invest in India, but funds from this account cannot be repatriated. It must be linked with an NRO (Non-Resident Ordinary) bank account."
+        }
+      ]
+    },
+    {
+      "heading": "Documents Required for Demat Account Opening",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "value": "Before you open a Demat account, make sure you have the following documents ready for a smooth and hassle-free process:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "p": "Proof of Identity (POI): Aadhaar card, PAN card, Passport, Voter ID, or Driving License.",
+              "strong": "Proof of Identity (POI):",
+              "_type": "item"
+            },
+            {
+              "p": "Proof of Address (POA): Utility bills, bank passbook, ration card, or property tax receipt.",
+              "strong": "Proof of Address (POA):",
+              "_type": "item"
+            },
+            {
+              "p": "Proof of Income: (For trading in derivatives) Salary slips, bank statements, or income tax returns.",
+              "strong": "Proof of Income:",
+              "_type": "item"
+            },
+            {
+              "p": "Bank Account Details: Cancelled cheque or bank statement.",
+              "strong": "Bank Account Details:",
+              "_type": "item"
+            },
+            {
+              "p": "Passport-sized Photographs: 2–3 recent photos for documentation.",
+              "strong": "Passport-sized Photographs:",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Proof of Identity (POI): Aadhaar card, PAN card, Passport, Voter ID, or Driving License."
+        },
+        {
+          "type": "text",
+          "value": "Proof of Address (POA): Utility bills, bank passbook, ration card, or property tax receipt."
+        },
+        {
+          "type": "text",
+          "value": "Proof of Income: (For trading in derivatives) Salary slips, bank statements, or income tax returns."
+        },
+        {
+          "type": "text",
+          "value": "Bank Account Details: Cancelled cheque or bank statement."
+        },
+        {
+          "type": "text",
+          "value": "Passport-sized Photographs: 2–3 recent photos for documentation."
+        }
+      ]
+    },
+    {
+      "heading": "How to Open a Demat Account Online: Step-by-Step Guide",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "value": "1. Choose the Right Broker: To begin, it’s crucial to pick the right stockbroker or financial institution. You want to choose a broker offering the best services tailored to your needs, such as low brokerage fees, user-friendly platforms, and good customer support. With Finology Select, easily compare the best Demat accounts available to make an informed decision. make it easier by comparing With Finology Select, easily compare the best Demat accounts available to make an informed decision."
+        },
+        {
+          "type": "text",
+          "value": "2. Submit Your Documents: To open a Demat account, you’ll need to upload the required documents for KYC (Know Your Customer) verification. Most online platforms allow you to submit documents electronically, ensuring a quick and easy process."
+        },
+        {
+          "type": "text",
+          "value": "3. Complete the Demat Account Opening Form: Fill out the application form online. Ensure you provide accurate details such as name, address, contact details, and PAN information."
+        },
+        {
+          "type": "text",
+          "value": "4. Verification Process: After submission, your broker will conduct a KYC verification to ensure your identity and eligibility. Some brokers offer video KYC for faster processing."
+        },
+        {
+          "type": "text",
+          "value": "5. Receive Your Demat Account Number: Once your verification is complete, you will receive your Demat account number, also known as Beneficiary Owner Identification (BO ID). This number is required to manage your securities."
+        }
+      ]
+    },
+    {
+      "heading": "How can Finology Select help you open a Demat account?",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "value": "While the Demat account opening process is relatively simple, choosing the right broker can be challenging due to the multitude of options. This is where Finology Select can help:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "p": "Compare Top Brokers: Finology Select curates a list of the best Demat accounts tailored to your preferences. Whether you prioritize low brokerage, better customer support, or advanced trading platforms, they provide side-by-side comparisons to help you decide.",
+              "strong": "Compare Top Brokers:",
+              "_type": "item"
+            },
+            {
+              "p": "Brokerage Cost Breakdown: Selecting the wrong broker may lead to excessive fees. Finology Select offers a transparent comparison of brokerage fees and hidden charges, ensuring you pick an account that suits your budget.",
+              "strong": "Brokerage Cost Breakdown:",
+              "a": "Finology Select",
+              "a_url": "https://select.finology.in/",
+              "span": "Finology Select",
+              "_type": "item"
+            },
+            {
+              "p": "KYC Assistance: The platform guides you step-by-step through the KYC process, making document submission and verification seamless.",
+              "strong": "KYC Assistance:",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Compare Top Brokers: Finology Select curates a list of the best Demat accounts tailored to your preferences. Whether you prioritize low brokerage, better customer support, or advanced trading platforms, they provide side-by-side comparisons to help you decide."
+        },
+        {
+          "type": "text",
+          "value": "Brokerage Cost Breakdown: Selecting the wrong broker may lead to excessive fees. Finology Select offers a transparent comparison of brokerage fees and hidden charges, ensuring you pick an account that suits your budget."
+        },
+        {
+          "type": "text",
+          "value": "KYC Assistance: The platform guides you step-by-step through the KYC process, making document submission and verification seamless."
+        },
+        {
+          "type": "text",
+          "value": "By using Select’s powerful comparison tools , you can easily find and open the best Demat account for your needs."
+        }
+      ]
+    },
+    {
+      "heading": "Benefits of Opening a Demat Account Online",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "value": "Opening a Demat account online has never been easier. Here are some key benefits:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "p": "Convenience: You can complete the entire process from the comfort of your home without visiting any physical branch.",
+              "strong": "Convenience:",
+              "_type": "item"
+            },
+            {
+              "p": "Faster Account Opening: Online processes are much quicker, with most brokers offering same-day account activation.",
+              "strong": "Faster Account Opening:",
+              "_type": "item"
+            },
+            {
+              "p": "Seamless KYC: Video KYC or Aadhaar-based e-KYC makes verification quick and paperless.",
+              "strong": "Seamless KYC:",
+              "_type": "item"
+            },
+            {
+              "p": "24/7 Access: Once your Demat account is open, you can access it anytime, anywhere using your smartphone or laptop.",
+              "strong": "24/7 Access:",
+              "_type": "item"
+            },
+            {
+              "p": "Lower Costs: Many brokers offer lower fees and charges for accounts opened online compared to traditional offline methods.",
+              "strong": "Lower Costs:",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Convenience: You can complete the entire process from the comfort of your home without visiting any physical branch."
+        },
+        {
+          "type": "text",
+          "value": "Faster Account Opening: Online processes are much quicker, with most brokers offering same-day account activation."
+        },
+        {
+          "type": "text",
+          "value": "Seamless KYC: Video KYC or Aadhaar-based e-KYC makes verification quick and paperless."
+        },
+        {
+          "type": "text",
+          "value": "24/7 Access: Once your Demat account is open, you can access it anytime, anywhere using your smartphone or laptop."
+        },
+        {
+          "type": "text",
+          "value": "Lower Costs: Many brokers offer lower fees and charges for accounts opened online compared to traditional offline methods."
+        }
+      ]
+    },
+    {
+      "heading": "How to Choose the Best Demat Account?",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "value": "When it comes to choosing the best Demat account, consider the following factors:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "p": "Brokerage Charges: Some brokers charge a percentage of your trade value, while others charge a flat fee. Choose a broker with a fee structure that matches your trading volume.",
+              "strong": "Brokerage Charges:",
+              "_type": "item"
+            },
+            {
+              "p": "Account Maintenance Fees (AMC): Check whether the broker charges an annual fee for maintaining your Demat account. Some brokers offer zero AMC for the first year or for certain types of accounts.",
+              "strong": "Account Maintenance Fees (AMC):",
+              "_type": "item"
+            },
+            {
+              "p": "User Interface and Trading Platform: Opt for a broker that offers an intuitive and easy-to-use trading platform, whether through a mobile app or web interface.",
+              "strong": "User Interface and Trading Platform:",
+              "_type": "item"
+            },
+            {
+              "p": "Customer Support: Reliable customer support can make a big difference, especially for new investors.",
+              "strong": "Customer Support:",
+              "_type": "item"
+            },
+            {
+              "p": "Additional Services: Some brokers offer value-added services such as research reports, stock recommendations, or advisory services to help you make informed decisions.",
+              "strong": "Additional Services:",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Brokerage Charges: Some brokers charge a percentage of your trade value, while others charge a flat fee. Choose a broker with a fee structure that matches your trading volume."
+        },
+        {
+          "type": "text",
+          "value": "Account Maintenance Fees (AMC): Check whether the broker charges an annual fee for maintaining your Demat account. Some brokers offer zero AMC for the first year or for certain types of accounts."
+        },
+        {
+          "type": "text",
+          "value": "User Interface and Trading Platform: Opt for a broker that offers an intuitive and easy-to-use trading platform, whether through a mobile app or web interface."
+        },
+        {
+          "type": "text",
+          "value": "Customer Support: Reliable customer support can make a big difference, especially for new investors."
+        },
+        {
+          "type": "text",
+          "value": "Additional Services: Some brokers offer value-added services such as research reports, stock recommendations, or advisory services to help you make informed decisions."
+        }
+      ]
+    },
+    {
+      "heading": "Frequently Asked Questions",
+      "level": "h5",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "card_header": "1.  What is a Demat Account?",
+              "mb_0": "1.  What is a Demat Account?",
+              "btn": "1.  What is a Demat Account?",
+              "faq_header": "1.  What is a Demat Account?",
+              "m_fs1": "1.  What is a Demat Account?",
+              "collapse": "Demat account or dematerialized account is an account that holds financial securities, both debt & equity, in electronic form. Demat accounts can be used to hold equity shares, ETFs, mutual funds, bonds, and government securities. Demat accounts are just like banks, wherein every buy and sell gets credited or debited directly into the account. Basically, whenever you buy a stock, the shares get credited to your demat account.",
+              "card_body": "Demat account or dematerialized account is an account that holds financial securities, both debt & equity, in electronic form. Demat accounts can be used to hold equity shares, ETFs, mutual funds, bonds, and government securities. Demat accounts are just like banks, wherein every buy and sell gets credited or debited directly into the account. Basically, whenever you buy a stock, the shares get credited to your demat account.",
+              "faq_body": "Demat account or dematerialized account is an account that holds financial securities, both debt & equity, in electronic form. Demat accounts can be used to hold equity shares, ETFs, mutual funds, bonds, and government securities. Demat accounts are just like banks, wherein every buy and sell gets credited or debited directly into the account. Basically, whenever you buy a stock, the shares get credited to your demat account.",
+              "p": "Demat account or dematerialized account is an account that holds financial securities, both debt & equity, in electronic form. Demat accounts can be used to hold equity shares, ETFs, mutual funds, bonds, and government securities. Demat accounts are just like banks, wherein every buy and sell gets credited or debited directly into the account. Basically, whenever you buy a stock, the shares get credited to your demat account.",
+              "_type": "card"
+            },
+            {
+              "card_header": "2.  How to open a Demat account?",
+              "mb_0": "2.  How to open a Demat account?",
+              "btn": "2.  How to open a Demat account?",
+              "faq_header": "2.  How to open a Demat account?",
+              "m_fs1": "2.  How to open a Demat account?",
+              "collapse": "For opening a demat account and trading account, you need to be at least 18 years old. In case you are a minor, a legal guardian will be required for opening the account. Despite your age, this will allow you to operate in shares and securities. Additionally, you will require a pan card for opening a demat account. The following steps are to be followed to open a demat account: For opening a demat account, contact the depository participant or DP, the details of which can be obtained from the official Central Depository Service or National Securities Depository Limited. For opening a trading account, approach a stock broker or broking firm. Provide proofs such as address proof, PAN card, ID proof, etc. and fill in the KYC form. In the case of a Demat account, you will be required to sign an agreement. Do not forget to get a copy of the same. For a trading account, you will have to undergo a verification process. After a few days, your trading and demat account will be set and ready to be activated and used.",
+              "card_body": "For opening a demat account and trading account, you need to be at least 18 years old. In case you are a minor, a legal guardian will be required for opening the account. Despite your age, this will allow you to operate in shares and securities. Additionally, you will require a pan card for opening a demat account. The following steps are to be followed to open a demat account: For opening a demat account, contact the depository participant or DP, the details of which can be obtained from the official Central Depository Service or National Securities Depository Limited. For opening a trading account, approach a stock broker or broking firm. Provide proofs such as address proof, PAN card, ID proof, etc. and fill in the KYC form. In the case of a Demat account, you will be required to sign an agreement. Do not forget to get a copy of the same. For a trading account, you will have to undergo a verification process. After a few days, your trading and demat account will be set and ready to be activated and used.",
+              "faq_body": "For opening a demat account and trading account, you need to be at least 18 years old. In case you are a minor, a legal guardian will be required for opening the account. Despite your age, this will allow you to operate in shares and securities. Additionally, you will require a pan card for opening a demat account. The following steps are to be followed to open a demat account: For opening a demat account, contact the depository participant or DP, the details of which can be obtained from the official Central Depository Service or National Securities Depository Limited. For opening a trading account, approach a stock broker or broking firm. Provide proofs such as address proof, PAN card, ID proof, etc. and fill in the KYC form. In the case of a Demat account, you will be required to sign an agreement. Do not forget to get a copy of the same. For a trading account, you will have to undergo a verification process. After a few days, your trading and demat account will be set and ready to be activated and used.",
+              "p": "For opening a demat account, contact the depository participant or DP, the details of which can be obtained from the official Central Depository Service or National Securities Depository Limited. For opening a trading account, approach a stock broker or broking firm.",
+              "a": "opening a demat account",
+              "a_url": "https://select.finology.in/demat-account-opening",
+              "ol": "For opening a demat account, contact the depository participant or DP, the details of which can be obtained from the official Central Depository Service or National Securities Depository Limited. For opening a trading account, approach a stock broker or broking firm. Provide proofs such as address proof, PAN card, ID proof, etc. and fill in the KYC form. In the case of a Demat account, you will be required to sign an agreement. Do not forget to get a copy of the same. For a trading account, you will have to undergo a verification process. After a few days, your trading and demat account will be set and ready to be activated and used.",
+              "li": "For opening a demat account, contact the depository participant or DP, the details of which can be obtained from the official Central Depository Service or National Securities Depository Limited. For opening a trading account, approach a stock broker or broking firm.",
+              "_type": "card"
+            },
+            {
+              "card_header": "3.  Can I open a Demat account online?",
+              "mb_0": "3.  Can I open a Demat account online?",
+              "btn": "3.  Can I open a Demat account online?",
+              "faq_header": "3.  Can I open a Demat account online?",
+              "m_fs1": "3.  Can I open a Demat account online?",
+              "collapse": "Yes, you can open a Demat account online. As a matter of fact, online stock brokers are a preferred choice for beginners when they wish to start investing. Most of the demat account documentation is also submitted online which eases the whole process. But the Power of Attorney needs to be signed in its physical format. It is usually received in the mail and needs to be sent back to the brokers.",
+              "card_body": "Yes, you can open a Demat account online. As a matter of fact, online stock brokers are a preferred choice for beginners when they wish to start investing. Most of the demat account documentation is also submitted online which eases the whole process. But the Power of Attorney needs to be signed in its physical format. It is usually received in the mail and needs to be sent back to the brokers.",
+              "faq_body": "Yes, you can open a Demat account online. As a matter of fact, online stock brokers are a preferred choice for beginners when they wish to start investing. Most of the demat account documentation is also submitted online which eases the whole process. But the Power of Attorney needs to be signed in its physical format. It is usually received in the mail and needs to be sent back to the brokers.",
+              "p": "Yes, you can open a Demat account online. As a matter of fact, online stock brokers are a preferred choice for beginners when they wish to start investing. Most of the demat account documentation is also submitted online which eases the whole process. But the Power of Attorney needs to be signed in its physical format. It is usually received in the mail and needs to be sent back to the brokers.",
+              "a": "stock brokers",
+              "a_url": "https://select.finology.in/broker",
+              "_type": "card"
+            },
+            {
+              "card_header": "4.  What are the minimum and maximum age limits for opening a Demat account?",
+              "mb_0": "4.  What are the minimum and maximum age limits for opening a Demat account?",
+              "btn": "4.  What are the minimum and maximum age limits for opening a Demat account?",
+              "faq_header": "4.  What are the minimum and maximum age limits for opening a Demat account?",
+              "m_fs1": "4.  What are the minimum and maximum age limits for opening a Demat account?",
+              "collapse": "Usually, it is a common misconception that minors cannot enter the stock market, there is no such thing as an age limit when it comes to investing. Both adults and minors are allowed to open Demat accounts. With minors, once the guardians provide with the required documents, the account can be opened under their name also. Thus, there is no maximum or minimum age for opening a Demat account.",
+              "card_body": "Usually, it is a common misconception that minors cannot enter the stock market, there is no such thing as an age limit when it comes to investing. Both adults and minors are allowed to open Demat accounts. With minors, once the guardians provide with the required documents, the account can be opened under their name also. Thus, there is no maximum or minimum age for opening a Demat account.",
+              "faq_body": "Usually, it is a common misconception that minors cannot enter the stock market, there is no such thing as an age limit when it comes to investing. Both adults and minors are allowed to open Demat accounts. With minors, once the guardians provide with the required documents, the account can be opened under their name also. Thus, there is no maximum or minimum age for opening a Demat account.",
+              "p": "Usually, it is a common misconception that minors cannot enter the stock market, there is no such thing as an age limit when it comes to investing. Both adults and minors are allowed to open Demat accounts. With minors, once the guardians provide with the required documents, the account can be opened under their name also. Thus, there is no maximum or minimum age for opening a Demat account.",
+              "_type": "card"
+            },
+            {
+              "card_header": "5.  What are the charges of a Demat account?",
+              "mb_0": "5.  What are the charges of a Demat account?",
+              "btn": "5.  What are the charges of a Demat account?",
+              "faq_header": "5.  What are the charges of a Demat account?",
+              "m_fs1": "5.  What are the charges of a Demat account?",
+              "collapse": "The demat account charges differ from DP to DP and the value of transactions. Starting from Rs 200, these charges also depend upon the value of holdings that the demat account owner possesses. Apart from charges for opening a demat account, there might also be an annual maintenance charge and transaction fees for your demat account, which again, will differ from DP to DP.",
+              "card_body": "The demat account charges differ from DP to DP and the value of transactions. Starting from Rs 200, these charges also depend upon the value of holdings that the demat account owner possesses. Apart from charges for opening a demat account, there might also be an annual maintenance charge and transaction fees for your demat account, which again, will differ from DP to DP.",
+              "faq_body": "The demat account charges differ from DP to DP and the value of transactions. Starting from Rs 200, these charges also depend upon the value of holdings that the demat account owner possesses. Apart from charges for opening a demat account, there might also be an annual maintenance charge and transaction fees for your demat account, which again, will differ from DP to DP.",
+              "p": "The demat account charges differ from DP to DP and the value of transactions. Starting from Rs 200, these charges also depend upon the value of holdings that the demat account owner possesses.",
+              "_type": "card"
+            },
+            {
+              "card_header": "6.  How can I open a Demat account for free?",
+              "mb_0": "6.  How can I open a Demat account for free?",
+              "btn": "6.  How can I open a Demat account for free?",
+              "faq_header": "6.  How can I open a Demat account for free?",
+              "m_fs1": "6.  How can I open a Demat account for free?",
+              "collapse": "Demat account opening fees may affect the investor's decision related to whether to open an account or not. To reduce this pressure many brokerage institutions take no charge for opening an account. Account opening charges can be free but the company's annual maintenance charges vary with each demat account.",
+              "card_body": "Demat account opening fees may affect the investor's decision related to whether to open an account or not. To reduce this pressure many brokerage institutions take no charge for opening an account. Account opening charges can be free but the company's annual maintenance charges vary with each demat account.",
+              "faq_body": "Demat account opening fees may affect the investor's decision related to whether to open an account or not. To reduce this pressure many brokerage institutions take no charge for opening an account. Account opening charges can be free but the company's annual maintenance charges vary with each demat account.",
+              "p": "Demat account opening fees may affect the investor's decision related to whether to open an account or not. To reduce this pressure many brokerage institutions take no charge for opening an account. Account opening charges can be free but the company's annual maintenance charges vary with each demat account.",
+              "_type": "card"
+            },
+            {
+              "card_header": "7.  Can I open a Demat account without Aadhaar?",
+              "mb_0": "7.  Can I open a Demat account without Aadhaar?",
+              "btn": "7.  Can I open a Demat account without Aadhaar?",
+              "faq_header": "7.  Can I open a Demat account without Aadhaar?",
+              "m_fs1": "7.  Can I open a Demat account without Aadhaar?",
+              "collapse": "It is possible to open a demat account without aadhaar card, but it can only be done offline. However, when opening the demat account online, it is advisable to use an e-aadhaar card for seamless and quick verification of the necessary details. Currently, it is not mandatory to link the Aadhar card with the demat account, yet it can be submitted as a valid identity proof along with mandatory proof of address and proof of income by submitting any of the following documents: Proof of Identity: PAN card with a valid photograph. Voter ID card / Passport / Driving Licence/ Aadhaar card. Identity card with a valid photo, Public Sector Undertakings, Scheduled Commercial Banks etc. Proof of Address: Passport/ Voter’s Identity Card/ Ration Card/ Registered Lease document or Sale Agreement of Residence/ Driving License/ Flat Maintenance bill/ Insurance Copy. Bank Passbook which is not more than three months old. Utility bills like landline telephone bill, electricity/ gas bill which is not more than three months old. Self-declaration of the new address given by judges of the High Court or Supreme Court. Address proof which is issued by bank managers of Scheduled Commercial Banks/ Scheduled. Cooperative Bank/ Multinational Foreign Banks, Gazetted Officer / Notary public, Member of Legislative Assembly, Member of Parliament. Identity card containing address which is issued by Central/ State Government and its Departments, Statutory/ Regulatory Authorities, PSUs, Scheduled Commercial Banks etc. Proof of Income: Salary Slip of the current month or Form 16. Photocopy of the Income Tax Return (ITR) acknowledgement slip submitted to the Income Tax Department during tax filing. Latest statement of a bank account containing the income history of the last 6 months. Certificate of Net Worth or photocopy of the annual statement of accounts authenticated by a Chartered Accountant. A statement of Demat Account holdings with an eligible DP.",
+              "card_body": "It is possible to open a demat account without aadhaar card, but it can only be done offline. However, when opening the demat account online, it is advisable to use an e-aadhaar card for seamless and quick verification of the necessary details. Currently, it is not mandatory to link the Aadhar card with the demat account, yet it can be submitted as a valid identity proof along with mandatory proof of address and proof of income by submitting any of the following documents: Proof of Identity: PAN card with a valid photograph. Voter ID card / Passport / Driving Licence/ Aadhaar card. Identity card with a valid photo, Public Sector Undertakings, Scheduled Commercial Banks etc. Proof of Address: Passport/ Voter’s Identity Card/ Ration Card/ Registered Lease document or Sale Agreement of Residence/ Driving License/ Flat Maintenance bill/ Insurance Copy. Bank Passbook which is not more than three months old. Utility bills like landline telephone bill, electricity/ gas bill which is not more than three months old. Self-declaration of the new address given by judges of the High Court or Supreme Court. Address proof which is issued by bank managers of Scheduled Commercial Banks/ Scheduled. Cooperative Bank/ Multinational Foreign Banks, Gazetted Officer / Notary public, Member of Legislative Assembly, Member of Parliament. Identity card containing address which is issued by Central/ State Government and its Departments, Statutory/ Regulatory Authorities, PSUs, Scheduled Commercial Banks etc. Proof of Income: Salary Slip of the current month or Form 16. Photocopy of the Income Tax Return (ITR) acknowledgement slip submitted to the Income Tax Department during tax filing. Latest statement of a bank account containing the income history of the last 6 months. Certificate of Net Worth or photocopy of the annual statement of accounts authenticated by a Chartered Accountant. A statement of Demat Account holdings with an eligible DP.",
+              "faq_body": "It is possible to open a demat account without aadhaar card, but it can only be done offline. However, when opening the demat account online, it is advisable to use an e-aadhaar card for seamless and quick verification of the necessary details. Currently, it is not mandatory to link the Aadhar card with the demat account, yet it can be submitted as a valid identity proof along with mandatory proof of address and proof of income by submitting any of the following documents: Proof of Identity: PAN card with a valid photograph. Voter ID card / Passport / Driving Licence/ Aadhaar card. Identity card with a valid photo, Public Sector Undertakings, Scheduled Commercial Banks etc. Proof of Address: Passport/ Voter’s Identity Card/ Ration Card/ Registered Lease document or Sale Agreement of Residence/ Driving License/ Flat Maintenance bill/ Insurance Copy. Bank Passbook which is not more than three months old. Utility bills like landline telephone bill, electricity/ gas bill which is not more than three months old. Self-declaration of the new address given by judges of the High Court or Supreme Court. Address proof which is issued by bank managers of Scheduled Commercial Banks/ Scheduled. Cooperative Bank/ Multinational Foreign Banks, Gazetted Officer / Notary public, Member of Legislative Assembly, Member of Parliament. Identity card containing address which is issued by Central/ State Government and its Departments, Statutory/ Regulatory Authorities, PSUs, Scheduled Commercial Banks etc. Proof of Income: Salary Slip of the current month or Form 16. Photocopy of the Income Tax Return (ITR) acknowledgement slip submitted to the Income Tax Department during tax filing. Latest statement of a bank account containing the income history of the last 6 months. Certificate of Net Worth or photocopy of the annual statement of accounts authenticated by a Chartered Accountant. A statement of Demat Account holdings with an eligible DP.",
+              "p": "It is possible to open a demat account without aadhaar card, but it can only be done offline. However, when opening the demat account online, it is advisable to use an e-aadhaar card for seamless and quick verification of the necessary details.",
+              "ul": "Proof of Identity:",
+              "li": "Proof of Identity:",
+              "_type": "card"
+            },
+            {
+              "card_header": "8.  Can a Pvt. Ltd company open a Demat account?",
+              "mb_0": "8.  Can a Pvt. Ltd company open a Demat account?",
+              "btn": "8.  Can a Pvt. Ltd company open a Demat account?",
+              "faq_header": "8.  Can a Pvt. Ltd company open a Demat account?",
+              "m_fs1": "8.  Can a Pvt. Ltd company open a Demat account?",
+              "collapse": "The demat account charges differ from DP to DP and the value of transactions. However, unlike individual investors, private companies do not have the option to open a demat account online; rather they can only open the account through an offline process. The documentation required to open the account is quite different as compared to individual investors and with the required documentation and process , a private limited company can participate in the buying and selling of shares in the stock market. However, it is important to ensure that it is in line with the company’s Articles of Association (AOA) & Memorandum of Association (MOA) and it complies with RBI regulations.",
+              "card_body": "The demat account charges differ from DP to DP and the value of transactions. However, unlike individual investors, private companies do not have the option to open a demat account online; rather they can only open the account through an offline process. The documentation required to open the account is quite different as compared to individual investors and with the required documentation and process , a private limited company can participate in the buying and selling of shares in the stock market. However, it is important to ensure that it is in line with the company’s Articles of Association (AOA) & Memorandum of Association (MOA) and it complies with RBI regulations.",
+              "faq_body": "The demat account charges differ from DP to DP and the value of transactions. However, unlike individual investors, private companies do not have the option to open a demat account online; rather they can only open the account through an offline process. The documentation required to open the account is quite different as compared to individual investors and with the required documentation and process , a private limited company can participate in the buying and selling of shares in the stock market. However, it is important to ensure that it is in line with the company’s Articles of Association (AOA) & Memorandum of Association (MOA) and it complies with RBI regulations.",
+              "p": "The demat account charges differ from DP to DP and the value of transactions. However, unlike individual investors, private companies do not have the option to open a demat account online; rather they can only open the account through an offline process.",
+              "a": "documentation and process",
+              "a_url": "https://select.finology.in/faq",
+              "_type": "card"
+            },
+            {
+              "card_header": "9.  What are the features and benefits of Demat accounts?",
+              "mb_0": "9.  What are the features and benefits of Demat accounts?",
+              "btn": "9.  What are the features and benefits of Demat accounts?",
+              "faq_header": "9.  What are the features and benefits of Demat accounts?",
+              "m_fs1": "9.  What are the features and benefits of Demat accounts?",
+              "collapse": "Features of Demat account: Converts physical share certificates into electronic form easier and faster. If required, electronic forms of securities can also be converted into physical certificates. Easy freezing of Demat accounts by the holder to prevent any unwanted credit or debit of shares. Shares can be easily and smoothly transferred through DIS (Delivery Instruction Slip) and RIS (Receipt Instruction Slip). DIS slip also can be sent to the depository participant online instead of manual transfer. Demat accounts provide easy access and account holders can check on their account through smartphones, computers, laptops, basically with any device that has an internet connection. Benefits of Demat account: Offers secure storage for your stocks, hence reducing the risk of forgery and loss/damage. Ensures a seamless and swift transfer of shares. Once you've secured a trade, those shares are transferred automatically to your account. Trading can be done on the go, even with your smartphone. Eliminates the costs of registrations like stamp duty and handling charges Eliminates excessive, lengthy paperwork.",
+              "card_body": "Features of Demat account: Converts physical share certificates into electronic form easier and faster. If required, electronic forms of securities can also be converted into physical certificates. Easy freezing of Demat accounts by the holder to prevent any unwanted credit or debit of shares. Shares can be easily and smoothly transferred through DIS (Delivery Instruction Slip) and RIS (Receipt Instruction Slip). DIS slip also can be sent to the depository participant online instead of manual transfer. Demat accounts provide easy access and account holders can check on their account through smartphones, computers, laptops, basically with any device that has an internet connection. Benefits of Demat account: Offers secure storage for your stocks, hence reducing the risk of forgery and loss/damage. Ensures a seamless and swift transfer of shares. Once you've secured a trade, those shares are transferred automatically to your account. Trading can be done on the go, even with your smartphone. Eliminates the costs of registrations like stamp duty and handling charges Eliminates excessive, lengthy paperwork.",
+              "faq_body": "Features of Demat account: Converts physical share certificates into electronic form easier and faster. If required, electronic forms of securities can also be converted into physical certificates. Easy freezing of Demat accounts by the holder to prevent any unwanted credit or debit of shares. Shares can be easily and smoothly transferred through DIS (Delivery Instruction Slip) and RIS (Receipt Instruction Slip). DIS slip also can be sent to the depository participant online instead of manual transfer. Demat accounts provide easy access and account holders can check on their account through smartphones, computers, laptops, basically with any device that has an internet connection. Benefits of Demat account: Offers secure storage for your stocks, hence reducing the risk of forgery and loss/damage. Ensures a seamless and swift transfer of shares. Once you've secured a trade, those shares are transferred automatically to your account. Trading can be done on the go, even with your smartphone. Eliminates the costs of registrations like stamp duty and handling charges Eliminates excessive, lengthy paperwork.",
+              "p": "Demat accounts provide easy access and account holders can check on their account through smartphones, computers, laptops, basically with any device that has an internet connection.",
+              "ul": "Converts physical share certificates into electronic form easier and faster. If required, electronic forms of securities can also be converted into physical certificates. Easy freezing of Demat accounts by the holder to prevent any unwanted credit or debit of shares. Shares can be easily and smoothly transferred through DIS (Delivery Instruction Slip) and RIS (Receipt Instruction Slip). DIS slip also can be sent to the depository participant online instead of manual transfer. Demat accounts provide easy access and account holders can check on their account through smartphones, computers, laptops, basically with any device that has an internet connection.",
+              "li": "Demat accounts provide easy access and account holders can check on their account through smartphones, computers, laptops, basically with any device that has an internet connection.",
+              "_type": "card"
+            },
+            {
+              "card_header": "10.  How much time does it take to open a Demat account?",
+              "mb_0": "10.  How much time does it take to open a Demat account?",
+              "btn": "10.  How much time does it take to open a Demat account?",
+              "faq_header": "10.  How much time does it take to open a Demat account?",
+              "m_fs1": "10.  How much time does it take to open a Demat account?",
+              "collapse": "Once you’re done with the initial process by submitting the complete account opening form and have uploaded all the documents for verification, it takes about 12-24 hours for the demat account to open. However, the maximum time bracket under which the Demat account gets activated is around 48 hours to 72 hours. This can also depend on the stock broker or institution.",
+              "card_body": "Once you’re done with the initial process by submitting the complete account opening form and have uploaded all the documents for verification, it takes about 12-24 hours for the demat account to open. However, the maximum time bracket under which the Demat account gets activated is around 48 hours to 72 hours. This can also depend on the stock broker or institution.",
+              "faq_body": "Once you’re done with the initial process by submitting the complete account opening form and have uploaded all the documents for verification, it takes about 12-24 hours for the demat account to open. However, the maximum time bracket under which the Demat account gets activated is around 48 hours to 72 hours. This can also depend on the stock broker or institution.",
+              "p": "Once you’re done with the initial process by submitting the complete account opening form and have uploaded all the documents for verification, it takes about 12-24 hours for the demat account to open.",
+              "_type": "card"
+            },
+            {
+              "card_header": "11.  Can I link a Demat & trading account?",
+              "mb_0": "11.  Can I link a Demat & trading account?",
+              "btn": "11.  Can I link a Demat & trading account?",
+              "faq_header": "11.  Can I link a Demat & trading account?",
+              "m_fs1": "11.  Can I link a Demat & trading account?",
+              "collapse": "Linking the two accounts makes transactions easier as you will not have to provide the details of your Demat account, every time you make a transaction. Hence, you can link the Demat account with the trading account. After linking, once the order is placed through the trading account and processed, the shares will automatically be debited and credited from your linked Demat account.",
+              "card_body": "Linking the two accounts makes transactions easier as you will not have to provide the details of your Demat account, every time you make a transaction. Hence, you can link the Demat account with the trading account. After linking, once the order is placed through the trading account and processed, the shares will automatically be debited and credited from your linked Demat account.",
+              "faq_body": "Linking the two accounts makes transactions easier as you will not have to provide the details of your Demat account, every time you make a transaction. Hence, you can link the Demat account with the trading account. After linking, once the order is placed through the trading account and processed, the shares will automatically be debited and credited from your linked Demat account.",
+              "p": "Linking the two accounts makes transactions easier as you will not have to provide the details of your Demat account, every time you make a transaction. Hence, you can link the Demat account with the trading account.",
+              "_type": "card"
+            },
+            {
+              "card_header": "12.  Can we buy shares without a Demat account?",
+              "mb_0": "12.  Can we buy shares without a Demat account?",
+              "btn": "12.  Can we buy shares without a Demat account?",
+              "faq_header": "12.  Can we buy shares without a Demat account?",
+              "m_fs1": "12.  Can we buy shares without a Demat account?",
+              "collapse": "For indulging in the trading (buying and selling) of shares, it is mandatory to open a trading account. However, a trading account cannot hold shares in it and is not associated with any depository. A demat account is required for holding/storing the stocks that one owns, which is why a trading account cannot be opened without having a demat account. Hence, it is not possible to buy or sell shares without having a demat account.",
+              "card_body": "For indulging in the trading (buying and selling) of shares, it is mandatory to open a trading account. However, a trading account cannot hold shares in it and is not associated with any depository. A demat account is required for holding/storing the stocks that one owns, which is why a trading account cannot be opened without having a demat account. Hence, it is not possible to buy or sell shares without having a demat account.",
+              "faq_body": "For indulging in the trading (buying and selling) of shares, it is mandatory to open a trading account. However, a trading account cannot hold shares in it and is not associated with any depository. A demat account is required for holding/storing the stocks that one owns, which is why a trading account cannot be opened without having a demat account. Hence, it is not possible to buy or sell shares without having a demat account.",
+              "p": "For indulging in the trading (buying and selling) of shares, it is mandatory to open a trading account. However, a trading account cannot hold shares in it and is not associated with any depository.",
+              "_type": "card"
+            },
+            {
+              "card_header": "13.  Can Demat accounts be transferred?",
+              "mb_0": "13.  Can Demat accounts be transferred?",
+              "btn": "13.  Can Demat accounts be transferred?",
+              "faq_header": "13.  Can Demat accounts be transferred?",
+              "m_fs1": "13.  Can Demat accounts be transferred?",
+              "collapse": "Yes, the Demat account from one stock broker can be transferred to another stock broker and it is quite an easy process. If the account is transferred between the same depository service provider (CDSL or NSDL), then the investor can themselves do the transfer electronically. In case the new broker has a different depository service provider (say, going from CDSL to NSDL) then the physical form needs to be filled and submitted with the previous broker.",
+              "card_body": "Yes, the Demat account from one stock broker can be transferred to another stock broker and it is quite an easy process. If the account is transferred between the same depository service provider (CDSL or NSDL), then the investor can themselves do the transfer electronically. In case the new broker has a different depository service provider (say, going from CDSL to NSDL) then the physical form needs to be filled and submitted with the previous broker.",
+              "faq_body": "Yes, the Demat account from one stock broker can be transferred to another stock broker and it is quite an easy process. If the account is transferred between the same depository service provider (CDSL or NSDL), then the investor can themselves do the transfer electronically. In case the new broker has a different depository service provider (say, going from CDSL to NSDL) then the physical form needs to be filled and submitted with the previous broker.",
+              "p": "Yes, the Demat account from one stock broker can be transferred to another stock broker and it is quite an easy process. If the account is transferred between the same depository service provider (CDSL or NSDL), then the investor can themselves do the transfer electronically. In case the new broker has a different depository service provider (say, going from CDSL to NSDL) then the physical form needs to be filled and submitted with the previous broker.",
+              "_type": "card"
+            },
+            {
+              "card_header": "14.  What are a 2 in 1 account & 3 in 1 account?",
+              "mb_0": "14.  What are a 2 in 1 account & 3 in 1 account?",
+              "btn": "14.  What are a 2 in 1 account & 3 in 1 account?",
+              "faq_header": "14.  What are a 2 in 1 account & 3 in 1 account?",
+              "m_fs1": "14.  What are a 2 in 1 account & 3 in 1 account?",
+              "collapse": "Following are some of the key differences between the 2-in-1 account and 3-in-1 accounts: Type of account: The 2-in-1 account refers to a trading account and Demat account, whereas the 3-in-1 account refers to the trading, demat and bank accounts. Ease of Transactions: In 2-in-1 accounts, the transactional process between the 2 accounts is manual in nature. However, when it comes to the 3-in-1 accounts, the transactions are easier and convenient among the 3 accounts. Brokerage Charges: The brokerage charges in the 2-in-1 accounts are lower as compared to 3-in-1 accounts. Sometimes, brokers also offer flat rate discount brokerage plans. In 3-in-1 accounts, the brokerage charges are more expensive. The brokerage is charged on the percentage of turnover. Unused Funds: In 2-in-1 accounts, the unused funds stay in the trading account, whereas in the 3-in-1 accounts, the unused funds stay in the linked savings bank account. Interest on the unused funds: In the 2-in-1 accounts, no interest is earned on the unused funds stored in the trading account. In the 3-in-1 accounts, some interest is earned on the unused savings account balance. Best suited for: The 2-in-1 accounts are best suited for frequent and casual traders. For the market beginners and casual stock market investors, the 3-in-1 account is more suited.",
+              "card_body": "Following are some of the key differences between the 2-in-1 account and 3-in-1 accounts: Type of account: The 2-in-1 account refers to a trading account and Demat account, whereas the 3-in-1 account refers to the trading, demat and bank accounts. Ease of Transactions: In 2-in-1 accounts, the transactional process between the 2 accounts is manual in nature. However, when it comes to the 3-in-1 accounts, the transactions are easier and convenient among the 3 accounts. Brokerage Charges: The brokerage charges in the 2-in-1 accounts are lower as compared to 3-in-1 accounts. Sometimes, brokers also offer flat rate discount brokerage plans. In 3-in-1 accounts, the brokerage charges are more expensive. The brokerage is charged on the percentage of turnover. Unused Funds: In 2-in-1 accounts, the unused funds stay in the trading account, whereas in the 3-in-1 accounts, the unused funds stay in the linked savings bank account. Interest on the unused funds: In the 2-in-1 accounts, no interest is earned on the unused funds stored in the trading account. In the 3-in-1 accounts, some interest is earned on the unused savings account balance. Best suited for: The 2-in-1 accounts are best suited for frequent and casual traders. For the market beginners and casual stock market investors, the 3-in-1 account is more suited.",
+              "faq_body": "Following are some of the key differences between the 2-in-1 account and 3-in-1 accounts: Type of account: The 2-in-1 account refers to a trading account and Demat account, whereas the 3-in-1 account refers to the trading, demat and bank accounts. Ease of Transactions: In 2-in-1 accounts, the transactional process between the 2 accounts is manual in nature. However, when it comes to the 3-in-1 accounts, the transactions are easier and convenient among the 3 accounts. Brokerage Charges: The brokerage charges in the 2-in-1 accounts are lower as compared to 3-in-1 accounts. Sometimes, brokers also offer flat rate discount brokerage plans. In 3-in-1 accounts, the brokerage charges are more expensive. The brokerage is charged on the percentage of turnover. Unused Funds: In 2-in-1 accounts, the unused funds stay in the trading account, whereas in the 3-in-1 accounts, the unused funds stay in the linked savings bank account. Interest on the unused funds: In the 2-in-1 accounts, no interest is earned on the unused funds stored in the trading account. In the 3-in-1 accounts, some interest is earned on the unused savings account balance. Best suited for: The 2-in-1 accounts are best suited for frequent and casual traders. For the market beginners and casual stock market investors, the 3-in-1 account is more suited.",
+              "p": "In 2-in-1 accounts, the transactional process between the 2 accounts is manual in nature. However, when it comes to the 3-in-1 accounts, the transactions are easier and convenient among the 3 accounts.",
+              "ol": "Interest on the unused funds:",
+              "li": "Interest on the unused funds:",
+              "a": "2-in-1 accounts",
+              "a_url": "https://select.finology.in/glossary",
+              "_type": "card"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "1.  What is a Demat Account?",
+      "level": "h5",
+      "content": [
+        {
+          "type": "text",
+          "value": "Demat account or dematerialized account is an account that holds financial securities, both debt & equity, in electronic form. Demat accounts can be used to hold equity shares, ETFs, mutual funds, bonds, and government securities. Demat accounts are just like banks, wherein every buy and sell gets credited or debited directly into the account. Basically, whenever you buy a stock, the shares get credited to your demat account."
+        }
+      ]
+    },
+    {
+      "heading": "2.  How to open a Demat account?",
+      "level": "h5",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "a": "opening a demat account",
+              "a_url": "https://select.finology.in/demat-account-opening",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "For opening a demat account and trading account, you need to be at least 18 years old. In case you are a minor, a legal guardian will be required for opening the account. Despite your age, this will allow you to operate in shares and securities."
+        },
+        {
+          "type": "text",
+          "value": "Additionally, you will require a pan card for opening a demat account. The following steps are to be followed to open a demat account:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "p": "For opening a demat account, contact the depository participant or DP, the details of which can be obtained from the official Central Depository Service or National Securities Depository Limited. For opening a trading account, approach a stock broker or broking firm.",
+              "_type": "item"
+            },
+            {
+              "p": "Provide proofs such as address proof, PAN card, ID proof, etc. and fill in the KYC form.",
+              "_type": "item"
+            },
+            {
+              "p": "In the case of a Demat account, you will be required to sign an agreement. Do not forget to get a copy of the same.",
+              "_type": "item"
+            },
+            {
+              "p": "For a trading account, you will have to undergo a verification process.",
+              "_type": "item"
+            },
+            {
+              "p": "After a few days, your trading and demat account will be set and ready to be activated and used.",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "For opening a demat account, contact the depository participant or DP, the details of which can be obtained from the official Central Depository Service or National Securities Depository Limited. For opening a trading account, approach a stock broker or broking firm."
+        },
+        {
+          "type": "text",
+          "value": "Provide proofs such as address proof, PAN card, ID proof, etc. and fill in the KYC form."
+        },
+        {
+          "type": "text",
+          "value": "In the case of a Demat account, you will be required to sign an agreement. Do not forget to get a copy of the same."
+        },
+        {
+          "type": "text",
+          "value": "For a trading account, you will have to undergo a verification process."
+        },
+        {
+          "type": "text",
+          "value": "After a few days, your trading and demat account will be set and ready to be activated and used."
+        }
+      ]
+    },
+    {
+      "heading": "3.  Can I open a Demat account online?",
+      "level": "h5",
+      "content": [
+        {
+          "type": "text",
+          "value": "Yes, you can open a Demat account online. As a matter of fact, online stock brokers are a preferred choice for beginners when they wish to start investing. Most of the demat account documentation is also submitted online which eases the whole process. But the Power of Attorney needs to be signed in its physical format. It is usually received in the mail and needs to be sent back to the brokers."
+        }
+      ]
+    },
+    {
+      "heading": "4.  What are the minimum and maximum age limits for opening a Demat account?",
+      "level": "h5",
+      "content": [
+        {
+          "type": "text",
+          "value": "Usually, it is a common misconception that minors cannot enter the stock market, there is no such thing as an age limit when it comes to investing. Both adults and minors are allowed to open Demat accounts. With minors, once the guardians provide with the required documents, the account can be opened under their name also. Thus, there is no maximum or minimum age for opening a Demat account."
+        }
+      ]
+    },
+    {
+      "heading": "5.  What are the charges of a Demat account?",
+      "level": "h5",
+      "content": [
+        {
+          "type": "text",
+          "value": "The demat account charges differ from DP to DP and the value of transactions. Starting from Rs 200, these charges also depend upon the value of holdings that the demat account owner possesses."
+        },
+        {
+          "type": "text",
+          "value": "Apart from charges for opening a demat account, there might also be an annual maintenance charge and transaction fees for your demat account, which again, will differ from DP to DP."
+        }
+      ]
+    },
+    {
+      "heading": "6.  How can I open a Demat account for free?",
+      "level": "h5",
+      "content": [
+        {
+          "type": "text",
+          "value": "Demat account opening fees may affect the investor's decision related to whether to open an account or not. To reduce this pressure many brokerage institutions take no charge for opening an account. Account opening charges can be free but the company's annual maintenance charges vary with each demat account."
+        }
+      ]
+    },
+    {
+      "heading": "7.  Can I open a Demat account without Aadhaar?",
+      "level": "h5",
+      "content": [
+        {
+          "type": "text",
+          "value": "It is possible to open a demat account without aadhaar card, but it can only be done offline. However, when opening the demat account online, it is advisable to use an e-aadhaar card for seamless and quick verification of the necessary details."
+        },
+        {
+          "type": "text",
+          "value": "Currently, it is not mandatory to link the Aadhar card with the demat account, yet it can be submitted as a valid identity proof along with mandatory proof of address and proof of income by submitting any of the following documents:"
+        },
+        {
+          "type": "text",
+          "value": "Proof of Identity:"
+        },
+        {
+          "type": "text",
+          "value": "PAN card with a valid photograph."
+        },
+        {
+          "type": "text",
+          "value": "Voter ID card / Passport / Driving Licence/ Aadhaar card."
+        },
+        {
+          "type": "text",
+          "value": "Identity card with a valid photo, Public Sector Undertakings, Scheduled Commercial Banks etc."
+        },
+        {
+          "type": "text",
+          "value": "Proof of Address:"
+        },
+        {
+          "type": "text",
+          "value": "Passport/ Voter’s Identity Card/ Ration Card/ Registered Lease document or Sale Agreement of Residence/ Driving License/ Flat Maintenance bill/ Insurance Copy."
+        },
+        {
+          "type": "text",
+          "value": "Bank Passbook which is not more than three months old."
+        },
+        {
+          "type": "text",
+          "value": "Utility bills like landline telephone bill, electricity/ gas bill which is not more than three months old."
+        },
+        {
+          "type": "text",
+          "value": "Self-declaration of the new address given by judges of the High Court or Supreme Court."
+        },
+        {
+          "type": "text",
+          "value": "Address proof which is issued by bank managers of Scheduled Commercial Banks/ Scheduled."
+        },
+        {
+          "type": "text",
+          "value": "Cooperative Bank/ Multinational Foreign Banks, Gazetted Officer / Notary public, Member of Legislative Assembly, Member of Parliament."
+        },
+        {
+          "type": "text",
+          "value": "Identity card containing address which is issued by Central/ State Government and its Departments, Statutory/ Regulatory Authorities, PSUs, Scheduled Commercial Banks etc."
+        },
+        {
+          "type": "text",
+          "value": "Proof of Income:"
+        },
+        {
+          "type": "text",
+          "value": "Salary Slip of the current month or Form 16."
+        },
+        {
+          "type": "text",
+          "value": "Photocopy of the Income Tax Return (ITR) acknowledgement slip submitted to the Income Tax Department during tax filing."
+        },
+        {
+          "type": "text",
+          "value": "Latest statement of a bank account containing the income history of the last 6 months."
+        },
+        {
+          "type": "text",
+          "value": "Certificate of Net Worth or photocopy of the annual statement of accounts authenticated by a Chartered Accountant."
+        },
+        {
+          "type": "text",
+          "value": "A statement of Demat Account holdings with an eligible DP."
+        }
+      ]
+    },
+    {
+      "heading": "8.  Can a Pvt. Ltd company open a Demat account?",
+      "level": "h5",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "a": "documentation and process",
+              "a_url": "https://select.finology.in/faq",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "The demat account charges differ from DP to DP and the value of transactions. However, unlike individual investors, private companies do not have the option to open a demat account online; rather they can only open the account through an offline process."
+        },
+        {
+          "type": "text",
+          "value": "The documentation required to open the account is quite different as compared to individual investors and with the required documentation and process , a private limited company can participate in the buying and selling of shares in the stock market."
+        },
+        {
+          "type": "text",
+          "value": "However, it is important to ensure that it is in line with the company’s Articles of Association (AOA) & Memorandum of Association (MOA) and it complies with RBI regulations."
+        }
+      ]
+    },
+    {
+      "heading": "9.  What are the features and benefits of Demat accounts?",
+      "level": "h5",
+      "content": [
+        {
+          "type": "text",
+          "value": "Features of Demat account:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "p": "Converts physical share certificates into electronic form easier and faster. If required, electronic forms of securities can also be converted into physical certificates.",
+              "_type": "item"
+            },
+            {
+              "p": "Easy freezing of Demat accounts by the holder to prevent any unwanted credit or debit of shares.",
+              "_type": "item"
+            },
+            {
+              "p": "Shares can be easily and smoothly transferred through DIS (Delivery Instruction Slip) and RIS (Receipt Instruction Slip).",
+              "_type": "item"
+            },
+            {
+              "p": "DIS slip also can be sent to the depository participant online instead of manual transfer.",
+              "_type": "item"
+            },
+            {
+              "p": "Demat accounts provide easy access and account holders can check on their account through smartphones, computers, laptops, basically with any device that has an internet connection.",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Converts physical share certificates into electronic form easier and faster. If required, electronic forms of securities can also be converted into physical certificates."
+        },
+        {
+          "type": "text",
+          "value": "Easy freezing of Demat accounts by the holder to prevent any unwanted credit or debit of shares."
+        },
+        {
+          "type": "text",
+          "value": "Shares can be easily and smoothly transferred through DIS (Delivery Instruction Slip) and RIS (Receipt Instruction Slip)."
+        },
+        {
+          "type": "text",
+          "value": "DIS slip also can be sent to the depository participant online instead of manual transfer."
+        },
+        {
+          "type": "text",
+          "value": "Demat accounts provide easy access and account holders can check on their account through smartphones, computers, laptops, basically with any device that has an internet connection."
+        },
+        {
+          "type": "text",
+          "value": "Benefits of Demat account:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "p": "Offers secure storage for your stocks, hence reducing the risk of forgery and loss/damage.",
+              "_type": "item"
+            },
+            {
+              "p": "Ensures a seamless and swift transfer of shares. Once you've secured a trade, those shares are transferred automatically to your account.",
+              "_type": "item"
+            },
+            {
+              "p": "Trading can be done on the go, even with your smartphone.",
+              "_type": "item"
+            },
+            {
+              "p": "Eliminates the costs of registrations like stamp duty and handling charges",
+              "_type": "item"
+            },
+            {
+              "p": "Eliminates excessive, lengthy paperwork.",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Offers secure storage for your stocks, hence reducing the risk of forgery and loss/damage."
+        },
+        {
+          "type": "text",
+          "value": "Ensures a seamless and swift transfer of shares. Once you've secured a trade, those shares are transferred automatically to your account."
+        },
+        {
+          "type": "text",
+          "value": "Trading can be done on the go, even with your smartphone."
+        },
+        {
+          "type": "text",
+          "value": "Eliminates the costs of registrations like stamp duty and handling charges"
+        },
+        {
+          "type": "text",
+          "value": "Eliminates excessive, lengthy paperwork."
+        }
+      ]
+    },
+    {
+      "heading": "10.  How much time does it take to open a Demat account?",
+      "level": "h5",
+      "content": [
+        {
+          "type": "text",
+          "value": "Once you’re done with the initial process by submitting the complete account opening form and have uploaded all the documents for verification, it takes about 12-24 hours for the demat account to open."
+        },
+        {
+          "type": "text",
+          "value": "However, the maximum time bracket under which the Demat account gets activated is around 48 hours to 72 hours. This can also depend on the stock broker or institution."
+        }
+      ]
+    },
+    {
+      "heading": "11.  Can I link a Demat & trading account?",
+      "level": "h5",
+      "content": [
+        {
+          "type": "text",
+          "value": "Linking the two accounts makes transactions easier as you will not have to provide the details of your Demat account, every time you make a transaction. Hence, you can link the Demat account with the trading account."
+        },
+        {
+          "type": "text",
+          "value": "After linking, once the order is placed through the trading account and processed, the shares will automatically be debited and credited from your linked Demat account."
+        }
+      ]
+    },
+    {
+      "heading": "12.  Can we buy shares without a Demat account?",
+      "level": "h5",
+      "content": [
+        {
+          "type": "text",
+          "value": "For indulging in the trading (buying and selling) of shares, it is mandatory to open a trading account. However, a trading account cannot hold shares in it and is not associated with any depository."
+        },
+        {
+          "type": "text",
+          "value": "A demat account is required for holding/storing the stocks that one owns, which is why a trading account cannot be opened without having a demat account."
+        },
+        {
+          "type": "text",
+          "value": "Hence, it is not possible to buy or sell shares without having a demat account."
+        }
+      ]
+    },
+    {
+      "heading": "13.  Can Demat accounts be transferred?",
+      "level": "h5",
+      "content": [
+        {
+          "type": "text",
+          "value": "Yes, the Demat account from one stock broker can be transferred to another stock broker and it is quite an easy process. If the account is transferred between the same depository service provider (CDSL or NSDL), then the investor can themselves do the transfer electronically. In case the new broker has a different depository service provider (say, going from CDSL to NSDL) then the physical form needs to be filled and submitted with the previous broker."
+        }
+      ]
+    },
+    {
+      "heading": "14.  What are a 2 in 1 account & 3 in 1 account?",
+      "level": "h5",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "a": "2-in-1 accounts",
+              "a_url": "https://select.finology.in/glossary",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Following are some of the key differences between the 2-in-1 account and 3-in-1 accounts:"
+        },
+        {
+          "type": "text",
+          "value": "Type of account:"
+        },
+        {
+          "type": "text",
+          "value": "The 2-in-1 account refers to a trading account and Demat account, whereas the 3-in-1 account refers to the trading, demat and bank accounts."
+        },
+        {
+          "type": "text",
+          "value": "Ease of Transactions:"
+        },
+        {
+          "type": "text",
+          "value": "In 2-in-1 accounts, the transactional process between the 2 accounts is manual in nature. However, when it comes to the 3-in-1 accounts, the transactions are easier and convenient among the 3 accounts."
+        },
+        {
+          "type": "text",
+          "value": "Brokerage Charges:"
+        },
+        {
+          "type": "text",
+          "value": "The brokerage charges in the 2-in-1 accounts are lower as compared to 3-in-1 accounts. Sometimes, brokers also offer flat rate discount brokerage plans."
+        },
+        {
+          "type": "text",
+          "value": "In 3-in-1 accounts, the brokerage charges are more expensive. The brokerage is charged on the percentage of turnover."
+        },
+        {
+          "type": "text",
+          "value": "Unused Funds:"
+        },
+        {
+          "type": "text",
+          "value": "In 2-in-1 accounts, the unused funds stay in the trading account, whereas in the 3-in-1 accounts, the unused funds stay in the linked savings bank account."
+        },
+        {
+          "type": "text",
+          "value": "Interest on the unused funds:"
+        },
+        {
+          "type": "text",
+          "value": "In the 2-in-1 accounts, no interest is earned on the unused funds stored in the trading account."
+        },
+        {
+          "type": "text",
+          "value": "In the 3-in-1 accounts, some interest is earned on the unused savings account balance."
+        },
+        {
+          "type": "text",
+          "value": "Best suited for:"
+        },
+        {
+          "type": "text",
+          "value": "The 2-in-1 accounts are best suited for frequent and casual traders."
+        },
+        {
+          "type": "text",
+          "value": "For the market beginners and casual stock market investors, the 3-in-1 account is more suited."
+        },
+        {
+          "type": "text",
+          "value": "Select understands market trends and users' temperaments. That's why you can never go wrong with it."
+        },
+        {
+          "type": "block_list",
+          "block_type": "col_6",
+          "items": [
+            {
+              "text_white": "Finology",
+              "d_block": "Finology Subscriptions",
+              "d_block_url": "https://insider.finology.in",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Select",
+              "d_block": "Find My Broker",
+              "d_block_url": "https://select.finology.in/app/account/my-rewards",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Credit Card",
+              "d_block": "Application Status",
+              "d_block_url": "https://select.finology.in/credit-card-application-status",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Help",
+              "d_block": "Stock Market Glossary",
+              "d_block_url": "https://select.finology.in/broker/faq",
+              "_type": "col_6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Help",
+      "level": "h5",
+      "content": [
+        {
+          "type": "text",
+          "value": "Follow us:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "small",
+          "items": [
+            {
+              "strong": "Investment Advisory Disclosure:",
+              "_type": "small"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why Select?",
       "level": "h6",
-      "text": "Why Select?"
-    }
-  ],
-  "paragraphs": [
-    "Do you think opening demat account is a herculean task? No, definitely not. Yes, they are complex, but our step by step guides make them easy like anything. Go on and choose a broker.",
-    "Click on PDF Icon to download as PDF, click on Account Opening Guide to view the guide online or click on Full Details to read full review of a broker from this list.",
-    "Account Opening Charge",
-    "Account Opening Charge",
-    "Account Opening Charge",
-    "Account Opening Charge",
-    "Account Opening Charge",
-    "Account Opening Charge",
-    "Account Opening Charge",
-    "Account Opening Charge",
-    "Account Opening Charge",
-    "Account Opening Charge",
-    "Account Opening Charge",
-    "Account Opening Charge",
-    "Account Opening Charge",
-    "Account Opening Charge",
-    "Account Opening Charge",
-    "Account Opening Charge",
-    "Account Opening Charge",
-    "Account Opening Charge",
-    "Account Opening Charge",
-    "Account Opening Charge",
-    "Account Opening Charge",
-    "Account Opening Charge",
-    "Account Opening Charge",
-    "Account Opening Charge",
-    "Account Opening Charge",
-    "In today's digital age, investing in the stock market has become more accessible than ever, and one essential tool every investor needs is a Demat account. Whether you are a beginner or a seasoned trader, having a Demat account makes managing your investments seamless, efficient, and secure. But with multiple options available, many people ask, how do I open a Demat account or which is the best Demat account for me?",
-    "This detailed guide walks you through everything you need to know—from understanding a Demat account and its benefits to a step-by-step process on opening a Demat account online.",
-    "A Demat account, short for \"Dematerialised account\" is an electronic account used to hold financial securities such as stocks, bonds, mutual funds, and other assets in digital form. Before the introduction of Demat accounts, physical certificates were required to prove ownership of shares. However, with the advent of technology, holding securities electronically has simplified trading and investment processes.",
-    "Key features of a Demat account include:",
-    "Safety and Security: No risk of losing physical certificates.",
-    "Simplified Trading: Quick and easy buying, selling, and transfer of securities.",
-    "All-In-One Management: You can hold multiple types of investments (stocks, bonds, mutual funds) under one account.",
-    "Investing in the stock market without a Demat account is almost impossible today. Here are the key reasons why opening a Demat account is essential:",
-    "Safe Storage of Investments: Your shares are stored digitally, ensuring their safety from damage, theft, or loss.",
-    "Easy Access to Trading: A Demat account allows you to trade seamlessly. Buy or sell shares with a few clicks without dealing with the physical exchange of documents.",
-    "Participation in IPOs and Bonds: Having a Demat account is necessary if you want to invest in Initial Public Offerings (IPOs) or government/corporate bonds.",
-    "Ease of Transfer: You can easily transfer securities between accounts and to other investors without paperwork hassles.",
-    "Portfolio Consolidation: A Demat account lets you hold all your financial assets in one place, giving you better control and visibility over your investments.",
-    "Before opening a Demat account, it's important to understand the types available based on your needs:",
-    "1. Regular Demat Account: Best suited for Indian residents who want to trade shares, bonds, and mutual funds.",
-    "2. Repatriable Demat Account: This type of Demat account allows NRIs (Non-Resident Indians) to transfer funds abroad. It requires linking with an NRE (Non-Resident External) bank account.",
-    "3. Non-Repatriable Demat Account: NRIs can use this account to invest in India, but funds from this account cannot be repatriated. It must be linked with an NRO (Non-Resident Ordinary) bank account.",
-    "Before you open a Demat account, make sure you have the following documents ready for a smooth and hassle-free process:",
-    "Proof of Identity (POI): Aadhaar card, PAN card, Passport, Voter ID, or Driving License.",
-    "Proof of Address (POA): Utility bills, bank passbook, ration card, or property tax receipt.",
-    "Proof of Income: (For trading in derivatives) Salary slips, bank statements, or income tax returns.",
-    "Bank Account Details: Cancelled cheque or bank statement.",
-    "Passport-sized Photographs: 2–3 recent photos for documentation.",
-    "1. Choose the Right Broker: To begin, it’s crucial to pick the right stockbroker or financial institution. You want to choose a broker offering the best services tailored to your needs, such as low brokerage fees, user-friendly platforms, and good customer support. With Finology Select, easily compare the best Demat accounts available to make an informed decision. make it easier by comparing With Finology Select, easily compare the best Demat accounts available to make an informed decision.",
-    "2. Submit Your Documents: To open a Demat account, you’ll need to upload the required documents for KYC (Know Your Customer) verification. Most online platforms allow you to submit documents electronically, ensuring a quick and easy process.",
-    "3. Complete the Demat Account Opening Form: Fill out the application form online. Ensure you provide accurate details such as name, address, contact details, and PAN information.",
-    "4. Verification Process: After submission, your broker will conduct a KYC verification to ensure your identity and eligibility. Some brokers offer video KYC for faster processing.",
-    "5. Receive Your Demat Account Number: Once your verification is complete, you will receive your Demat account number, also known as Beneficiary Owner Identification (BO ID). This number is required to manage your securities.",
-    "While the Demat account opening process is relatively simple, choosing the right broker can be challenging due to the multitude of options. This is where Finology Select can help:",
-    "Compare Top Brokers: Finology Select curates a list of the best Demat accounts tailored to your preferences. Whether you prioritize low brokerage, better customer support, or advanced trading platforms, they provide side-by-side comparisons to help you decide.",
-    "Brokerage Cost Breakdown: Selecting the wrong broker may lead to excessive fees. Finology Select offers a transparent comparison of brokerage fees and hidden charges, ensuring you pick an account that suits your budget.",
-    "KYC Assistance: The platform guides you step-by-step through the KYC process, making document submission and verification seamless.",
-    "By using Select’s powerful comparison tools , you can easily find and open the best Demat account for your needs.",
-    "Opening a Demat account online has never been easier. Here are some key benefits:",
-    "Convenience: You can complete the entire process from the comfort of your home without visiting any physical branch.",
-    "Faster Account Opening: Online processes are much quicker, with most brokers offering same-day account activation.",
-    "Seamless KYC: Video KYC or Aadhaar-based e-KYC makes verification quick and paperless.",
-    "24/7 Access: Once your Demat account is open, you can access it anytime, anywhere using your smartphone or laptop.",
-    "Lower Costs: Many brokers offer lower fees and charges for accounts opened online compared to traditional offline methods.",
-    "When it comes to choosing the best Demat account, consider the following factors:",
-    "Brokerage Charges: Some brokers charge a percentage of your trade value, while others charge a flat fee. Choose a broker with a fee structure that matches your trading volume.",
-    "Account Maintenance Fees (AMC): Check whether the broker charges an annual fee for maintaining your Demat account. Some brokers offer zero AMC for the first year or for certain types of accounts.",
-    "User Interface and Trading Platform: Opt for a broker that offers an intuitive and easy-to-use trading platform, whether through a mobile app or web interface.",
-    "Customer Support: Reliable customer support can make a big difference, especially for new investors.",
-    "Additional Services: Some brokers offer value-added services such as research reports, stock recommendations, or advisory services to help you make informed decisions.",
-    "Demat account or dematerialized account is an account that holds financial securities, both debt & equity, in electronic form. Demat accounts can be used to hold equity shares, ETFs, mutual funds, bonds, and government securities. Demat accounts are just like banks, wherein every buy and sell gets credited or debited directly into the account. Basically, whenever you buy a stock, the shares get credited to your demat account.",
-    "For opening a demat account and trading account, you need to be at least 18 years old. In case you are a minor, a legal guardian will be required for opening the account. Despite your age, this will allow you to operate in shares and securities.",
-    "Additionally, you will require a pan card for opening a demat account. The following steps are to be followed to open a demat account:",
-    "For opening a demat account, contact the depository participant or DP, the details of which can be obtained from the official Central Depository Service or National Securities Depository Limited. For opening a trading account, approach a stock broker or broking firm.",
-    "Provide proofs such as address proof, PAN card, ID proof, etc. and fill in the KYC form.",
-    "In the case of a Demat account, you will be required to sign an agreement. Do not forget to get a copy of the same.",
-    "For a trading account, you will have to undergo a verification process.",
-    "After a few days, your trading and demat account will be set and ready to be activated and used.",
-    "Yes, you can open a Demat account online. As a matter of fact, online stock brokers are a preferred choice for beginners when they wish to start investing. Most of the demat account documentation is also submitted online which eases the whole process. But the Power of Attorney needs to be signed in its physical format. It is usually received in the mail and needs to be sent back to the brokers.",
-    "Usually, it is a common misconception that minors cannot enter the stock market, there is no such thing as an age limit when it comes to investing. Both adults and minors are allowed to open Demat accounts. With minors, once the guardians provide with the required documents, the account can be opened under their name also. Thus, there is no maximum or minimum age for opening a Demat account.",
-    "The demat account charges differ from DP to DP and the value of transactions. Starting from Rs 200, these charges also depend upon the value of holdings that the demat account owner possesses.",
-    "Apart from charges for opening a demat account, there might also be an annual maintenance charge and transaction fees for your demat account, which again, will differ from DP to DP.",
-    "Demat account opening fees may affect the investor's decision related to whether to open an account or not. To reduce this pressure many brokerage institutions take no charge for opening an account. Account opening charges can be free but the company's annual maintenance charges vary with each demat account.",
-    "It is possible to open a demat account without aadhaar card, but it can only be done offline. However, when opening the demat account online, it is advisable to use an e-aadhaar card for seamless and quick verification of the necessary details.",
-    "Currently, it is not mandatory to link the Aadhar card with the demat account, yet it can be submitted as a valid identity proof along with mandatory proof of address and proof of income by submitting any of the following documents:",
-    "Proof of Identity:",
-    "PAN card with a valid photograph.",
-    "Voter ID card / Passport / Driving Licence/ Aadhaar card.",
-    "Identity card with a valid photo, Public Sector Undertakings, Scheduled Commercial Banks etc.",
-    "Proof of Address:",
-    "Passport/ Voter’s Identity Card/ Ration Card/ Registered Lease document or Sale Agreement of Residence/ Driving License/ Flat Maintenance bill/ Insurance Copy.",
-    "Bank Passbook which is not more than three months old.",
-    "Utility bills like landline telephone bill, electricity/ gas bill which is not more than three months old.",
-    "Self-declaration of the new address given by judges of the High Court or Supreme Court.",
-    "Address proof which is issued by bank managers of Scheduled Commercial Banks/ Scheduled.",
-    "Cooperative Bank/ Multinational Foreign Banks, Gazetted Officer / Notary public, Member of Legislative Assembly, Member of Parliament.",
-    "Identity card containing address which is issued by Central/ State Government and its Departments, Statutory/ Regulatory Authorities, PSUs, Scheduled Commercial Banks etc.",
-    "Proof of Income:",
-    "Salary Slip of the current month or Form 16.",
-    "Photocopy of the Income Tax Return (ITR) acknowledgement slip submitted to the Income Tax Department during tax filing.",
-    "Latest statement of a bank account containing the income history of the last 6 months.",
-    "Certificate of Net Worth or photocopy of the annual statement of accounts authenticated by a Chartered Accountant.",
-    "A statement of Demat Account holdings with an eligible DP.",
-    "The demat account charges differ from DP to DP and the value of transactions. However, unlike individual investors, private companies do not have the option to open a demat account online; rather they can only open the account through an offline process.",
-    "The documentation required to open the account is quite different as compared to individual investors and with the required documentation and process , a private limited company can participate in the buying and selling of shares in the stock market.",
-    "However, it is important to ensure that it is in line with the company’s Articles of Association (AOA) & Memorandum of Association (MOA) and it complies with RBI regulations.",
-    "Features of Demat account:",
-    "Converts physical share certificates into electronic form easier and faster. If required, electronic forms of securities can also be converted into physical certificates.",
-    "Easy freezing of Demat accounts by the holder to prevent any unwanted credit or debit of shares.",
-    "Shares can be easily and smoothly transferred through DIS (Delivery Instruction Slip) and RIS (Receipt Instruction Slip).",
-    "DIS slip also can be sent to the depository participant online instead of manual transfer.",
-    "Demat accounts provide easy access and account holders can check on their account through smartphones, computers, laptops, basically with any device that has an internet connection.",
-    "Benefits of Demat account:",
-    "Offers secure storage for your stocks, hence reducing the risk of forgery and loss/damage.",
-    "Ensures a seamless and swift transfer of shares. Once you've secured a trade, those shares are transferred automatically to your account.",
-    "Trading can be done on the go, even with your smartphone.",
-    "Eliminates the costs of registrations like stamp duty and handling charges",
-    "Eliminates excessive, lengthy paperwork.",
-    "Once you’re done with the initial process by submitting the complete account opening form and have uploaded all the documents for verification, it takes about 12-24 hours for the demat account to open.",
-    "However, the maximum time bracket under which the Demat account gets activated is around 48 hours to 72 hours. This can also depend on the stock broker or institution.",
-    "Linking the two accounts makes transactions easier as you will not have to provide the details of your Demat account, every time you make a transaction. Hence, you can link the Demat account with the trading account.",
-    "After linking, once the order is placed through the trading account and processed, the shares will automatically be debited and credited from your linked Demat account.",
-    "For indulging in the trading (buying and selling) of shares, it is mandatory to open a trading account. However, a trading account cannot hold shares in it and is not associated with any depository.",
-    "A demat account is required for holding/storing the stocks that one owns, which is why a trading account cannot be opened without having a demat account.",
-    "Hence, it is not possible to buy or sell shares without having a demat account.",
-    "Yes, the Demat account from one stock broker can be transferred to another stock broker and it is quite an easy process. If the account is transferred between the same depository service provider (CDSL or NSDL), then the investor can themselves do the transfer electronically. In case the new broker has a different depository service provider (say, going from CDSL to NSDL) then the physical form needs to be filled and submitted with the previous broker.",
-    "Following are some of the key differences between the 2-in-1 account and 3-in-1 accounts:",
-    "Type of account:",
-    "The 2-in-1 account refers to a trading account and Demat account, whereas the 3-in-1 account refers to the trading, demat and bank accounts.",
-    "Ease of Transactions:",
-    "In 2-in-1 accounts, the transactional process between the 2 accounts is manual in nature. However, when it comes to the 3-in-1 accounts, the transactions are easier and convenient among the 3 accounts.",
-    "Brokerage Charges:",
-    "The brokerage charges in the 2-in-1 accounts are lower as compared to 3-in-1 accounts. Sometimes, brokers also offer flat rate discount brokerage plans.",
-    "In 3-in-1 accounts, the brokerage charges are more expensive. The brokerage is charged on the percentage of turnover.",
-    "Unused Funds:",
-    "In 2-in-1 accounts, the unused funds stay in the trading account, whereas in the 3-in-1 accounts, the unused funds stay in the linked savings bank account.",
-    "Interest on the unused funds:",
-    "In the 2-in-1 accounts, no interest is earned on the unused funds stored in the trading account.",
-    "In the 3-in-1 accounts, some interest is earned on the unused savings account balance.",
-    "Best suited for:",
-    "The 2-in-1 accounts are best suited for frequent and casual traders.",
-    "For the market beginners and casual stock market investors, the 3-in-1 account is more suited.",
-    "Select understands market trends and users' temperaments. That's why you can never go wrong with it.",
-    "Follow us:",
-    "Informed decision-making on your part is Select's utmost priority. That's why it works as a one-stop shop with multiple money-saving verticals for you. With credible data, technically advanced tools and independent reviews, Select eases the selection process in your major money matters.",
-    "Investment Advisory Disclosure:",
-    "In terms of the regulatory requirements, you as a user can either avail of our distribution/facilitation services or investment advisory services and not both. The Company shall make all endeavours to ensure segregation of the distribution and advisory activities by not offering both to the same user by placing appropriate post-login disablement/accessibility blocking checks on the website.",
-    "However, as a user, it is your responsibility not to subscribe to / avail of the distribution services of this platform in case any of the following is a user of our group company’s product “Finology Reserve” -",
-    "• You yourself;",
-    "• Your dependent family member (i.e. your spouse, parents or children who invest using your money); or",
-    "• family members on whom you are dependent (i.e. spouse, parents or children whose money you invest)",
-    "At any point in time, if it is found that you have been availing services of “SELECT” and ”RESERVE” or any other advisory product, together in any of the manner specified above, then in that case the company (including its group companies) have the sole right to decide upon stopping any one service immediately.",
-    "Select is a platform of Finology Technologies Private Limited. | © 2026 All Rights Reserved. Disclaimer | Terms | Privacy"
-  ],
-  "links": [
-    {
-      "text": null,
-      "href": "https://select.finology.in/"
-    },
-    {
-      "text": "All Stock Brokers",
-      "href": "https://select.finology.in/broker"
-    },
-    {
-      "text": "Find My Broker",
-      "href": "https://select.finology.in/broker/find"
-    },
-    {
-      "text": "Broker Comparison",
-      "href": "https://select.finology.in/broker/compare"
-    },
-    {
-      "text": "Brokerage Calculators",
-      "href": "https://select.finology.in/broker/calculator"
-    },
-    {
-      "text": "Demat Account",
-      "href": "https://select.finology.in/broker/demat-account-opening"
-    },
-    {
-      "text": "Brokerage Comparison",
-      "href": "https://select.finology.in/broker/brokerage-comparison"
-    },
-    {
-      "text": "Broker Customer Reviews",
-      "href": "https://select.finology.in/broker/broker-customer-reviews"
-    },
-    {
-      "text": "Stock Market Glossary",
-      "href": "https://select.finology.in/broker/glossary"
-    },
-    {
-      "text": "All Credit Cards",
-      "href": "https://select.finology.in/credit-card"
-    },
-    {
-      "text": "Card Genie",
-      "href": "https://select.finology.in/card-genie"
-    },
-    {
-      "text": "Card Issuers",
-      "href": "https://select.finology.in/credit-card-issuer"
-    },
-    {
-      "text": "Card Comparison",
-      "href": "https://select.finology.in/compare-credit-card"
-    },
-    {
-      "text": "Application Status",
-      "href": "https://select.finology.in/credit-card-application-status"
-    },
-    {
-      "text": "Credit Card Calculators",
-      "href": "https://select.finology.in/credit-card/calculators"
-    },
-    {
-      "text": "Credit Card Glossary",
-      "href": "https://select.finology.in/credit-card-glossary"
-    },
-    {
-      "text": "Check Credit Score",
-      "href": "https://select.finology.in/check-credit-score"
-    },
-    {
-      "text": "Discover",
-      "href": "https://select.finology.in/articles"
-    },
-    {
-      "text": "Account",
-      "href": "https://select.finology.in/app/account/my-brokers"
-    },
-    {
-      "text": "Select",
-      "href": "https://select.finology.in"
-    },
-    {
-      "text": "Account Opening Guide",
-      "href": "https://select.finology.in/broker/groww/account-opening-process"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/app/download/groww/pdf"
-    },
-    {
-      "text": "Account Opening Guide",
-      "href": "https://select.finology.in/broker/zerodha/account-opening-process"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/app/download/zerodha/pdf"
-    },
-    {
-      "text": "Account Opening Guide",
-      "href": "https://select.finology.in/broker/angel-one/account-opening-process"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/app/download/angel-one/pdf"
-    },
-    {
-      "text": "Account Opening Guide",
-      "href": "https://select.finology.in/broker/upstox/account-opening-process"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/app/download/upstox/pdf"
-    },
-    {
-      "text": "Account Opening Guide",
-      "href": "https://select.finology.in/broker/icici-direct/account-opening-process"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/app/download/icici-direct/pdf"
-    },
-    {
-      "text": "Account Opening Guide",
-      "href": "https://select.finology.in/broker/hdfc-securities/account-opening-process"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/app/download/hdfc-securities/pdf"
-    },
-    {
-      "text": "Account Opening Guide",
-      "href": "https://select.finology.in/broker/kotak-securities/account-opening-process"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/app/download/kotak-securities/pdf"
-    },
-    {
-      "text": "Account Opening Guide",
-      "href": "https://select.finology.in/broker/motilal-oswal/account-opening-process"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/app/download/motilal-oswal/pdf"
-    },
-    {
-      "text": "Account Opening Guide",
-      "href": "https://select.finology.in/broker/paytm-money/account-opening-process"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/app/download/paytm-money/pdf"
-    },
-    {
-      "text": "Account Opening Guide",
-      "href": "https://select.finology.in/broker/mirae-asset-sharekhan/account-opening-process"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/app/download/mirae-asset-sharekhan/pdf"
-    },
-    {
-      "text": "Account Opening Guide",
-      "href": "https://select.finology.in/broker/5paisa/account-opening-process"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/app/download/5paisa/pdf"
-    },
-    {
-      "text": "Account Opening Guide",
-      "href": "https://select.finology.in/broker/iifl/account-opening-process"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/app/download/iifl/pdf"
-    },
-    {
-      "text": "Account Opening Guide",
-      "href": "https://select.finology.in/broker/axis-direct/account-opening-process"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/app/download/axis-direct/pdf"
-    },
-    {
-      "text": "Account Opening Guide",
-      "href": "https://select.finology.in/broker/dhan/account-opening-process"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/app/download/dhan/pdf"
-    },
-    {
-      "text": "Account Opening Guide",
-      "href": "https://select.finology.in/broker/choice/account-opening-process"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/app/download/choice/pdf"
-    },
-    {
-      "text": "Account Opening Guide",
-      "href": "https://select.finology.in/broker/nuvama/account-opening-process"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/app/download/nuvama/pdf"
-    },
-    {
-      "text": "Account Opening Guide",
-      "href": "https://select.finology.in/broker/fyers/account-opening-process"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/app/download/fyers/pdf"
-    },
-    {
-      "text": "Account Opening Guide",
-      "href": "https://select.finology.in/broker/mstock/account-opening-process"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/app/download/mstock/pdf"
-    },
-    {
-      "text": "Account Opening Guide",
-      "href": "https://select.finology.in/broker/alice-blue/account-opening-process"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/app/download/alice-blue/pdf"
-    },
-    {
-      "text": "Account Opening Guide",
-      "href": "https://select.finology.in/broker/anand-rathi/account-opening-process"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/app/download/anand-rathi/pdf"
-    },
-    {
-      "text": "Account Opening Guide",
-      "href": "https://select.finology.in/broker/shoonya/account-opening-process"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/app/download/shoonya/pdf"
-    },
-    {
-      "text": "Account Opening Guide",
-      "href": "https://select.finology.in/broker/samco/account-opening-process"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/app/download/samco/pdf"
-    },
-    {
-      "text": "Account Opening Guide",
-      "href": "https://select.finology.in/broker/bajaj-broking/account-opening-process"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/app/download/bajaj-broking/pdf"
-    },
-    {
-      "text": "Account Opening Guide",
-      "href": "https://select.finology.in/broker/tradesmart-online/account-opening-process"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/app/download/tradesmart-online/pdf"
-    },
-    {
-      "text": "Account Opening Guide",
-      "href": "https://select.finology.in/broker/stoxkart/account-opening-process"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/app/download/stoxkart/pdf"
-    },
-    {
-      "text": "comparison tools",
-      "href": "https://select.finology.in/compare"
-    },
-    {
-      "text": "opening a demat account",
-      "href": "https://select.finology.in/demat-account-opening"
-    },
-    {
-      "text": "documentation and process",
-      "href": "https://select.finology.in/faq"
-    },
-    {
-      "text": "2-in-1 accounts",
-      "href": "https://select.finology.in/glossary"
-    },
-    {
-      "text": "Finology Subscriptions",
-      "href": "https://www.finology.in/subscribe"
-    },
-    {
-      "text": "Recipe",
-      "href": "https://recipe.finology.in"
-    },
-    {
-      "text": "Quest",
-      "href": "https://quest.finology.in"
-    },
-    {
-      "text": "Ticker",
-      "href": "https://ticker.finology.in"
-    },
-    {
-      "text": "Insider",
-      "href": "https://insider.finology.in"
-    },
-    {
-      "text": "My Rewards",
-      "href": "https://select.finology.in/app/account/my-rewards"
-    },
-    {
-      "text": "Methodology",
-      "href": "https://select.finology.in/methodology"
-    },
-    {
-      "text": "FAQs",
-      "href": "https://select.finology.in/broker/faq"
-    },
-    {
-      "text": null,
-      "href": "https://twitter.com/Select_Finology"
-    },
-    {
-      "text": null,
-      "href": "https://facebook.com/myfinology"
-    },
-    {
-      "text": null,
-      "href": "https://www.instagram.com/select_finology/"
-    },
-    {
-      "text": null,
-      "href": "https://youtube.com/pranjalkamra"
-    },
-    {
-      "text": "Disclaimer",
-      "href": "https://select.finology.in/disclaimer"
-    },
-    {
-      "text": "Terms",
-      "href": "https://www.finology.in/terms"
-    },
-    {
-      "text": "Privacy",
-      "href": "https://www.finology.in/privacy"
+      "content": [
+        {
+          "type": "text",
+          "value": "Informed decision-making on your part is Select's utmost priority. That's why it works as a one-stop shop with multiple money-saving verticals for you. With credible data, technically advanced tools and independent reviews, Select eases the selection process in your major money matters."
+        },
+        {
+          "type": "text",
+          "value": "Investment Advisory Disclosure:"
+        },
+        {
+          "type": "text",
+          "value": "In terms of the regulatory requirements, you as a user can either avail of our distribution/facilitation services or investment advisory services and not both. The Company shall make all endeavours to ensure segregation of the distribution and advisory activities by not offering both to the same user by placing appropriate post-login disablement/accessibility blocking checks on the website."
+        },
+        {
+          "type": "text",
+          "value": "However, as a user, it is your responsibility not to subscribe to / avail of the distribution services of this platform in case any of the following is a user of our group company’s product “Finology Reserve” -"
+        },
+        {
+          "type": "text",
+          "value": "• You yourself;"
+        },
+        {
+          "type": "text",
+          "value": "• Your dependent family member (i.e. your spouse, parents or children who invest using your money); or"
+        },
+        {
+          "type": "text",
+          "value": "• family members on whom you are dependent (i.e. spouse, parents or children whose money you invest)"
+        },
+        {
+          "type": "text",
+          "value": "At any point in time, if it is found that you have been availing services of “SELECT” and ”RESERVE” or any other advisory product, together in any of the manner specified above, then in that case the company (including its group companies) have the sole right to decide upon stopping any one service immediately."
+        },
+        {
+          "type": "text",
+          "value": "Select is a platform of Finology Technologies Private Limited. | © 2026 All Rights Reserved. Disclaimer | Terms | Privacy"
+        }
+      ]
     }
   ],
   "images": [
-    {
-      "alt": null,
-      "src": "https://www.facebook.com/tr?id=230598415012625&ev=PageView&noscript=1"
-    },
     {
       "alt": null,
       "src": "https://select.finology.in/images/New-Select-Logo.svg?v=YBEVj54F0AmQi38ASk_Cr9CRQR3-kI-wBq2BgkwUzYI"
@@ -974,170 +2103,6 @@
     }
   ],
   "tables": [],
-  "lists": [
-    {
-      "type": "ul",
-      "items": [
-        "Home (current)",
-        "Brokers All Stock Brokers Find My Broker Broker Comparison Brokerage Calculators Demat Account Brokerage Comparison Broker Customer Reviews Stock Market Glossary",
-        "Credit Cards All Credit Cards Card Genie Card Issuers Card Comparison Application Status Credit Card Calculators Credit Card Glossary Check Credit Score",
-        "Discover",
-        "Account"
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Select >",
-        "Stock Brokers >",
-        "Demat Account Opening"
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Complete guide with screenshots.",
-        "List of documents required.",
-        "View online or download."
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Safety and Security: No risk of losing physical certificates.",
-        "Simplified Trading: Quick and easy buying, selling, and transfer of securities.",
-        "All-In-One Management: You can hold multiple types of investments (stocks, bonds, mutual funds) under one account."
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Safe Storage of Investments: Your shares are stored digitally, ensuring their safety from damage, theft, or loss.",
-        "Easy Access to Trading: A Demat account allows you to trade seamlessly. Buy or sell shares with a few clicks without dealing with the physical exchange of documents.",
-        "Participation in IPOs and Bonds: Having a Demat account is necessary if you want to invest in Initial Public Offerings (IPOs) or government/corporate bonds.",
-        "Ease of Transfer: You can easily transfer securities between accounts and to other investors without paperwork hassles.",
-        "Portfolio Consolidation: A Demat account lets you hold all your financial assets in one place, giving you better control and visibility over your investments."
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Proof of Identity (POI): Aadhaar card, PAN card, Passport, Voter ID, or Driving License.",
-        "Proof of Address (POA): Utility bills, bank passbook, ration card, or property tax receipt.",
-        "Proof of Income: (For trading in derivatives) Salary slips, bank statements, or income tax returns.",
-        "Bank Account Details: Cancelled cheque or bank statement.",
-        "Passport-sized Photographs: 2–3 recent photos for documentation."
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Compare Top Brokers: Finology Select curates a list of the best Demat accounts tailored to your preferences. Whether you prioritize low brokerage, better customer support, or advanced trading platforms, they provide side-by-side comparisons to help you decide.",
-        "Brokerage Cost Breakdown: Selecting the wrong broker may lead to excessive fees. Finology Select offers a transparent comparison of brokerage fees and hidden charges, ensuring you pick an account that suits your budget.",
-        "KYC Assistance: The platform guides you step-by-step through the KYC process, making document submission and verification seamless."
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Convenience: You can complete the entire process from the comfort of your home without visiting any physical branch.",
-        "Faster Account Opening: Online processes are much quicker, with most brokers offering same-day account activation.",
-        "Seamless KYC: Video KYC or Aadhaar-based e-KYC makes verification quick and paperless.",
-        "24/7 Access: Once your Demat account is open, you can access it anytime, anywhere using your smartphone or laptop.",
-        "Lower Costs: Many brokers offer lower fees and charges for accounts opened online compared to traditional offline methods."
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Brokerage Charges: Some brokers charge a percentage of your trade value, while others charge a flat fee. Choose a broker with a fee structure that matches your trading volume.",
-        "Account Maintenance Fees (AMC): Check whether the broker charges an annual fee for maintaining your Demat account. Some brokers offer zero AMC for the first year or for certain types of accounts.",
-        "User Interface and Trading Platform: Opt for a broker that offers an intuitive and easy-to-use trading platform, whether through a mobile app or web interface.",
-        "Customer Support: Reliable customer support can make a big difference, especially for new investors.",
-        "Additional Services: Some brokers offer value-added services such as research reports, stock recommendations, or advisory services to help you make informed decisions."
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "For opening a demat account, contact the depository participant or DP, the details of which can be obtained from the official Central Depository Service or National Securities Depository Limited. For opening a trading account, approach a stock broker or broking firm.",
-        "Provide proofs such as address proof, PAN card, ID proof, etc. and fill in the KYC form.",
-        "In the case of a Demat account, you will be required to sign an agreement. Do not forget to get a copy of the same.",
-        "For a trading account, you will have to undergo a verification process.",
-        "After a few days, your trading and demat account will be set and ready to be activated and used."
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Proof of Identity:"
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Proof of Address:"
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Proof of Income:"
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Converts physical share certificates into electronic form easier and faster. If required, electronic forms of securities can also be converted into physical certificates.",
-        "Easy freezing of Demat accounts by the holder to prevent any unwanted credit or debit of shares.",
-        "Shares can be easily and smoothly transferred through DIS (Delivery Instruction Slip) and RIS (Receipt Instruction Slip).",
-        "DIS slip also can be sent to the depository participant online instead of manual transfer.",
-        "Demat accounts provide easy access and account holders can check on their account through smartphones, computers, laptops, basically with any device that has an internet connection."
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Offers secure storage for your stocks, hence reducing the risk of forgery and loss/damage.",
-        "Ensures a seamless and swift transfer of shares. Once you've secured a trade, those shares are transferred automatically to your account.",
-        "Trading can be done on the go, even with your smartphone.",
-        "Eliminates the costs of registrations like stamp duty and handling charges",
-        "Eliminates excessive, lengthy paperwork."
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Type of account:"
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Ease of Transactions:"
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Brokerage Charges:"
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Interest on the unused funds:"
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Best suited for:"
-      ]
-    }
-  ],
-  "structured_data": [
-    "{\r\n\t\t\t\t\"@context\": \"https://schema.org\",\r\n\t\t\t\t\"@type\": \"WebPage\",\r\n\t\t\t\t\"name\": \"Step-by-Step Demat Account Opening Guide for Top Brokers\",\r\n\t\t\t\t\"description\": \"Find a step-by-step guide to open a Demat account with top stock brokers in India. From documentation to activation, streamline your investing journey.\",\r\n\t\t\t\t\"url\": \"https://select.finology.in/broker/demat-account-opening\",\r\n\t\t\t\t\"publisher\": {\r\n\t\t\t\t\t\"@type\": \"Organization\",\r\n\t\t\t\t\t\"name\": \"Finology Select\",\r\n\t\t\t\t\t\"url\": \"https://select.finology.in/\",\r\n\t\t\t\t\t\"logo\": {\r\n\t\t\t\t\t\t\"@type\": \"ImageObject\",\r\n\t\t\t\t\t\t\"contentUrl\": \"https://select.finology.in/images/New-Select-Logo.svg\"\r\n\t\t\t\t\t}\r\n\t\t\t\t}\r\n\t\t\t}"
-  ],
-  "canonical_url": "https://select.finology.in/broker/demat-account-opening"
+  "structured_data": [],
+  "canonical_url": null
 }

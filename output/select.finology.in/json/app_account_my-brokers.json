@@ -1,49 +1,24 @@
 {
   "url": "https://www.finology.in/login?ReturnUrl=https://select.finology.in/app/account/my-brokers",
-  "title": "Finology Account",
+  "title": null,
   "meta": {
     "description": null,
     "keywords": null,
     "author": null,
     "robots": null,
-    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no, user-scalable=no",
     "og": {},
     "twitter": {}
   },
-  "headings": [
+  "sections": [
     {
+      "heading": "Finology Account",
       "level": "h1",
-      "text": "Finology Account"
-    },
-    {
-      "level": "h4",
-      "text": "Login to select"
-    }
-  ],
-  "paragraphs": [
-    "Get access to our products.",
-    "The page you're visiting requires you to log in."
-  ],
-  "links": [
-    {
-      "text": null,
-      "href": "https://www.finology.in/"
-    },
-    {
-      "text": "Sign Up",
-      "href": "https://www.finology.in/signup?ReturnUrl=https%3A%2F%2Fselect.finology.in%2Fapp%2Faccount%2Fmy-brokers"
-    },
-    {
-      "text": "Sign in with Google",
-      "href": "https://www.finology.in/login/social/google?ReturnUrl=https%3A%2F%2Fselect.finology.in%2Fapp%2Faccount%2Fmy-brokers"
-    },
-    {
-      "text": "Login with Email",
-      "href": "https://www.finology.in/login/auth?ReturnUrl=https%3A%2F%2Fselect.finology.in%2Fapp%2Faccount%2Fmy-brokers"
-    },
-    {
-      "text": "Reset Password",
-      "href": "https://www.finology.in/reset?ReturnUrl=https%3A%2F%2Fselect.finology.in%2Fapp%2Faccount%2Fmy-brokers"
+      "content": [
+        {
+          "type": "text",
+          "value": "Get access to our products."
+        }
+      ]
     }
   ],
   "images": [
@@ -54,14 +29,9 @@
     {
       "alt": null,
       "src": "https://www.finology.in/image/icon-menu.svg"
-    },
-    {
-      "alt": "select",
-      "src": "https://www.finology.in/image/logo-select1.svg?v=_GTj8vWzrhUtGeckm_0dEZx4D7SQYVbRz7T7XHm74Js"
     }
   ],
   "tables": [],
-  "lists": [],
   "structured_data": [],
   "canonical_url": null
 }

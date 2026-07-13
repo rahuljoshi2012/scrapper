@@ -1,402 +1,933 @@
 {
   "url": "https://select.finology.in/compare-credit-card",
-  "title": "Compare Top Credit Cards in India",
+  "title": null,
   "meta": {
-    "description": "Compare and Apply for Credit Cards on Select and pick the best suited card for you, compare on various parameters and start instant and paperless process.",
-    "keywords": "credit card comparison, compare cards, comparison credit card, compare credit cards india, compare credit cards in india, best credit card in india, which credit card is best in india, which is the best credit card in india",
+    "description": null,
+    "keywords": null,
     "author": null,
     "robots": null,
-    "viewport": "width=device-width, initial-scale=1",
     "og": {},
     "twitter": {}
   },
-  "headings": [
+  "sections": [
     {
+      "heading": "Main",
       "level": "h1",
-      "text": "Top Credit Cards Comparison"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "dropdown",
+          "items": [
+            {
+              "nav_link_dropdown": "Brokers",
+              "dropdown_menu": "All Stock Brokers Find My Broker Broker Comparison Brokerage Calculators Demat Account Brokerage Comparison Broker Customer Reviews Stock Market Glossary",
+              "dropdown_item": "Broker Customer Reviews",
+              "dropdown_item_url": "https://select.finology.in/broker/glossary",
+              "_type": "dropdown"
+            },
+            {
+              "nav_link_dropdown": "Credit Cards",
+              "dropdown_menu": "All Credit Cards Card Genie Card Issuers Card Comparison Application Status Credit Card Calculators Credit Card Glossary Check Credit Score",
+              "dropdown_item": "Credit Card Calculators",
+              "dropdown_item_url": "https://select.finology.in/check-credit-score",
+              "_type": "dropdown"
+            },
+            {
+              "nav_link": "Account",
+              "nav_link_url": "https://select.finology.in/app/account/my-brokers",
+              "_type": "dropdown"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fw_600": "Select",
+              "fw_600_url": "https://select.finology.in",
+              "span": "Select",
+              "_type": "item"
+            },
+            {
+              "span": "Credit Cards Comparison",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Full Details Side by Side",
+      "level": "h3",
+      "content": [
+        {
+          "type": "text",
+          "value": "Select’s Card Comparison tool combines advanced tech with credible data to fuel your choice of a card that best fits your needs. Use it to find a card that’ll save you more, earn you more and ease your financial journey the most."
+        },
+        {
+          "type": "block_list",
+          "block_type": "col_12",
+          "items": [
+            {
+              "fw_600": "Card 1",
+              "_type": "col_12"
+            },
+            {
+              "fw_600": "Card 2",
+              "_type": "col_12"
+            },
+            {
+              "fw_600": "Card 3",
+              "_type": "col_12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Card 3",
+      "level": "h6",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "col_12",
+          "items": [
+            {
+              "card": "HDFC Bank Millennia (4.5) vs ICICI Bank Coral (4.5) Compare Now",
+              "card_body": "HDFC Bank Millennia (4.5) vs ICICI Bank Coral (4.5) Compare Now",
+              "d_flex": "HDFC Bank Millennia (4.5) vs ICICI Bank Coral (4.5)",
+              "div": "HDFC Bank Millennia (4.5)",
+              "fw_600": "HDFC Bank Millennia",
+              "stars": "(4.5)",
+              "small": "(4.5)",
+              "comparebadge": "vs",
+              "btn": "Compare Now",
+              "btn_url": "https://select.finology.in/compare-credit-card/hdfc-bank-millenia-credit-card/icici-bank-coral-credit-card",
+              "_type": "col_12"
+            },
+            {
+              "card": "HDFC Bank Infinia Metal Edition (4.7) vs HDFC Bank Regalia (4.6) Compare Now",
+              "card_body": "HDFC Bank Infinia Metal Edition (4.7) vs HDFC Bank Regalia (4.6) Compare Now",
+              "d_flex": "HDFC Bank Infinia Metal Edition (4.7) vs HDFC Bank Regalia (4.6)",
+              "div": "HDFC Bank Infinia Metal Edition (4.7)",
+              "fw_600": "HDFC Bank Infinia Metal Edition",
+              "stars_compare": "(4.7)",
+              "small": "(4.7)",
+              "comparebadge": "vs",
+              "btn": "Compare Now",
+              "btn_url": "https://select.finology.in/compare-credit-card/hdfc-bank-infinia-credit-card/hdfc-bank-regalia-credit-card",
+              "_type": "col_12"
+            },
+            {
+              "card": "Standard Chartered Super Value Titanium (4.3) vs Citi Bank Cashback (4) Compare Now",
+              "card_body": "Standard Chartered Super Value Titanium (4.3) vs Citi Bank Cashback (4) Compare Now",
+              "d_flex": "Standard Chartered Super Value Titanium (4.3) vs Citi Bank Cashback (4)",
+              "div": "Standard Chartered Super Value Titanium (4.3)",
+              "fw_600": "Standard Chartered Super Value Titanium",
+              "stars_compare": "(4.3)",
+              "small": "(4.3)",
+              "comparebadge": "vs",
+              "btn": "Compare Now",
+              "btn_url": "https://select.finology.in/compare-credit-card/standard-chartered-super-value-titanium-level-credit-card/citi-bank-cashback-credit-card",
+              "_type": "col_12"
+            },
+            {
+              "card": "Flipkart Axis Bank (4.2) vs Amazon Pay ICICI Bank (4.7) Compare Now",
+              "card_body": "Flipkart Axis Bank (4.2) vs Amazon Pay ICICI Bank (4.7) Compare Now",
+              "d_flex": "Flipkart Axis Bank (4.2) vs Amazon Pay ICICI Bank (4.7)",
+              "div": "Amazon Pay ICICI Bank (4.7)",
+              "fw_600": "Amazon Pay ICICI Bank",
+              "stars": "(4.2)",
+              "small": "(4.2)",
+              "comparebadge": "vs",
+              "btn": "Compare Now",
+              "btn_url": "https://select.finology.in/compare-credit-card/axis-bank-flipkart-credit-card/icici-bank-amazon-pay-credit-card",
+              "_type": "col_12"
+            },
+            {
+              "card": "SBI SimplyCLICK (4.7) vs IndusInd Bank Legend (4) Compare Now",
+              "card_body": "SBI SimplyCLICK (4.7) vs IndusInd Bank Legend (4) Compare Now",
+              "d_flex": "SBI SimplyCLICK (4.7) vs IndusInd Bank Legend (4)",
+              "div": "IndusInd Bank Legend (4)",
+              "fw_600": "IndusInd Bank Legend",
+              "stars": "(4.7)",
+              "small": "(4.7)",
+              "comparebadge": "vs",
+              "btn": "Compare Now",
+              "btn_url": "https://select.finology.in/compare-credit-card/sbi-simply-click-credit-card/indusind-bank-legend-credit-card",
+              "_type": "col_12"
+            },
+            {
+              "card": "Axis Bank Vistara Signature (4.3) vs Airtel Axis Bank (3.8) Compare Now",
+              "card_body": "Axis Bank Vistara Signature (4.3) vs Airtel Axis Bank (3.8) Compare Now",
+              "d_flex": "Axis Bank Vistara Signature (4.3) vs Airtel Axis Bank (3.8)",
+              "div": "Axis Bank Vistara Signature (4.3)",
+              "fw_600": "Axis Bank Vistara Signature",
+              "stars": "(4.3)",
+              "small": "(4.3)",
+              "comparebadge": "vs",
+              "btn": "Compare Now",
+              "btn_url": "https://select.finology.in/compare-credit-card/axis-bank-vistara-signature-credit-card/airtel-axis-bank-credit-card",
+              "_type": "col_12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Most Compared Credit Cards",
       "level": "h2",
-      "text": "Compare up to 3 Credit Cards of your choice at once with the right data for a wise decision."
+      "content": [
+        {
+          "type": "text",
+          "value": "These are some comparisons to start with. Choose from the most compared credit cards by Finology Select users."
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fw_600": "HDFC Bank Millennia",
+              "stars": "(4.5)",
+              "small": "(4.5)",
+              "_type": "item"
+            },
+            {
+              "fw_600": "ICICI Bank Coral",
+              "stars": "(4.5)",
+              "small": "(4.5)",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "ICICI Bank Coral",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fw_600": "HDFC Bank Infinia Metal Edition",
+              "stars_compare": "(4.7)",
+              "small": "(4.7)",
+              "_type": "item"
+            },
+            {
+              "fw_600": "HDFC Bank Regalia",
+              "stars_compare": "(4.6)",
+              "small": "(4.6)",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "HDFC Bank Regalia",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fw_600": "Standard Chartered Super Value Titanium",
+              "stars_compare": "(4.3)",
+              "small": "(4.3)",
+              "_type": "item"
+            },
+            {
+              "fw_600": "Citi Bank Cashback",
+              "stars_compare": "(4)",
+              "small": "(4)",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Citi Bank Cashback",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fw_600": "Flipkart Axis Bank",
+              "stars": "(4.2)",
+              "small": "(4.2)",
+              "_type": "item"
+            },
+            {
+              "fw_600": "Amazon Pay ICICI Bank",
+              "stars": "(4.7)",
+              "small": "(4.7)",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Amazon Pay ICICI Bank",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fw_600": "SBI SimplyCLICK",
+              "stars": "(4.7)",
+              "small": "(4.7)",
+              "_type": "item"
+            },
+            {
+              "fw_600": "IndusInd Bank Legend",
+              "stars": "(4)",
+              "small": "(4)",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "IndusInd Bank Legend",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fw_600": "Axis Bank Vistara Signature",
+              "stars": "(4.3)",
+              "small": "(4.3)",
+              "_type": "item"
+            },
+            {
+              "fw_600": "Airtel Axis Bank",
+              "stars": "(3.8)",
+              "small": "(3.8)",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Airtel Axis Bank",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "a": "Credit cards",
+              "a_url": "https://select.finology.in/credit-card?utm_source=select&utm_medium=page-content&utm_campaign=internallink&utm_content=compare-credit-card&utm_term=all-credit-cards",
+              "_type": "item"
+            },
+            {
+              "strong": "Think of credit card comparison as a tool that'll help you:",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Credit Card Comparison Has Never Been Easier!",
       "level": "h2",
-      "text": "Most Compared Credit Cards"
+      "content": [
+        {
+          "type": "text",
+          "value": "Finding the perfect credit card can be quite a hassle. Let's face it: with so many options out there, choosing the right card can feel like finding a needle in a haystack. But it doesn't have to be such a headache. You can find the card that fits you best with a quick and easy credit card comparison. So, are you ready to be rewarded for spending money? Let's make choosing a credit card easy and totally worth it!"
+        }
+      ]
     },
     {
-      "level": "h2",
-      "text": "Credit Card Comparison Has Never Been Easier!"
-    },
-    {
+      "heading": "Why You Should Compare Credit Cards?",
       "level": "h3",
-      "text": "Full Details Side by Side"
+      "content": [
+        {
+          "type": "text",
+          "value": "Credit cards aren't just a piece of shiny plastic or metal taking up space in your wallet. They are the hack leading you to rewards, cashback, and savings. However, not all credit cards are the same, and neither are the benefits they offer. That's why you need to compare cards!"
+        },
+        {
+          "type": "text",
+          "value": "Think of credit card comparison as a tool that'll help you:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "strong": "Save Big:",
+              "_type": "item"
+            },
+            {
+              "strong": "Maximise Rewards:",
+              "_type": "item"
+            },
+            {
+              "strong": "Boost Financial Health:",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "By simply taking the time to compare credit cards online, you're setting yourself up for all kinds of cashback and rewards."
+        }
+      ]
     },
     {
+      "heading": "Key Factors to Consider When Comparing Credit Cards",
       "level": "h3",
-      "text": "Why You Should Compare Credit Cards?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Not sure where to start with your card comparison? No worries! Let's break it down into the key factors you need to consider to find your perfect fit:"
+        },
+        {
+          "type": "text",
+          "value": "Fees: The factor that you can't ignore at all. Credit cards come at a price, and you need to make sure that you are aware of them before you commit. So, check for:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "p": "Joining fees",
+              "_type": "item"
+            },
+            {
+              "p": "Annual fees",
+              "_type": "item"
+            },
+            {
+              "p": "Late payment fees",
+              "_type": "item"
+            },
+            {
+              "p": "Foreign transaction fees",
+              "_type": "item"
+            },
+            {
+              "p": "Balance transfer fees",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Joining fees"
+        },
+        {
+          "type": "text",
+          "value": "Annual fees"
+        },
+        {
+          "type": "text",
+          "value": "Late payment fees"
+        },
+        {
+          "type": "text",
+          "value": "Foreign transaction fees"
+        },
+        {
+          "type": "text",
+          "value": "Balance transfer fees"
+        },
+        {
+          "type": "text",
+          "value": "If you prefer a no-fee option, many cards have zero annual fee options that can help you keep costs low."
+        },
+        {
+          "type": "text",
+          "value": "Rewards & Benefits: This is where things get exciting. Compare cards to find rewards that match your spending habits. Look for:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "p": "Cashback on online and offline spending",
+              "_type": "item"
+            },
+            {
+              "p": "Discounts on groceries, utilities or fuel",
+              "_type": "item"
+            },
+            {
+              "p": "Dining benefits",
+              "_type": "item"
+            },
+            {
+              "p": "Travel rewards",
+              "_type": "item"
+            },
+            {
+              "p": "Retailer discounts",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Cashback on online and offline spending"
+        },
+        {
+          "type": "text",
+          "value": "Discounts on groceries, utilities or fuel"
+        },
+        {
+          "type": "text",
+          "value": "Dining benefits"
+        },
+        {
+          "type": "text",
+          "value": "Travel rewards"
+        },
+        {
+          "type": "text",
+          "value": "Retailer discounts"
+        },
+        {
+          "type": "text",
+          "value": "Make your choice after considering the benefits offered!"
+        },
+        {
+          "type": "text",
+          "value": "Introductory Offers: Joining benefits can make a huge difference. So, choose a card that offers:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "p": "Welcome bonuses",
+              "_type": "item"
+            },
+            {
+              "p": "Special points multipliers",
+              "_type": "item"
+            },
+            {
+              "p": "Rs. 0 interest period",
+              "_type": "item"
+            },
+            {
+              "p": "Low or 0% APR promos",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Welcome bonuses"
+        },
+        {
+          "type": "text",
+          "value": "Special points multipliers"
+        },
+        {
+          "type": "text",
+          "value": "Rs. 0 interest period"
+        },
+        {
+          "type": "text",
+          "value": "Low or 0% APR promos"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "p": "Credit Limit: It impacts how much you can spend and your credit score. Choose a card with a limit that suits your financial needs without tempting you to overspend.",
+              "strong": "Credit Limit:",
+              "_type": "item"
+            },
+            {
+              "p": "Customer Service: You deserve support when you need it. Prioritise cards with top-notch customer service, user-friendly apps, and reliable 24/7 assistance.",
+              "strong": "Customer Service:",
+              "_type": "item"
+            },
+            {
+              "p": "Security Features: Look for fraud protection, real-time alerts, and virtual card numbers to keep your finances safe.",
+              "strong": "Security Features:",
+              "_type": "item"
+            },
+            {
+              "p": "Annual Percentage Rate (APR): This is your card's interest rate. A lower APR is golden if you're carrying a balance. Some cards even offer 0% APR for an introductory period.",
+              "strong": "Annual Percentage Rate (APR):",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Credit Limit: It impacts how much you can spend and your credit score. Choose a card with a limit that suits your financial needs without tempting you to overspend."
+        },
+        {
+          "type": "text",
+          "value": "Customer Service: You deserve support when you need it. Prioritise cards with top-notch customer service, user-friendly apps, and reliable 24/7 assistance."
+        },
+        {
+          "type": "text",
+          "value": "Security Features: Look for fraud protection, real-time alerts, and virtual card numbers to keep your finances safe."
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate (APR): This is your card's interest rate. A lower APR is golden if you're carrying a balance. Some cards even offer 0% APR for an introductory period."
+        },
+        {
+          "type": "text",
+          "value": "You don't want a card that costs you too much or offers benefits that don’t align with your financial goals and lifestyle. So, make sure that you understand all the fees and perk-related information before you commit to any card."
+        }
+      ]
     },
     {
+      "heading": "Benefits of Comparing Credit Cards",
       "level": "h3",
-      "text": "Key Factors to Consider When Comparing Credit Cards"
+      "content": [
+        {
+          "type": "text",
+          "value": "Comparing credit cards isn't just finding which card is cheaper to maintain. It's about finding a card that makes your life better. Here's why taking the time to do a credit card comparison can help you:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "p": "Find Your Best Match: There's a credit card out there that can help you save more when you shop, give you a luxury experience while you travel, or reward you with cashback on every spend. A card comparison can make sure that you choose one that fits your spending habits, lifestyle, and goals.",
+              "strong": "Find Your Best Match:",
+              "_type": "item"
+            },
+            {
+              "p": "Get More for Your Money: Who doesn't love extra rewards? By comparing credit cards, you can find a card that maximises your cashback, travel perks, or points.",
+              "strong": "Get More for Your Money:",
+              "_type": "item"
+            },
+            {
+              "p": "Stay Informed: When you compare, you're less likely to be blindsided by fees, high interest rates, or lacklustre rewards.",
+              "strong": "Stay Informed:",
+              "_type": "item"
+            },
+            {
+              "p": "Access VIP Perks: Some premium cards offer jaw-dropping perks like airport lounge access, concierge services, and extended warranties. Comparing helps you decide if these extras are worth the cost.",
+              "strong": "Access VIP Perks:",
+              "_type": "item"
+            },
+            {
+              "p": "Boost Your Credit: The right card can help you build credit, especially if you're careful with payments and credit utilisation. A win-win!",
+              "strong": "Boost Your Credit:",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Find Your Best Match: There's a credit card out there that can help you save more when you shop, give you a luxury experience while you travel, or reward you with cashback on every spend. A card comparison can make sure that you choose one that fits your spending habits, lifestyle, and goals."
+        },
+        {
+          "type": "text",
+          "value": "Get More for Your Money: Who doesn't love extra rewards? By comparing credit cards, you can find a card that maximises your cashback, travel perks, or points."
+        },
+        {
+          "type": "text",
+          "value": "Stay Informed: When you compare, you're less likely to be blindsided by fees, high interest rates, or lacklustre rewards."
+        },
+        {
+          "type": "text",
+          "value": "Access VIP Perks: Some premium cards offer jaw-dropping perks like airport lounge access, concierge services, and extended warranties. Comparing helps you decide if these extras are worth the cost."
+        },
+        {
+          "type": "text",
+          "value": "Boost Your Credit: The right card can help you build credit, especially if you're careful with payments and credit utilisation. A win-win!"
+        },
+        {
+          "type": "text",
+          "value": "So, basically, comparing credit cards helps you find the perfect one that matches your spending style and gives you the best rewards. Plus, it helps you avoid surprise fees and get extra perks, making life a little easier!"
+        }
+      ]
     },
     {
+      "heading": "Tips for Comparing Credit Cards Online",
       "level": "h3",
-      "text": "Benefits of Comparing Credit Cards"
+      "content": [
+        {
+          "type": "text",
+          "value": "The internet makes comparing credit cards online a breeze. Here's how to get started:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "p": "Know What You Want: What's your priority? Cashback? Low fees? Travel perks? Defining your must-haves will narrow your options.",
+              "strong": "Know What You Want:",
+              "_type": "item"
+            },
+            {
+              "p": "Use Comparison Tools: Finology Select lets you filter by rewards, income, and more. These tools simplify the process and give you a clear view of your options.",
+              "strong": "Use Comparison Tools:",
+              "a": "Finology Select",
+              "a_url": "https://select.finology.in/?utm_source=select&utm_medium=page-content&utm_campaign=internallink&utm_content=compare-credit-card&utm_term=select",
+              "_type": "item"
+            },
+            {
+              "p": "Check Reviews: Real customer feedback can give you a really good idea of a card's pros and cons. Don't skip this step!",
+              "strong": "Check Reviews:",
+              "_type": "item"
+            },
+            {
+              "p": "Compare Side-by-Side: Pick 2-3 cards you're interested in to see how they compare their rewards, fees, and terms.",
+              "strong": "Compare Side-by-Side:",
+              "_type": "item"
+            },
+            {
+              "p": "Check Your Eligibility: To avoid unnecessary applications, make sure you meet the card's requirements, such as credit score or income level.",
+              "strong": "Check Your Eligibility:",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Know What You Want: What's your priority? Cashback? Low fees? Travel perks? Defining your must-haves will narrow your options."
+        },
+        {
+          "type": "text",
+          "value": "Use Comparison Tools: Finology Select lets you filter by rewards, income, and more. These tools simplify the process and give you a clear view of your options."
+        },
+        {
+          "type": "text",
+          "value": "Check Reviews: Real customer feedback can give you a really good idea of a card's pros and cons. Don't skip this step!"
+        },
+        {
+          "type": "text",
+          "value": "Compare Side-by-Side: Pick 2-3 cards you're interested in to see how they compare their rewards, fees, and terms."
+        },
+        {
+          "type": "text",
+          "value": "Check Your Eligibility: To avoid unnecessary applications, make sure you meet the card's requirements, such as credit score or income level."
+        },
+        {
+          "type": "text",
+          "value": "Here's the jist: a credit card comparison isn't just smart; it's essential. From cutting down fees to maximising rewards, comparing credit cards online is your key to financial freedom."
+        }
+      ]
     },
     {
-      "level": "h3",
-      "text": "Tips for Comparing Credit Cards Online"
-    },
-    {
-      "level": "h4",
-      "text": "HDFC Bank Millennia"
-    },
-    {
-      "level": "h4",
-      "text": "ICICI Bank Coral"
-    },
-    {
-      "level": "h4",
-      "text": "HDFC Bank Infinia Metal Edition"
-    },
-    {
-      "level": "h4",
-      "text": "HDFC Bank Regalia"
-    },
-    {
-      "level": "h4",
-      "text": "Standard Chartered Super Value Titanium"
-    },
-    {
-      "level": "h4",
-      "text": "Citi Bank Cashback"
-    },
-    {
-      "level": "h4",
-      "text": "Flipkart Axis Bank"
-    },
-    {
-      "level": "h4",
-      "text": "Amazon Pay ICICI Bank"
-    },
-    {
-      "level": "h4",
-      "text": "SBI SimplyCLICK"
-    },
-    {
-      "level": "h4",
-      "text": "IndusInd Bank Legend"
-    },
-    {
-      "level": "h4",
-      "text": "Axis Bank Vistara Signature"
-    },
-    {
-      "level": "h4",
-      "text": "Airtel Axis Bank"
-    },
-    {
-      "level": "h4",
-      "text": "😜 Not Logged in!"
-    },
-    {
+      "heading": "Frequently Asked Questions",
       "level": "h5",
-      "text": "Frequently Asked Questions"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "card_header": "1.  What are 3 ways to compare credit cards?",
+              "mb_0": "1.  What are 3 ways to compare credit cards?",
+              "btn": "1.  What are 3 ways to compare credit cards?",
+              "faq_header": "1.  What are 3 ways to compare credit cards?",
+              "m_fs1": "1.  What are 3 ways to compare credit cards?",
+              "collapse": "There are several ways to compare credit cards in India, but here are three common methods: Use Comparison Websites: You can use online credit card comparison websites to compare credit cards from different banks and issuers. These websites allow you to compare features, rewards, fees, and other details side-by-side to help you find the best card for your needs. Check Bank Websites: You can also visit individual bank websites to compare their credit cards. Banks usually provide detailed information about their credit cards, including interest rates, fees, rewards, and other benefits. Consult with Financial Advisors: Another option is to consult with a financial advisor who can provide guidance on which credit card is best suited for your specific financial situation and needs. A financial advisor can help you evaluate different options and choose the best credit card that aligns with your financial goals.",
+              "card_body": "There are several ways to compare credit cards in India, but here are three common methods: Use Comparison Websites: You can use online credit card comparison websites to compare credit cards from different banks and issuers. These websites allow you to compare features, rewards, fees, and other details side-by-side to help you find the best card for your needs. Check Bank Websites: You can also visit individual bank websites to compare their credit cards. Banks usually provide detailed information about their credit cards, including interest rates, fees, rewards, and other benefits. Consult with Financial Advisors: Another option is to consult with a financial advisor who can provide guidance on which credit card is best suited for your specific financial situation and needs. A financial advisor can help you evaluate different options and choose the best credit card that aligns with your financial goals.",
+              "faq_body": "There are several ways to compare credit cards in India, but here are three common methods: Use Comparison Websites: You can use online credit card comparison websites to compare credit cards from different banks and issuers. These websites allow you to compare features, rewards, fees, and other details side-by-side to help you find the best card for your needs. Check Bank Websites: You can also visit individual bank websites to compare their credit cards. Banks usually provide detailed information about their credit cards, including interest rates, fees, rewards, and other benefits. Consult with Financial Advisors: Another option is to consult with a financial advisor who can provide guidance on which credit card is best suited for your specific financial situation and needs. A financial advisor can help you evaluate different options and choose the best credit card that aligns with your financial goals.",
+              "p": "There are several ways to compare credit cards in India, but here are three common methods:",
+              "ul": "Use Comparison Websites: You can use online credit card comparison websites to compare credit cards from different banks and issuers. These websites allow you to compare features, rewards, fees, and other details side-by-side to help you find the best card for your needs. Check Bank Websites: You can also visit individual bank websites to compare their credit cards. Banks usually provide detailed information about their credit cards, including interest rates, fees, rewards, and other benefits. Consult with Financial Advisors: Another option is to consult with a financial advisor who can provide guidance on which credit card is best suited for your specific financial situation and needs. A financial advisor can help you evaluate different options and choose the best credit card that aligns with your financial goals.",
+              "li": "Consult with Financial Advisors: Another option is to consult with a financial advisor who can provide guidance on which credit card is best suited for your specific financial situation and needs. A financial advisor can help you evaluate different options and choose the best credit card that aligns with your financial goals.",
+              "_type": "card"
+            },
+            {
+              "card_header": "2.  What should I look for when comparing credit cards?",
+              "mb_0": "2.  What should I look for when comparing credit cards?",
+              "btn": "2.  What should I look for when comparing credit cards?",
+              "faq_header": "2.  What should I look for when comparing credit cards?",
+              "m_fs1": "2.  What should I look for when comparing credit cards?",
+              "collapse": "When comparing credit cards, you should look for the features and benefits that are most important to you. This might include the rewards program, interest rates, fees, credit limit, and any additional benefits that come with the card.",
+              "card_body": "When comparing credit cards, you should look for the features and benefits that are most important to you. This might include the rewards program, interest rates, fees, credit limit, and any additional benefits that come with the card.",
+              "faq_body": "When comparing credit cards, you should look for the features and benefits that are most important to you. This might include the rewards program, interest rates, fees, credit limit, and any additional benefits that come with the card.",
+              "p": "When comparing credit cards, you should look for the features and benefits that are most important to you. This might include the rewards program, interest rates, fees, credit limit, and any additional benefits that come with the card.",
+              "_type": "card"
+            },
+            {
+              "card_header": "3.  What are the different types of credit cards?",
+              "mb_0": "3.  What are the different types of credit cards?",
+              "btn": "3.  What are the different types of credit cards?",
+              "faq_header": "3.  What are the different types of credit cards?",
+              "m_fs1": "3.  What are the different types of credit cards?",
+              "collapse": "There are various types of credit cards available, including rewards cards, balance transfer cards, cashback cards, travel cards, and secured cards.",
+              "card_body": "There are various types of credit cards available, including rewards cards, balance transfer cards, cashback cards, travel cards, and secured cards.",
+              "faq_body": "There are various types of credit cards available, including rewards cards, balance transfer cards, cashback cards, travel cards, and secured cards.",
+              "p": "There are various types of credit cards available, including rewards cards, balance transfer cards, cashback cards, travel cards, and secured cards.",
+              "_type": "card"
+            },
+            {
+              "card_header": "4.  How can I find the best credit card for my needs?",
+              "mb_0": "4.  How can I find the best credit card for my needs?",
+              "btn": "4.  How can I find the best credit card for my needs?",
+              "faq_header": "4.  How can I find the best credit card for my needs?",
+              "m_fs1": "4.  How can I find the best credit card for my needs?",
+              "collapse": "To find the best credit card for your needs, you should consider factors such as your spending habits, credit score, and the benefits that are most important to you. You can also compare credit cards online or consult with a financial advisor.",
+              "card_body": "To find the best credit card for your needs, you should consider factors such as your spending habits, credit score, and the benefits that are most important to you. You can also compare credit cards online or consult with a financial advisor.",
+              "faq_body": "To find the best credit card for your needs, you should consider factors such as your spending habits, credit score, and the benefits that are most important to you. You can also compare credit cards online or consult with a financial advisor.",
+              "p": "To find the best credit card for your needs, you should consider factors such as your spending habits, credit score, and the benefits that are most important to you. You can also compare credit cards online or consult with a financial advisor.",
+              "_type": "card"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "1.  What are 3 ways to compare credit cards?",
       "level": "h5",
-      "text": "1.  What are 3 ways to compare credit cards?"
+      "content": [
+        {
+          "type": "text",
+          "value": "There are several ways to compare credit cards in India, but here are three common methods:"
+        }
+      ]
     },
     {
+      "heading": "2.  What should I look for when comparing credit cards?",
       "level": "h5",
-      "text": "2.  What should I look for when comparing credit cards?"
+      "content": [
+        {
+          "type": "text",
+          "value": "When comparing credit cards, you should look for the features and benefits that are most important to you. This might include the rewards program, interest rates, fees, credit limit, and any additional benefits that come with the card."
+        }
+      ]
     },
     {
+      "heading": "3.  What are the different types of credit cards?",
       "level": "h5",
-      "text": "3.  What are the different types of credit cards?"
+      "content": [
+        {
+          "type": "text",
+          "value": "There are various types of credit cards available, including rewards cards, balance transfer cards, cashback cards, travel cards, and secured cards."
+        }
+      ]
     },
     {
+      "heading": "4.  How can I find the best credit card for my needs?",
       "level": "h5",
-      "text": "4.  How can I find the best credit card for my needs?"
+      "content": [
+        {
+          "type": "text",
+          "value": "To find the best credit card for your needs, you should consider factors such as your spending habits, credit score, and the benefits that are most important to you. You can also compare credit cards online or consult with a financial advisor."
+        },
+        {
+          "type": "text",
+          "value": "Select understands market trends and users' temperaments. That's why you can never go wrong with it."
+        },
+        {
+          "type": "block_list",
+          "block_type": "col_6",
+          "items": [
+            {
+              "text_white": "Finology",
+              "d_block": "Finology Subscriptions",
+              "d_block_url": "https://insider.finology.in",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Select",
+              "d_block": "Find My Broker",
+              "d_block_url": "https://select.finology.in/app/account/my-rewards",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Credit Card",
+              "d_block": "Application Status",
+              "d_block_url": "https://select.finology.in/credit-card-application-status",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Help",
+              "d_block": "Stock Market Glossary",
+              "d_block_url": "https://select.finology.in/broker/faq",
+              "_type": "col_6"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Help",
       "level": "h5",
-      "text": "Finology"
+      "content": [
+        {
+          "type": "text",
+          "value": "Follow us:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "small",
+          "items": [
+            {
+              "strong": "Investment Advisory Disclosure:",
+              "_type": "small"
+            }
+          ]
+        }
+      ]
     },
     {
-      "level": "h5",
-      "text": "Select"
-    },
-    {
-      "level": "h5",
-      "text": "Credit Card"
-    },
-    {
-      "level": "h5",
-      "text": "Help"
-    },
-    {
+      "heading": "Why Select?",
       "level": "h6",
-      "text": "Card 1"
-    },
-    {
-      "level": "h6",
-      "text": "Card 2"
-    },
-    {
-      "level": "h6",
-      "text": "Card 3"
-    },
-    {
-      "level": "h6",
-      "text": "Why Select?"
-    }
-  ],
-  "paragraphs": [
-    "Select’s Card Comparison tool combines advanced tech with credible data to fuel your choice of a card that best fits your needs. Use it to find a card that’ll save you more, earn you more and ease your financial journey the most.",
-    "These are some comparisons to start with. Choose from the most compared credit cards by Finology Select users.",
-    "Finding the perfect credit card can be quite a hassle. Let's face it: with so many options out there, choosing the right card can feel like finding a needle in a haystack. But it doesn't have to be such a headache. You can find the card that fits you best with a quick and easy credit card comparison. So, are you ready to be rewarded for spending money? Let's make choosing a credit card easy and totally worth it!",
-    "Credit cards aren't just a piece of shiny plastic or metal taking up space in your wallet. They are the hack leading you to rewards, cashback, and savings. However, not all credit cards are the same, and neither are the benefits they offer. That's why you need to compare cards!",
-    "Think of credit card comparison as a tool that'll help you:",
-    "By simply taking the time to compare credit cards online, you're setting yourself up for all kinds of cashback and rewards.",
-    "Not sure where to start with your card comparison? No worries! Let's break it down into the key factors you need to consider to find your perfect fit:",
-    "Fees: The factor that you can't ignore at all. Credit cards come at a price, and you need to make sure that you are aware of them before you commit. So, check for:",
-    "Joining fees",
-    "Annual fees",
-    "Late payment fees",
-    "Foreign transaction fees",
-    "Balance transfer fees",
-    "If you prefer a no-fee option, many cards have zero annual fee options that can help you keep costs low.",
-    "Rewards & Benefits: This is where things get exciting. Compare cards to find rewards that match your spending habits. Look for:",
-    "Cashback on online and offline spending",
-    "Discounts on groceries, utilities or fuel",
-    "Dining benefits",
-    "Travel rewards",
-    "Retailer discounts",
-    "Make your choice after considering the benefits offered!",
-    "Introductory Offers: Joining benefits can make a huge difference. So, choose a card that offers:",
-    "Welcome bonuses",
-    "Special points multipliers",
-    "Rs. 0 interest period",
-    "Low or 0% APR promos",
-    "Credit Limit: It impacts how much you can spend and your credit score. Choose a card with a limit that suits your financial needs without tempting you to overspend.",
-    "Customer Service: You deserve support when you need it. Prioritise cards with top-notch customer service, user-friendly apps, and reliable 24/7 assistance.",
-    "Security Features: Look for fraud protection, real-time alerts, and virtual card numbers to keep your finances safe.",
-    "Annual Percentage Rate (APR): This is your card's interest rate. A lower APR is golden if you're carrying a balance. Some cards even offer 0% APR for an introductory period.",
-    "You don't want a card that costs you too much or offers benefits that don’t align with your financial goals and lifestyle. So, make sure that you understand all the fees and perk-related information before you commit to any card.",
-    "Comparing credit cards isn't just finding which card is cheaper to maintain. It's about finding a card that makes your life better. Here's why taking the time to do a credit card comparison can help you:",
-    "Find Your Best Match: There's a credit card out there that can help you save more when you shop, give you a luxury experience while you travel, or reward you with cashback on every spend. A card comparison can make sure that you choose one that fits your spending habits, lifestyle, and goals.",
-    "Get More for Your Money: Who doesn't love extra rewards? By comparing credit cards, you can find a card that maximises your cashback, travel perks, or points.",
-    "Stay Informed: When you compare, you're less likely to be blindsided by fees, high interest rates, or lacklustre rewards.",
-    "Access VIP Perks: Some premium cards offer jaw-dropping perks like airport lounge access, concierge services, and extended warranties. Comparing helps you decide if these extras are worth the cost.",
-    "Boost Your Credit: The right card can help you build credit, especially if you're careful with payments and credit utilisation. A win-win!",
-    "So, basically, comparing credit cards helps you find the perfect one that matches your spending style and gives you the best rewards. Plus, it helps you avoid surprise fees and get extra perks, making life a little easier!",
-    "The internet makes comparing credit cards online a breeze. Here's how to get started:",
-    "Know What You Want: What's your priority? Cashback? Low fees? Travel perks? Defining your must-haves will narrow your options.",
-    "Use Comparison Tools: Finology Select lets you filter by rewards, income, and more. These tools simplify the process and give you a clear view of your options.",
-    "Check Reviews: Real customer feedback can give you a really good idea of a card's pros and cons. Don't skip this step!",
-    "Compare Side-by-Side: Pick 2-3 cards you're interested in to see how they compare their rewards, fees, and terms.",
-    "Check Your Eligibility: To avoid unnecessary applications, make sure you meet the card's requirements, such as credit score or income level.",
-    "Here's the jist: a credit card comparison isn't just smart; it's essential. From cutting down fees to maximising rewards, comparing credit cards online is your key to financial freedom.",
-    "There are several ways to compare credit cards in India, but here are three common methods:",
-    "When comparing credit cards, you should look for the features and benefits that are most important to you. This might include the rewards program, interest rates, fees, credit limit, and any additional benefits that come with the card.",
-    "There are various types of credit cards available, including rewards cards, balance transfer cards, cashback cards, travel cards, and secured cards.",
-    "To find the best credit card for your needs, you should consider factors such as your spending habits, credit score, and the benefits that are most important to you. You can also compare credit cards online or consult with a financial advisor.",
-    "Select understands market trends and users' temperaments. That's why you can never go wrong with it.",
-    "Follow us:",
-    "Informed decision-making on your part is Select's utmost priority. That's why it works as a one-stop shop with multiple money-saving verticals for you. With credible data, technically advanced tools and independent reviews, Select eases the selection process in your major money matters.",
-    "Investment Advisory Disclosure:",
-    "In terms of the regulatory requirements, you as a user can either avail of our distribution/facilitation services or investment advisory services and not both. The Company shall make all endeavours to ensure segregation of the distribution and advisory activities by not offering both to the same user by placing appropriate post-login disablement/accessibility blocking checks on the website.",
-    "However, as a user, it is your responsibility not to subscribe to / avail of the distribution services of this platform in case any of the following is a user of our group company’s product “Finology Reserve” -",
-    "• You yourself;",
-    "• Your dependent family member (i.e. your spouse, parents or children who invest using your money); or",
-    "• family members on whom you are dependent (i.e. spouse, parents or children whose money you invest)",
-    "At any point in time, if it is found that you have been availing services of “SELECT” and ”RESERVE” or any other advisory product, together in any of the manner specified above, then in that case the company (including its group companies) have the sole right to decide upon stopping any one service immediately.",
-    "Select is a platform of Finology Technologies Private Limited.| © 2026 All Rights Reserved. Disclaimer | Terms | Privacy"
-  ],
-  "links": [
-    {
-      "text": null,
-      "href": "https://select.finology.in/"
-    },
-    {
-      "text": "All Stock Brokers",
-      "href": "https://select.finology.in/broker"
-    },
-    {
-      "text": "Find My Broker",
-      "href": "https://select.finology.in/broker/find"
-    },
-    {
-      "text": "Broker Comparison",
-      "href": "https://select.finology.in/broker/compare"
-    },
-    {
-      "text": "Brokerage Calculators",
-      "href": "https://select.finology.in/broker/calculator"
-    },
-    {
-      "text": "Demat Account",
-      "href": "https://select.finology.in/broker/demat-account-opening"
-    },
-    {
-      "text": "Brokerage Comparison",
-      "href": "https://select.finology.in/broker/brokerage-comparison"
-    },
-    {
-      "text": "Broker Customer Reviews",
-      "href": "https://select.finology.in/broker/broker-customer-reviews"
-    },
-    {
-      "text": "Stock Market Glossary",
-      "href": "https://select.finology.in/broker/glossary"
-    },
-    {
-      "text": "All Credit Cards",
-      "href": "https://select.finology.in/credit-card"
-    },
-    {
-      "text": "Card Genie",
-      "href": "https://select.finology.in/card-genie"
-    },
-    {
-      "text": "Card Issuers",
-      "href": "https://select.finology.in/credit-card-issuer"
-    },
-    {
-      "text": "Card Comparison",
-      "href": "https://select.finology.in/compare-credit-card"
-    },
-    {
-      "text": "Application Status",
-      "href": "https://select.finology.in/credit-card-application-status"
-    },
-    {
-      "text": "Credit Card Calculators",
-      "href": "https://select.finology.in/credit-card/calculators"
-    },
-    {
-      "text": "Credit Card Glossary",
-      "href": "https://select.finology.in/credit-card-glossary"
-    },
-    {
-      "text": "Check Credit Score",
-      "href": "https://select.finology.in/check-credit-score"
-    },
-    {
-      "text": "Discover",
-      "href": "https://select.finology.in/articles"
-    },
-    {
-      "text": "Account",
-      "href": "https://select.finology.in/app/account/my-brokers"
-    },
-    {
-      "text": "Select",
-      "href": "https://select.finology.in"
-    },
-    {
-      "text": "Compare Now",
-      "href": "https://select.finology.in/compare-credit-card/hdfc-bank-millenia-credit-card/icici-bank-coral-credit-card"
-    },
-    {
-      "text": "Compare Now",
-      "href": "https://select.finology.in/compare-credit-card/hdfc-bank-infinia-credit-card/hdfc-bank-regalia-credit-card"
-    },
-    {
-      "text": "Compare Now",
-      "href": "https://select.finology.in/compare-credit-card/standard-chartered-super-value-titanium-level-credit-card/citi-bank-cashback-credit-card"
-    },
-    {
-      "text": "Compare Now",
-      "href": "https://select.finology.in/compare-credit-card/axis-bank-flipkart-credit-card/icici-bank-amazon-pay-credit-card"
-    },
-    {
-      "text": "Compare Now",
-      "href": "https://select.finology.in/compare-credit-card/sbi-simply-click-credit-card/indusind-bank-legend-credit-card"
-    },
-    {
-      "text": "Compare Now",
-      "href": "https://select.finology.in/compare-credit-card/axis-bank-vistara-signature-credit-card/airtel-axis-bank-credit-card"
-    },
-    {
-      "text": "Login to Finology",
-      "href": "https://www.finology.in/login?ReturnUrl=https://select.finology.in/compare-credit-card"
-    },
-    {
-      "text": "Credit cards",
-      "href": "https://select.finology.in/credit-card?utm_source=select&utm_medium=page-content&utm_campaign=internallink&utm_content=compare-credit-card&utm_term=all-credit-cards"
-    },
-    {
-      "text": "Finology Select",
-      "href": "https://select.finology.in/?utm_source=select&utm_medium=page-content&utm_campaign=internallink&utm_content=compare-credit-card&utm_term=select"
-    },
-    {
-      "text": "Finology Subscriptions",
-      "href": "https://www.finology.in/subscribe"
-    },
-    {
-      "text": "Recipe",
-      "href": "https://recipe.finology.in"
-    },
-    {
-      "text": "Quest",
-      "href": "https://quest.finology.in"
-    },
-    {
-      "text": "Ticker",
-      "href": "https://ticker.finology.in"
-    },
-    {
-      "text": "Insider",
-      "href": "https://insider.finology.in"
-    },
-    {
-      "text": "My Rewards",
-      "href": "https://select.finology.in/app/account/my-rewards"
-    },
-    {
-      "text": "Methodology",
-      "href": "https://select.finology.in/methodology"
-    },
-    {
-      "text": "FAQs",
-      "href": "https://select.finology.in/broker/faq"
-    },
-    {
-      "text": null,
-      "href": "https://twitter.com/Select_Finology"
-    },
-    {
-      "text": null,
-      "href": "https://facebook.com/myfinology"
-    },
-    {
-      "text": null,
-      "href": "https://www.instagram.com/select_finology/"
-    },
-    {
-      "text": null,
-      "href": "https://youtube.com/pranjalkamra"
-    },
-    {
-      "text": "Disclaimer",
-      "href": "https://select.finology.in/disclaimer"
-    },
-    {
-      "text": "Terms",
-      "href": "https://www.finology.in/terms"
-    },
-    {
-      "text": "Privacy",
-      "href": "https://www.finology.in/privacy"
+      "content": [
+        {
+          "type": "text",
+          "value": "Informed decision-making on your part is Select's utmost priority. That's why it works as a one-stop shop with multiple money-saving verticals for you. With credible data, technically advanced tools and independent reviews, Select eases the selection process in your major money matters."
+        },
+        {
+          "type": "text",
+          "value": "Investment Advisory Disclosure:"
+        },
+        {
+          "type": "text",
+          "value": "In terms of the regulatory requirements, you as a user can either avail of our distribution/facilitation services or investment advisory services and not both. The Company shall make all endeavours to ensure segregation of the distribution and advisory activities by not offering both to the same user by placing appropriate post-login disablement/accessibility blocking checks on the website."
+        },
+        {
+          "type": "text",
+          "value": "However, as a user, it is your responsibility not to subscribe to / avail of the distribution services of this platform in case any of the following is a user of our group company’s product “Finology Reserve” -"
+        },
+        {
+          "type": "text",
+          "value": "• You yourself;"
+        },
+        {
+          "type": "text",
+          "value": "• Your dependent family member (i.e. your spouse, parents or children who invest using your money); or"
+        },
+        {
+          "type": "text",
+          "value": "• family members on whom you are dependent (i.e. spouse, parents or children whose money you invest)"
+        },
+        {
+          "type": "text",
+          "value": "At any point in time, if it is found that you have been availing services of “SELECT” and ”RESERVE” or any other advisory product, together in any of the manner specified above, then in that case the company (including its group companies) have the sole right to decide upon stopping any one service immediately."
+        },
+        {
+          "type": "text",
+          "value": "Select is a platform of Finology Technologies Private Limited.| © 2026 All Rights Reserved. Disclaimer | Terms | Privacy"
+        }
+      ]
     }
   ],
   "images": [
-    {
-      "alt": null,
-      "src": "https://www.facebook.com/tr?id=230598415012625&ev=PageView&noscript=1"
-    },
     {
       "alt": null,
       "src": "https://select.finology.in/images/New-Select-Logo.svg?v=YBEVj54F0AmQi38ASk_Cr9CRQR3-kI-wBq2BgkwUzYI"
@@ -455,119 +986,6 @@
     }
   ],
   "tables": [],
-  "lists": [
-    {
-      "type": "ul",
-      "items": [
-        "Home (current)",
-        "Brokers All Stock Brokers Find My Broker Broker Comparison Brokerage Calculators Demat Account Brokerage Comparison Broker Customer Reviews Stock Market Glossary",
-        "Credit Cards All Credit Cards Card Genie Card Issuers Card Comparison Application Status Credit Card Calculators Credit Card Glossary Check Credit Score",
-        "Discover",
-        "Account"
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Select >",
-        "Credit Cards Comparison"
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Save Big: Nobody likes hidden fees or sky-high interest rates. By comparing cards, you can avoid costly mistakes and pick a card that lets you keep more of your hard-earned money.",
-        "Maximise Rewards: Love cashback, free travel, or shopping discounts? Comparing helps you find a card packed with perks that are the perfect jodidaar for your lifestyle.",
-        "Boost Financial Health: The right card can help you build credit, manage debt, and reach your financial goals faster."
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Fees: The factor that you can't ignore at all. Credit cards come at a price, and you need to make sure that you are aware of them before you commit. So, check for:"
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Joining fees",
-        "Annual fees",
-        "Late payment fees",
-        "Foreign transaction fees",
-        "Balance transfer fees"
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Rewards & Benefits: This is where things get exciting. Compare cards to find rewards that match your spending habits. Look for:"
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Cashback on online and offline spending",
-        "Discounts on groceries, utilities or fuel",
-        "Dining benefits",
-        "Travel rewards",
-        "Retailer discounts"
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Introductory Offers: Joining benefits can make a huge difference. So, choose a card that offers:"
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Welcome bonuses",
-        "Special points multipliers",
-        "Rs. 0 interest period",
-        "Low or 0% APR promos"
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Credit Limit: It impacts how much you can spend and your credit score. Choose a card with a limit that suits your financial needs without tempting you to overspend.",
-        "Customer Service: You deserve support when you need it. Prioritise cards with top-notch customer service, user-friendly apps, and reliable 24/7 assistance.",
-        "Security Features: Look for fraud protection, real-time alerts, and virtual card numbers to keep your finances safe.",
-        "Annual Percentage Rate (APR): This is your card's interest rate. A lower APR is golden if you're carrying a balance. Some cards even offer 0% APR for an introductory period."
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Find Your Best Match: There's a credit card out there that can help you save more when you shop, give you a luxury experience while you travel, or reward you with cashback on every spend. A card comparison can make sure that you choose one that fits your spending habits, lifestyle, and goals.",
-        "Get More for Your Money: Who doesn't love extra rewards? By comparing credit cards, you can find a card that maximises your cashback, travel perks, or points.",
-        "Stay Informed: When you compare, you're less likely to be blindsided by fees, high interest rates, or lacklustre rewards.",
-        "Access VIP Perks: Some premium cards offer jaw-dropping perks like airport lounge access, concierge services, and extended warranties. Comparing helps you decide if these extras are worth the cost.",
-        "Boost Your Credit: The right card can help you build credit, especially if you're careful with payments and credit utilisation. A win-win!"
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Know What You Want: What's your priority? Cashback? Low fees? Travel perks? Defining your must-haves will narrow your options.",
-        "Use Comparison Tools: Finology Select lets you filter by rewards, income, and more. These tools simplify the process and give you a clear view of your options.",
-        "Check Reviews: Real customer feedback can give you a really good idea of a card's pros and cons. Don't skip this step!",
-        "Compare Side-by-Side: Pick 2-3 cards you're interested in to see how they compare their rewards, fees, and terms.",
-        "Check Your Eligibility: To avoid unnecessary applications, make sure you meet the card's requirements, such as credit score or income level."
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Use Comparison Websites: You can use online credit card comparison websites to compare credit cards from different banks and issuers. These websites allow you to compare features, rewards, fees, and other details side-by-side to help you find the best card for your needs.",
-        "Check Bank Websites: You can also visit individual bank websites to compare their credit cards. Banks usually provide detailed information about their credit cards, including interest rates, fees, rewards, and other benefits.",
-        "Consult with Financial Advisors: Another option is to consult with a financial advisor who can provide guidance on which credit card is best suited for your specific financial situation and needs. A financial advisor can help you evaluate different options and choose the best credit card that aligns with your financial goals."
-      ]
-    }
-  ],
-  "structured_data": [
-    "{\r\n\t\t\t\t\"@context\": \"https://schema.org\",\r\n\t\t\t\t\"@type\": \"WebPage\",\r\n\t\t\t\t\"name\": \"Compare Top Credit Cards in India\",\r\n\t\t\t\t\"description\": \"Compare and Apply for Credit Cards on Select and pick the best suited card for you, compare on various parameters and start instant and paperless process.\",\r\n\t\t\t\t\"url\": \"https://select.finology.in/compare-credit-card\",\r\n\t\t\t\t\"publisher\": {\r\n\t\t\t\t\t\"@type\": \"Organization\",\r\n\t\t\t\t\t\"name\": \"Finology Select\",\r\n\t\t\t\t\t\"url\": \"https://select.finology.in/\",\r\n\t\t\t\t\t\"logo\": {\r\n\t\t\t\t\t\t\"@type\": \"ImageObject\",\r\n\t\t\t\t\t\t\"contentUrl\": \"https://select.finology.in/images/New-Select-Logo.svg\"\r\n\t\t\t\t\t}\r\n\t\t\t\t}\r\n\t\t\t}"
-  ],
-  "canonical_url": "https://select.finology.in/credit-card/compare"
+  "structured_data": [],
+  "canonical_url": null
 }

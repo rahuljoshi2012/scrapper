@@ -1,319 +1,625 @@
 {
   "url": "https://select.finology.in/methodology",
-  "title": "Methodology- Choosing a Right Stock Broker and Credit Cards",
+  "title": null,
   "meta": {
-    "description": "Discover how Select’s thorough process identifies the best brokers and credit cards, with detailed comparisons to suit your needs.",
-    "keywords": "Online broker review methodology, stock broker review process, compare stockbroker, best discount broker in india,stock brokers, stock brokers in india, best stock broker in india",
+    "description": null,
+    "keywords": null,
     "author": null,
     "robots": null,
-    "viewport": "width=device-width, initial-scale=1",
     "og": {},
     "twitter": {}
   },
-  "headings": [
+  "sections": [
     {
+      "heading": "Main",
       "level": "h1",
-      "text": "✌Because choices make you go #BigOnLife"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "nav_link": "Home (current)",
+              "nav_link_url": "https://select.finology.in/",
+              "sr_only": "(current)",
+              "_type": "item"
+            },
+            {
+              "nav_link": "Discover",
+              "nav_link_url": "https://select.finology.in/articles",
+              "_type": "item"
+            },
+            {
+              "nav_link": "Account",
+              "nav_link_url": "https://select.finology.in/app/account/my-brokers",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "p_2",
+          "items": [
+            {
+              "text_primary": "credit cards",
+              "text_primary_url": "https://select.finology.in/credit-card",
+              "_type": "p_2"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fw_600": "Select",
+              "fw_600_url": "https://select.finology.in",
+              "span": "Select",
+              "_type": "item"
+            },
+            {
+              "span": "Methodology",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "✌Because choices make you go #BigOnLife",
+      "level": "h1",
+      "content": [
+        {
+          "type": "text",
+          "value": "Every decision you make has a ripple effect and Select helps you make the one that counts. No more getting scammed by brokers with agendas or banks that want to rob you with unfit credit cards .  Enable yourself to make choices that don’t sell you in the long run."
+        },
+        {
+          "type": "text",
+          "value": "Our technology-backed solution, Select, puts you in control of your money matters, so you can go #BigOnLife with confidence. No more nonsense, no more compromises - here’s how we make that happen:"
+        }
+      ]
+    },
+    {
+      "heading": "A Technology Backed solution",
       "level": "h2",
-      "text": "A Technology Backed solution"
+      "content": [
+        {
+          "type": "text",
+          "value": "🤔 Wondering Why should one use Finology Select for opening a demat account ? Using Finology Select Platform you can -"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "btn_primary": "Find my broker",
+              "_type": "item"
+            },
+            {
+              "btn_primary": "Credit card genie",
+              "_type": "item"
+            },
+            {
+              "btn_primary": "Compare brokers",
+              "_type": "item"
+            },
+            {
+              "btn_primary": "Compare cards",
+              "_type": "item"
+            },
+            {
+              "btn_primary": "Compare brokerage charges",
+              "_type": "item"
+            },
+            {
+              "btn_primary": "Brokerage calculators",
+              "_type": "item"
+            },
+            {
+              "btn_primary": "Customer reviews",
+              "_type": "item"
+            },
+            {
+              "btn_primary": "Step by step guides",
+              "_type": "item"
+            },
+            {
+              "btn_primary": "Like and shortlist",
+              "_type": "item"
+            },
+            {
+              "btn_primary": "Demat account rewards",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "And many more upcoming features."
+        }
+      ]
     },
     {
+      "heading": "Our Methodology",
       "level": "h2",
-      "text": "Our Methodology"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "col_12",
+          "items": [
+            {
+              "h4": "1. Evaluation & Testing",
+              "p": "Discover the top Brokers and Credit Card Issuers whose apps and tools bring ease of use and unmatched reliability to you. Our team of over 50 experts has tested them all and collected every bit of the data from credible sources, such as official websites, industry reports, and consumer reviews.",
+              "a": "Credit Card Issuers",
+              "a_url": "https://select.finology.in/credit-card-issuer",
+              "_type": "col_12"
+            },
+            {
+              "h4": "2. Ease of Use",
+              "p": "We meticulously picked only the top-performing Brokers and Credit Cards and combined them with our intuitive interface, making your choices convenient and effortless.",
+              "a": "Credit Cards",
+              "a_url": "https://select.finology.in/credit-card",
+              "_type": "col_12"
+            },
+            {
+              "h4": "3. Screening",
+              "p": "We carefully studied size and past track record while shortlisting both Brokers and Credit Cards,  eliminating those who have a checkered past with the regulators or customers. The criteria under both are carefully chosen to cover different aspects and reflect the needs and preferences of consumers.",
+              "_type": "col_12"
+            },
+            {
+              "h4": "4. Step by Step Guide",
+              "p": "Our thorough guides and step-by-step manuals provide expert guidance whether you're opening a Demat account or applying for a Credit Card that suits your style. Trust us to guide you through every step.",
+              "_type": "col_12"
+            },
+            {
+              "h4": "5. Precise Rating",
+              "p": "Before you do it, each Broker and Credit Card on Select is evaluated by us based on multiple pre-established criteria involving analysing the data collected during the research phase, comparing features and benefits , and assessing their overall value to you.",
+              "a": "comparing features and benefits",
+              "a_url": "https://select.finology.in/compare-credit-card",
+              "_type": "col_12"
+            },
+            {
+              "h4": "6. Last But Not Least: REWARDS",
+              "p": "Finology Select offers Rewards for opening a Demat Account or applying for a Credit Card through us. Get 1-month access to Finology ONE’s Superpowers- all premium tools on Ticker and 5 courses on Quest .",
+              "a": "all premium tools on Ticker",
+              "a_url": "https://quest.finology.in/courses",
+              "_type": "col_12"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "1. Evaluation & Testing",
       "level": "h4",
-      "text": "1. Evaluation & Testing"
+      "content": [
+        {
+          "type": "text",
+          "value": "Discover the top Brokers and Credit Card Issuers whose apps and tools bring ease of use and unmatched reliability to you. Our team of over 50 experts has tested them all and collected every bit of the data from credible sources, such as official websites, industry reports, and consumer reviews."
+        }
+      ]
     },
     {
+      "heading": "2. Ease of Use",
       "level": "h4",
-      "text": "2. Ease of Use"
+      "content": [
+        {
+          "type": "text",
+          "value": "We meticulously picked only the top-performing Brokers and Credit Cards and combined them with our intuitive interface, making your choices convenient and effortless."
+        }
+      ]
     },
     {
+      "heading": "3. Screening",
       "level": "h4",
-      "text": "3. Screening"
+      "content": [
+        {
+          "type": "text",
+          "value": "We carefully studied size and past track record while shortlisting both Brokers and Credit Cards,  eliminating those who have a checkered past with the regulators or customers. The criteria under both are carefully chosen to cover different aspects and reflect the needs and preferences of consumers."
+        }
+      ]
     },
     {
+      "heading": "4. Step by Step Guide",
       "level": "h4",
-      "text": "4. Step by Step Guide"
+      "content": [
+        {
+          "type": "text",
+          "value": "Our thorough guides and step-by-step manuals provide expert guidance whether you're opening a Demat account or applying for a Credit Card that suits your style. Trust us to guide you through every step."
+        }
+      ]
     },
     {
+      "heading": "5. Precise Rating",
       "level": "h4",
-      "text": "5. Precise Rating"
+      "content": [
+        {
+          "type": "text",
+          "value": "Before you do it, each Broker and Credit Card on Select is evaluated by us based on multiple pre-established criteria involving analysing the data collected during the research phase, comparing features and benefits , and assessing their overall value to you."
+        }
+      ]
     },
     {
+      "heading": "6. Last But Not Least: REWARDS",
       "level": "h4",
-      "text": "6. Last But Not Least: REWARDS"
+      "content": [
+        {
+          "type": "text",
+          "value": "Finology Select offers Rewards for opening a Demat Account or applying for a Credit Card through us. Get 1-month access to Finology ONE’s Superpowers- all premium tools on Ticker and 5 courses on Quest ."
+        }
+      ]
     },
     {
+      "heading": "Frequently Asked Questions",
       "level": "h5",
-      "text": "Frequently Asked Questions"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "card_header": "1.  Why should you choose Select?",
+              "mb_0": "1.  Why should you choose Select?",
+              "btn": "1.  Why should you choose Select?",
+              "faq_header": "1.  Why should you choose Select?",
+              "m_fs1": "1.  Why should you choose Select?",
+              "collapse": "Select provides you with detailed information to help you choose the right stock broker and credit card. There are many stock brokers out there who offer almost similar-looking services and way too many credit cards offered by banks with various features. But, are they all perfect for you? Absolutely not! There are various intricacies that you need to be aware of while selecting your broker or your credit card. Select is a platform that helps you in comparing brokers and credit cards with their competitors side by side and provides you with a detailed account opening and application guide as well. Not just that, you get amazingly rewarded when you open your demat account or apply for a credit card through Select.",
+              "card_body": "Select provides you with detailed information to help you choose the right stock broker and credit card. There are many stock brokers out there who offer almost similar-looking services and way too many credit cards offered by banks with various features. But, are they all perfect for you? Absolutely not! There are various intricacies that you need to be aware of while selecting your broker or your credit card. Select is a platform that helps you in comparing brokers and credit cards with their competitors side by side and provides you with a detailed account opening and application guide as well. Not just that, you get amazingly rewarded when you open your demat account or apply for a credit card through Select.",
+              "faq_body": "Select provides you with detailed information to help you choose the right stock broker and credit card. There are many stock brokers out there who offer almost similar-looking services and way too many credit cards offered by banks with various features. But, are they all perfect for you? Absolutely not! There are various intricacies that you need to be aware of while selecting your broker or your credit card. Select is a platform that helps you in comparing brokers and credit cards with their competitors side by side and provides you with a detailed account opening and application guide as well. Not just that, you get amazingly rewarded when you open your demat account or apply for a credit card through Select.",
+              "p": "Select provides you with detailed information to help you choose the right stock broker and credit card. There are many stock brokers out there who offer almost similar-looking services and way too many credit cards offered by banks with various features. But, are they all perfect for you? Absolutely not! There are various intricacies that you need to be aware of while selecting your broker or your credit card. Select is a platform that helps you in comparing brokers and credit cards with their competitors side by side and provides you with a detailed account opening and application guide as well. Not just that, you get amazingly rewarded when you open your demat account or apply for a credit card through Select.",
+              "_type": "card"
+            },
+            {
+              "card_header": "2.  How will Select help you in selecting the right broker?",
+              "mb_0": "2.  How will Select help you in selecting the right broker?",
+              "btn": "2.  How will Select help you in selecting the right broker?",
+              "faq_header": "2.  How will Select help you in selecting the right broker?",
+              "m_fs1": "2.  How will Select help you in selecting the right broker?",
+              "collapse": "Investment is an ever-growing and expanding industry, investors themselves have multiple styles and approaches to investing. With this variety in mind, we made a questionnaire to help you find the right broker for you. Head on over to https://select.finology.in/app/find and take the quick 30-second quiz.",
+              "card_body": "Investment is an ever-growing and expanding industry, investors themselves have multiple styles and approaches to investing. With this variety in mind, we made a questionnaire to help you find the right broker for you. Head on over to https://select.finology.in/app/find and take the quick 30-second quiz.",
+              "faq_body": "Investment is an ever-growing and expanding industry, investors themselves have multiple styles and approaches to investing. With this variety in mind, we made a questionnaire to help you find the right broker for you. Head on over to https://select.finology.in/app/find and take the quick 30-second quiz.",
+              "p": "Investment is an ever-growing and expanding industry, investors themselves have multiple styles and approaches to investing. With this variety in mind, we made a questionnaire to help you find the right broker for you. Head on over to https://select.finology.in/app/find and take the quick 30-second quiz.",
+              "a": "https://select.finology.in/app/find",
+              "a_url": "https://select.finology.in/app/find",
+              "_type": "card"
+            },
+            {
+              "card_header": "3.  Where do we get the instruction manual for opening an account with Select?",
+              "mb_0": "3.  Where do we get the instruction manual for opening an account with Select?",
+              "btn": "3.  Where do we get the instruction manual for opening an account with Select?",
+              "faq_header": "3.  Where do we get the instruction manual for opening an account with Select?",
+              "m_fs1": "3.  Where do we get the instruction manual for opening an account with Select?",
+              "collapse": "Opening a demat account with Select is really easy. Once you have made your mind i.e. selected a stockbroker for yourself, you can click on ‘Open Your Account’ to get started. You will receive the detailed instructions manual over mail and you also have an option of downloading the manual from Select’s website.",
+              "card_body": "Opening a demat account with Select is really easy. Once you have made your mind i.e. selected a stockbroker for yourself, you can click on ‘Open Your Account’ to get started. You will receive the detailed instructions manual over mail and you also have an option of downloading the manual from Select’s website.",
+              "faq_body": "Opening a demat account with Select is really easy. Once you have made your mind i.e. selected a stockbroker for yourself, you can click on ‘Open Your Account’ to get started. You will receive the detailed instructions manual over mail and you also have an option of downloading the manual from Select’s website.",
+              "p": "Opening a demat account with Select is really easy. Once you have made your mind i.e. selected a stockbroker for yourself, you can click on ‘Open Your Account’ to get started. You will receive the detailed instructions manual over mail and you also have an option of downloading the manual from Select’s website.",
+              "a": "demat account",
+              "a_url": "https://select.finology.in/demat-account-opening",
+              "_type": "card"
+            },
+            {
+              "card_header": "4.  How to compare pricing plans of brokers at Select?",
+              "mb_0": "4.  How to compare pricing plans of brokers at Select?",
+              "btn": "4.  How to compare pricing plans of brokers at Select?",
+              "faq_header": "4.  How to compare pricing plans of brokers at Select?",
+              "m_fs1": "4.  How to compare pricing plans of brokers at Select?",
+              "collapse": "The brokers offer various brokerage plans that you can compare on Select . You can either visit the ‘Compare Broker’ page and directly see the comparison of those stock brokers which are selected by default. Or, you can add your preferred stock brokers to the wishlist and then compare them through the Compare Broker page.",
+              "card_body": "The brokers offer various brokerage plans that you can compare on Select . You can either visit the ‘Compare Broker’ page and directly see the comparison of those stock brokers which are selected by default. Or, you can add your preferred stock brokers to the wishlist and then compare them through the Compare Broker page.",
+              "faq_body": "The brokers offer various brokerage plans that you can compare on Select . You can either visit the ‘Compare Broker’ page and directly see the comparison of those stock brokers which are selected by default. Or, you can add your preferred stock brokers to the wishlist and then compare them through the Compare Broker page.",
+              "p": "The brokers offer various brokerage plans that you can compare on Select . You can either visit the ‘Compare Broker’ page and directly see the comparison of those stock brokers which are selected by default. Or, you can add your preferred stock brokers to the wishlist and then compare them through the Compare Broker page.",
+              "a": "Select",
+              "a_url": "https://select.finology.in/",
+              "_type": "card"
+            },
+            {
+              "card_header": "5.  What benefits will you get on using Select to choose a broker or credit card?",
+              "mb_0": "5.  What benefits will you get on using Select to choose a broker or credit card?",
+              "btn": "5.  What benefits will you get on using Select to choose a broker or credit card?",
+              "faq_header": "5.  What benefits will you get on using Select to choose a broker or credit card?",
+              "m_fs1": "5.  What benefits will you get on using Select to choose a broker or credit card?",
+              "collapse": "While finding a broker that suits your investment needs or a credit card that matches and enhances your lifestyle is a reward in itself, Select believes in going above and beyond! We don’t stop at helping you make the right choice—we also bring you additional rewards and freebies. When you open a Demat account with your preferred broker through Select, you get one month of premium Finology One benefits, including: Ticker Plus subscription 4 free courses on Quest And the best part? You get the same benefits if you apply for a credit card through Select too—double the fun!",
+              "card_body": "While finding a broker that suits your investment needs or a credit card that matches and enhances your lifestyle is a reward in itself, Select believes in going above and beyond! We don’t stop at helping you make the right choice—we also bring you additional rewards and freebies. When you open a Demat account with your preferred broker through Select, you get one month of premium Finology One benefits, including: Ticker Plus subscription 4 free courses on Quest And the best part? You get the same benefits if you apply for a credit card through Select too—double the fun!",
+              "faq_body": "While finding a broker that suits your investment needs or a credit card that matches and enhances your lifestyle is a reward in itself, Select believes in going above and beyond! We don’t stop at helping you make the right choice—we also bring you additional rewards and freebies. When you open a Demat account with your preferred broker through Select, you get one month of premium Finology One benefits, including: Ticker Plus subscription 4 free courses on Quest And the best part? You get the same benefits if you apply for a credit card through Select too—double the fun!",
+              "p": "While finding a broker that suits your investment needs or a credit card that matches and enhances your lifestyle is a reward in itself, Select believes in going above and beyond!",
+              "ul": "Ticker Plus subscription 4 free courses on Quest",
+              "li": "Ticker Plus subscription",
+              "strong": "Ticker Plus subscription",
+              "_type": "card"
+            },
+            {
+              "card_header": "6.  How do you know if a stock broker is legit?",
+              "mb_0": "6.  How do you know if a stock broker is legit?",
+              "btn": "6.  How do you know if a stock broker is legit?",
+              "faq_header": "6.  How do you know if a stock broker is legit?",
+              "m_fs1": "6.  How do you know if a stock broker is legit?",
+              "collapse": "There is a SEBI (Securities and Exchange Board of India) registration number that the stockbroker needs to mention on their website. Besides this, one can look at the active client base as well. Background research can also be performed but it is not easy for everyone to do. The stockbrokers listed on Select have been carefully chosen and hence, you do not have to worry about the legitimacy of the broker when you find the broker for yourself through Select.",
+              "card_body": "There is a SEBI (Securities and Exchange Board of India) registration number that the stockbroker needs to mention on their website. Besides this, one can look at the active client base as well. Background research can also be performed but it is not easy for everyone to do. The stockbrokers listed on Select have been carefully chosen and hence, you do not have to worry about the legitimacy of the broker when you find the broker for yourself through Select.",
+              "faq_body": "There is a SEBI (Securities and Exchange Board of India) registration number that the stockbroker needs to mention on their website. Besides this, one can look at the active client base as well. Background research can also be performed but it is not easy for everyone to do. The stockbrokers listed on Select have been carefully chosen and hence, you do not have to worry about the legitimacy of the broker when you find the broker for yourself through Select.",
+              "p": "There is a SEBI (Securities and Exchange Board of India) registration number that the stockbroker needs to mention on their website. Besides this, one can look at the active client base as well. Background research can also be performed but it is not easy for everyone to do. The stockbrokers listed on Select have been carefully chosen and hence, you do not have to worry about the legitimacy of the broker when you find the broker for yourself through Select.",
+              "a": "find the broker",
+              "a_url": "https://select.finology.in/find",
+              "_type": "card"
+            },
+            {
+              "card_header": "7.  How does Select ensure the accuracy of its comparisons?",
+              "mb_0": "7.  How does Select ensure the accuracy of its comparisons?",
+              "btn": "7.  How does Select ensure the accuracy of its comparisons?",
+              "faq_header": "7.  How does Select ensure the accuracy of its comparisons?",
+              "m_fs1": "7.  How does Select ensure the accuracy of its comparisons?",
+              "collapse": "Here at Select, we try to ensure accuracy to help you make better-informed decisions. To this effect, Select uses only the most trusted data sources like official websites, regulatory bodies, financial institutions, and industry experts, to obtain information about brokers and credit cards. Various measures are also put in place, like cross-checking multiple sources, verifying specific details with relevant providers, and conducting regular updates to ensure the correctness and recency of information.",
+              "card_body": "Here at Select, we try to ensure accuracy to help you make better-informed decisions. To this effect, Select uses only the most trusted data sources like official websites, regulatory bodies, financial institutions, and industry experts, to obtain information about brokers and credit cards. Various measures are also put in place, like cross-checking multiple sources, verifying specific details with relevant providers, and conducting regular updates to ensure the correctness and recency of information.",
+              "faq_body": "Here at Select, we try to ensure accuracy to help you make better-informed decisions. To this effect, Select uses only the most trusted data sources like official websites, regulatory bodies, financial institutions, and industry experts, to obtain information about brokers and credit cards. Various measures are also put in place, like cross-checking multiple sources, verifying specific details with relevant providers, and conducting regular updates to ensure the correctness and recency of information.",
+              "p": "Here at Select, we try to ensure accuracy to help you make better-informed decisions. To this effect, Select uses only the most trusted data sources like official websites, regulatory bodies, financial institutions, and industry experts, to obtain information about brokers and credit cards.",
+              "_type": "card"
+            },
+            {
+              "card_header": "8.  Can I trust the reviews and ratings on Select?",
+              "mb_0": "8.  Can I trust the reviews and ratings on Select?",
+              "btn": "8.  Can I trust the reviews and ratings on Select?",
+              "faq_header": "8.  Can I trust the reviews and ratings on Select?",
+              "m_fs1": "8.  Can I trust the reviews and ratings on Select?",
+              "collapse": "Yes, you can trust the reviews and ratings on Select. Select takes the authenticity and accuracy of its reviews and ratings very seriously. The integrity of the review system is maintained through various systems, like users needing to create an account to submit a review, internal moderation of reviews to avoid spams. The review system is also made comprehensive by letting users rate the brokers and cards on various parameters like fees, features, services, reputation, and customer support. The rating is given on a scale of 1 to 5 stars. Select also maintains unbiasedness of its reviews by displaying both positive and negative reviews submitted by various users without favouring any particular brand.",
+              "card_body": "Yes, you can trust the reviews and ratings on Select. Select takes the authenticity and accuracy of its reviews and ratings very seriously. The integrity of the review system is maintained through various systems, like users needing to create an account to submit a review, internal moderation of reviews to avoid spams. The review system is also made comprehensive by letting users rate the brokers and cards on various parameters like fees, features, services, reputation, and customer support. The rating is given on a scale of 1 to 5 stars. Select also maintains unbiasedness of its reviews by displaying both positive and negative reviews submitted by various users without favouring any particular brand.",
+              "faq_body": "Yes, you can trust the reviews and ratings on Select. Select takes the authenticity and accuracy of its reviews and ratings very seriously. The integrity of the review system is maintained through various systems, like users needing to create an account to submit a review, internal moderation of reviews to avoid spams. The review system is also made comprehensive by letting users rate the brokers and cards on various parameters like fees, features, services, reputation, and customer support. The rating is given on a scale of 1 to 5 stars. Select also maintains unbiasedness of its reviews by displaying both positive and negative reviews submitted by various users without favouring any particular brand.",
+              "p": "The review system is also made comprehensive by letting users rate the brokers and cards on various parameters like fees, features, services, reputation, and customer support. The rating is given on a scale of 1 to 5 stars.",
+              "_type": "card"
+            },
+            {
+              "card_header": "9.  How will Select help you in Selecting the right credit card?",
+              "mb_0": "9.  How will Select help you in Selecting the right credit card?",
+              "btn": "9.  How will Select help you in Selecting the right credit card?",
+              "faq_header": "9.  How will Select help you in Selecting the right credit card?",
+              "m_fs1": "9.  How will Select help you in Selecting the right credit card?",
+              "collapse": "Select has comprehensive ratings and reviews in place to help users make informed decisions when choosing a credit card. The website also has a Card Genie that helps users sort and look through cards based on their needs from a credit card.",
+              "card_body": "Select has comprehensive ratings and reviews in place to help users make informed decisions when choosing a credit card. The website also has a Card Genie that helps users sort and look through cards based on their needs from a credit card.",
+              "faq_body": "Select has comprehensive ratings and reviews in place to help users make informed decisions when choosing a credit card. The website also has a Card Genie that helps users sort and look through cards based on their needs from a credit card.",
+              "p": "Select has comprehensive ratings and reviews in place to help users make informed decisions when choosing a credit card. The website also has a Card Genie that helps users sort and look through cards based on their needs from a credit card.",
+              "_type": "card"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "1.  Why should you choose Select?",
       "level": "h5",
-      "text": "1.  Why should you choose Select?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Select provides you with detailed information to help you choose the right stock broker and credit card. There are many stock brokers out there who offer almost similar-looking services and way too many credit cards offered by banks with various features. But, are they all perfect for you? Absolutely not! There are various intricacies that you need to be aware of while selecting your broker or your credit card. Select is a platform that helps you in comparing brokers and credit cards with their competitors side by side and provides you with a detailed account opening and application guide as well. Not just that, you get amazingly rewarded when you open your demat account or apply for a credit card through Select."
+        }
+      ]
     },
     {
+      "heading": "2.  How will Select help you in selecting the right broker?",
       "level": "h5",
-      "text": "2.  How will Select help you in selecting the right broker?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Investment is an ever-growing and expanding industry, investors themselves have multiple styles and approaches to investing. With this variety in mind, we made a questionnaire to help you find the right broker for you. Head on over to https://select.finology.in/app/find and take the quick 30-second quiz."
+        }
+      ]
     },
     {
+      "heading": "3.  Where do we get the instruction manual for opening an account with Select?",
       "level": "h5",
-      "text": "3.  Where do we get the instruction manual for opening an account with Select?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Opening a demat account with Select is really easy. Once you have made your mind i.e. selected a stockbroker for yourself, you can click on ‘Open Your Account’ to get started. You will receive the detailed instructions manual over mail and you also have an option of downloading the manual from Select’s website."
+        }
+      ]
     },
     {
+      "heading": "4.  How to compare pricing plans of brokers at Select?",
       "level": "h5",
-      "text": "4.  How to compare pricing plans of brokers at Select?"
+      "content": [
+        {
+          "type": "text",
+          "value": "The brokers offer various brokerage plans that you can compare on Select . You can either visit the ‘Compare Broker’ page and directly see the comparison of those stock brokers which are selected by default. Or, you can add your preferred stock brokers to the wishlist and then compare them through the Compare Broker page."
+        }
+      ]
     },
     {
+      "heading": "5.  What benefits will you get on using Select to choose a broker or credit card?",
       "level": "h5",
-      "text": "5.  What benefits will you get on using Select to choose a broker or credit card?"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "strong": "same benefits",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "While finding a broker that suits your investment needs or a credit card that matches and enhances your lifestyle is a reward in itself, Select believes in going above and beyond!"
+        },
+        {
+          "type": "text",
+          "value": "We don’t stop at helping you make the right choice—we also bring you additional rewards and freebies."
+        },
+        {
+          "type": "text",
+          "value": "When you open a Demat account with your preferred broker through Select, you get one month of premium Finology One benefits, including:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "strong": "Ticker Plus subscription",
+              "_type": "item"
+            },
+            {
+              "strong": "4 free courses on Quest",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "And the best part? You get the same benefits if you apply for a credit card through Select too—double the fun!"
+        }
+      ]
     },
     {
+      "heading": "6.  How do you know if a stock broker is legit?",
       "level": "h5",
-      "text": "6.  How do you know if a stock broker is legit?"
+      "content": [
+        {
+          "type": "text",
+          "value": "There is a SEBI (Securities and Exchange Board of India) registration number that the stockbroker needs to mention on their website. Besides this, one can look at the active client base as well. Background research can also be performed but it is not easy for everyone to do. The stockbrokers listed on Select have been carefully chosen and hence, you do not have to worry about the legitimacy of the broker when you find the broker for yourself through Select."
+        }
+      ]
     },
     {
+      "heading": "7.  How does Select ensure the accuracy of its comparisons?",
       "level": "h5",
-      "text": "7.  How does Select ensure the accuracy of its comparisons?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Here at Select, we try to ensure accuracy to help you make better-informed decisions. To this effect, Select uses only the most trusted data sources like official websites, regulatory bodies, financial institutions, and industry experts, to obtain information about brokers and credit cards."
+        },
+        {
+          "type": "text",
+          "value": "Various measures are also put in place, like cross-checking multiple sources, verifying specific details with relevant providers, and conducting regular updates to ensure the correctness and recency of information."
+        }
+      ]
     },
     {
+      "heading": "8.  Can I trust the reviews and ratings on Select?",
       "level": "h5",
-      "text": "8.  Can I trust the reviews and ratings on Select?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Yes, you can trust the reviews and ratings on Select. Select takes the authenticity and accuracy of its reviews and ratings very seriously."
+        },
+        {
+          "type": "text",
+          "value": "The integrity of the review system is maintained through various systems, like users needing to create an account to submit a review, internal moderation of reviews to avoid spams."
+        },
+        {
+          "type": "text",
+          "value": "The review system is also made comprehensive by letting users rate the brokers and cards on various parameters like fees, features, services, reputation, and customer support. The rating is given on a scale of 1 to 5 stars."
+        },
+        {
+          "type": "text",
+          "value": "Select also maintains unbiasedness of its reviews by displaying both positive and negative reviews submitted by various users without favouring any particular brand."
+        }
+      ]
     },
     {
+      "heading": "9.  How will Select help you in Selecting the right credit card?",
       "level": "h5",
-      "text": "9.  How will Select help you in Selecting the right credit card?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Select has comprehensive ratings and reviews in place to help users make informed decisions when choosing a credit card. The website also has a Card Genie that helps users sort and look through cards based on their needs from a credit card."
+        },
+        {
+          "type": "text",
+          "value": "Select understands market trends and users' temperaments. That's why you can never go wrong with it."
+        },
+        {
+          "type": "block_list",
+          "block_type": "col_6",
+          "items": [
+            {
+              "text_white": "Finology",
+              "d_block": "Finology Subscriptions",
+              "d_block_url": "https://insider.finology.in",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Select",
+              "d_block": "Find My Broker",
+              "d_block_url": "https://select.finology.in/app/account/my-rewards",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Credit Card",
+              "d_block": "Application Status",
+              "d_block_url": "https://select.finology.in/credit-card-application-status",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Help",
+              "d_block": "Stock Market Glossary",
+              "d_block_url": "https://select.finology.in/broker/faq",
+              "_type": "col_6"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Help",
       "level": "h5",
-      "text": "Finology"
+      "content": [
+        {
+          "type": "text",
+          "value": "Follow us:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "small",
+          "items": [
+            {
+              "strong": "Investment Advisory Disclosure:",
+              "_type": "small"
+            }
+          ]
+        }
+      ]
     },
     {
-      "level": "h5",
-      "text": "Select"
-    },
-    {
-      "level": "h5",
-      "text": "Credit Card"
-    },
-    {
-      "level": "h5",
-      "text": "Help"
-    },
-    {
+      "heading": "Why Select?",
       "level": "h6",
-      "text": "Why Select?"
-    }
-  ],
-  "paragraphs": [
-    "Every decision you make has a ripple effect and Select helps you make the one that counts. No more getting scammed by brokers with agendas or banks that want to rob you with unfit credit cards .  Enable yourself to make choices that don’t sell you in the long run.",
-    "Our technology-backed solution, Select, puts you in control of your money matters, so you can go #BigOnLife with confidence. No more nonsense, no more compromises - here’s how we make that happen:",
-    "🤔 Wondering Why should one use Finology Select for opening a demat account ? Using Finology Select Platform you can -",
-    "And many more upcoming features.",
-    "Discover the top Brokers and Credit Card Issuers whose apps and tools bring ease of use and unmatched reliability to you. Our team of over 50 experts has tested them all and collected every bit of the data from credible sources, such as official websites, industry reports, and consumer reviews.",
-    "We meticulously picked only the top-performing Brokers and Credit Cards and combined them with our intuitive interface, making your choices convenient and effortless.",
-    "We carefully studied size and past track record while shortlisting both Brokers and Credit Cards,  eliminating those who have a checkered past with the regulators or customers. The criteria under both are carefully chosen to cover different aspects and reflect the needs and preferences of consumers.",
-    "Our thorough guides and step-by-step manuals provide expert guidance whether you're opening a Demat account or applying for a Credit Card that suits your style. Trust us to guide you through every step.",
-    "Before you do it, each Broker and Credit Card on Select is evaluated by us based on multiple pre-established criteria involving analysing the data collected during the research phase, comparing features and benefits , and assessing their overall value to you.",
-    "Finology Select offers Rewards for opening a Demat Account or applying for a Credit Card through us. Get 1-month access to Finology ONE’s Superpowers- all premium tools on Ticker and 5 courses on Quest .",
-    "Select provides you with detailed information to help you choose the right stock broker and credit card. There are many stock brokers out there who offer almost similar-looking services and way too many credit cards offered by banks with various features. But, are they all perfect for you? Absolutely not! There are various intricacies that you need to be aware of while selecting your broker or your credit card. Select is a platform that helps you in comparing brokers and credit cards with their competitors side by side and provides you with a detailed account opening and application guide as well. Not just that, you get amazingly rewarded when you open your demat account or apply for a credit card through Select.",
-    "Investment is an ever-growing and expanding industry, investors themselves have multiple styles and approaches to investing. With this variety in mind, we made a questionnaire to help you find the right broker for you. Head on over to https://select.finology.in/app/find and take the quick 30-second quiz.",
-    "Opening a demat account with Select is really easy. Once you have made your mind i.e. selected a stockbroker for yourself, you can click on ‘Open Your Account’ to get started. You will receive the detailed instructions manual over mail and you also have an option of downloading the manual from Select’s website.",
-    "The brokers offer various brokerage plans that you can compare on Select . You can either visit the ‘Compare Broker’ page and directly see the comparison of those stock brokers which are selected by default. Or, you can add your preferred stock brokers to the wishlist and then compare them through the Compare Broker page.",
-    "While finding a broker that suits your investment needs or a credit card that matches and enhances your lifestyle is a reward in itself, Select believes in going above and beyond!",
-    "We don’t stop at helping you make the right choice—we also bring you additional rewards and freebies.",
-    "When you open a Demat account with your preferred broker through Select, you get one month of premium Finology One benefits, including:",
-    "And the best part? You get the same benefits if you apply for a credit card through Select too—double the fun!",
-    "There is a SEBI (Securities and Exchange Board of India) registration number that the stockbroker needs to mention on their website. Besides this, one can look at the active client base as well. Background research can also be performed but it is not easy for everyone to do. The stockbrokers listed on Select have been carefully chosen and hence, you do not have to worry about the legitimacy of the broker when you find the broker for yourself through Select.",
-    "Here at Select, we try to ensure accuracy to help you make better-informed decisions. To this effect, Select uses only the most trusted data sources like official websites, regulatory bodies, financial institutions, and industry experts, to obtain information about brokers and credit cards.",
-    "Various measures are also put in place, like cross-checking multiple sources, verifying specific details with relevant providers, and conducting regular updates to ensure the correctness and recency of information.",
-    "Yes, you can trust the reviews and ratings on Select. Select takes the authenticity and accuracy of its reviews and ratings very seriously.",
-    "The integrity of the review system is maintained through various systems, like users needing to create an account to submit a review, internal moderation of reviews to avoid spams.",
-    "The review system is also made comprehensive by letting users rate the brokers and cards on various parameters like fees, features, services, reputation, and customer support. The rating is given on a scale of 1 to 5 stars.",
-    "Select also maintains unbiasedness of its reviews by displaying both positive and negative reviews submitted by various users without favouring any particular brand.",
-    "Select has comprehensive ratings and reviews in place to help users make informed decisions when choosing a credit card. The website also has a Card Genie that helps users sort and look through cards based on their needs from a credit card.",
-    "Select understands market trends and users' temperaments. That's why you can never go wrong with it.",
-    "Follow us:",
-    "Informed decision-making on your part is Select's utmost priority. That's why it works as a one-stop shop with multiple money-saving verticals for you. With credible data, technically advanced tools and independent reviews, Select eases the selection process in your major money matters.",
-    "Investment Advisory Disclosure:",
-    "In terms of the regulatory requirements, you as a user can either avail of our distribution/facilitation services or investment advisory services and not both. The Company shall make all endeavours to ensure segregation of the distribution and advisory activities by not offering both to the same user by placing appropriate post-login disablement/accessibility blocking checks on the website.",
-    "However, as a user, it is your responsibility not to subscribe to / avail of the distribution services of this platform in case any of the following is a user of our group company’s product “Finology Reserve” -",
-    "• You yourself;",
-    "• Your dependent family member (i.e. your spouse, parents or children who invest using your money); or",
-    "• family members on whom you are dependent (i.e. spouse, parents or children whose money you invest)",
-    "At any point in time, if it is found that you have been availing services of “SELECT” and ”RESERVE” or any other advisory product, together in any of the manner specified above, then in that case the company (including its group companies) have the sole right to decide upon stopping any one service immediately.",
-    "Select is a platform of Finology Technologies Private Limited. | © 2026 All Rights Reserved. Disclaimer | Terms | Privacy"
-  ],
-  "links": [
-    {
-      "text": null,
-      "href": "https://select.finology.in/"
-    },
-    {
-      "text": "All Stock Brokers",
-      "href": "https://select.finology.in/broker"
-    },
-    {
-      "text": "Find My Broker",
-      "href": "https://select.finology.in/broker/find"
-    },
-    {
-      "text": "Broker Comparison",
-      "href": "https://select.finology.in/broker/compare"
-    },
-    {
-      "text": "Brokerage Calculators",
-      "href": "https://select.finology.in/broker/calculator"
-    },
-    {
-      "text": "Demat Account",
-      "href": "https://select.finology.in/broker/demat-account-opening"
-    },
-    {
-      "text": "Brokerage Comparison",
-      "href": "https://select.finology.in/broker/brokerage-comparison"
-    },
-    {
-      "text": "Broker Customer Reviews",
-      "href": "https://select.finology.in/broker/broker-customer-reviews"
-    },
-    {
-      "text": "Stock Market Glossary",
-      "href": "https://select.finology.in/broker/glossary"
-    },
-    {
-      "text": "All Credit Cards",
-      "href": "https://select.finology.in/credit-card"
-    },
-    {
-      "text": "Card Genie",
-      "href": "https://select.finology.in/card-genie"
-    },
-    {
-      "text": "Card Issuers",
-      "href": "https://select.finology.in/credit-card-issuer"
-    },
-    {
-      "text": "Card Comparison",
-      "href": "https://select.finology.in/compare-credit-card"
-    },
-    {
-      "text": "Application Status",
-      "href": "https://select.finology.in/credit-card-application-status"
-    },
-    {
-      "text": "Credit Card Calculators",
-      "href": "https://select.finology.in/credit-card/calculators"
-    },
-    {
-      "text": "Credit Card Glossary",
-      "href": "https://select.finology.in/credit-card-glossary"
-    },
-    {
-      "text": "Check Credit Score",
-      "href": "https://select.finology.in/check-credit-score"
-    },
-    {
-      "text": "Discover",
-      "href": "https://select.finology.in/articles"
-    },
-    {
-      "text": "Account",
-      "href": "https://select.finology.in/app/account/my-brokers"
-    },
-    {
-      "text": "Select",
-      "href": "https://select.finology.in"
-    },
-    {
-      "text": "demat account",
-      "href": "https://select.finology.in/demat-account-opening"
-    },
-    {
-      "text": "Demat account rewards",
-      "href": "https://select.finology.in/app/account/my-rewards"
-    },
-    {
-      "text": "all premium tools on Ticker",
-      "href": "https://ticker.finology.in/"
-    },
-    {
-      "text": "5 courses on Quest",
-      "href": "https://quest.finology.in/courses"
-    },
-    {
-      "text": "https://select.finology.in/app/find",
-      "href": "https://select.finology.in/app/find"
-    },
-    {
-      "text": "find the broker",
-      "href": "https://select.finology.in/find"
-    },
-    {
-      "text": "Finology Subscriptions",
-      "href": "https://www.finology.in/subscribe"
-    },
-    {
-      "text": "Recipe",
-      "href": "https://recipe.finology.in"
-    },
-    {
-      "text": "Quest",
-      "href": "https://quest.finology.in"
-    },
-    {
-      "text": "Ticker",
-      "href": "https://ticker.finology.in"
-    },
-    {
-      "text": "Insider",
-      "href": "https://insider.finology.in"
-    },
-    {
-      "text": "Methodology",
-      "href": "https://select.finology.in/methodology"
-    },
-    {
-      "text": "FAQs",
-      "href": "https://select.finology.in/broker/faq"
-    },
-    {
-      "text": null,
-      "href": "https://twitter.com/Select_Finology"
-    },
-    {
-      "text": null,
-      "href": "https://facebook.com/myfinology"
-    },
-    {
-      "text": null,
-      "href": "https://www.instagram.com/select_finology/"
-    },
-    {
-      "text": null,
-      "href": "https://youtube.com/pranjalkamra"
-    },
-    {
-      "text": "Disclaimer",
-      "href": "https://select.finology.in/disclaimer"
-    },
-    {
-      "text": "Terms",
-      "href": "https://www.finology.in/terms"
-    },
-    {
-      "text": "Privacy",
-      "href": "https://www.finology.in/privacy"
+      "content": [
+        {
+          "type": "text",
+          "value": "Informed decision-making on your part is Select's utmost priority. That's why it works as a one-stop shop with multiple money-saving verticals for you. With credible data, technically advanced tools and independent reviews, Select eases the selection process in your major money matters."
+        },
+        {
+          "type": "text",
+          "value": "Investment Advisory Disclosure:"
+        },
+        {
+          "type": "text",
+          "value": "In terms of the regulatory requirements, you as a user can either avail of our distribution/facilitation services or investment advisory services and not both. The Company shall make all endeavours to ensure segregation of the distribution and advisory activities by not offering both to the same user by placing appropriate post-login disablement/accessibility blocking checks on the website."
+        },
+        {
+          "type": "text",
+          "value": "However, as a user, it is your responsibility not to subscribe to / avail of the distribution services of this platform in case any of the following is a user of our group company’s product “Finology Reserve” -"
+        },
+        {
+          "type": "text",
+          "value": "• You yourself;"
+        },
+        {
+          "type": "text",
+          "value": "• Your dependent family member (i.e. your spouse, parents or children who invest using your money); or"
+        },
+        {
+          "type": "text",
+          "value": "• family members on whom you are dependent (i.e. spouse, parents or children whose money you invest)"
+        },
+        {
+          "type": "text",
+          "value": "At any point in time, if it is found that you have been availing services of “SELECT” and ”RESERVE” or any other advisory product, together in any of the manner specified above, then in that case the company (including its group companies) have the sole right to decide upon stopping any one service immediately."
+        },
+        {
+          "type": "text",
+          "value": "Select is a platform of Finology Technologies Private Limited. | © 2026 All Rights Reserved. Disclaimer | Terms | Privacy"
+        }
+      ]
     }
   ],
   "images": [
-    {
-      "alt": null,
-      "src": "https://www.facebook.com/tr?id=230598415012625&ev=PageView&noscript=1"
-    },
     {
       "alt": null,
       "src": "https://select.finology.in/images/New-Select-Logo.svg?v=YBEVj54F0AmQi38ASk_Cr9CRQR3-kI-wBq2BgkwUzYI"
@@ -328,34 +634,6 @@
     }
   ],
   "tables": [],
-  "lists": [
-    {
-      "type": "ul",
-      "items": [
-        "Home (current)",
-        "Brokers All Stock Brokers Find My Broker Broker Comparison Brokerage Calculators Demat Account Brokerage Comparison Broker Customer Reviews Stock Market Glossary",
-        "Credit Cards All Credit Cards Card Genie Card Issuers Card Comparison Application Status Credit Card Calculators Credit Card Glossary Check Credit Score",
-        "Discover",
-        "Account"
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Select >",
-        "Methodology"
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Ticker Plus subscription",
-        "4 free courses on Quest"
-      ]
-    }
-  ],
-  "structured_data": [
-    "{\r\n\t\t\t\t\"@context\": \"https://schema.org\",\r\n\t\t\t\t\"@type\": \"WebPage\",\r\n\t\t\t\t\"name\": \"Methodology- Choosing a Right Stock Broker and Credit Cards\",\r\n\t\t\t\t\"description\": \"Discover how Select&#x2019;s thorough process identifies the best brokers and credit cards, with detailed comparisons to suit your needs.\",\r\n\t\t\t\t\"url\": \"https://select.finology.in/methodology\",\r\n\t\t\t\t\"publisher\": {\r\n\t\t\t\t\t\"@type\": \"Organization\",\r\n\t\t\t\t\t\"name\": \"Finology Select\",\r\n\t\t\t\t\t\"url\": \"https://select.finology.in/\",\r\n\t\t\t\t\t\"logo\": {\r\n\t\t\t\t\t\t\"@type\": \"ImageObject\",\r\n\t\t\t\t\t\t\"contentUrl\": \"https://select.finology.in/images/finology-select-logo-1.svg?\"\r\n\t\t\t\t\t}\r\n\t\t\t\t}\r\n\t\t\t}"
-  ],
-  "canonical_url": "https://select.finology.in/"
+  "structured_data": [],
+  "canonical_url": null
 }

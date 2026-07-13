@@ -1,435 +1,1546 @@
 {
   "url": "https://select.finology.in/",
-  "title": "Best Stock Brokers and Credit Cards in India",
+  "title": null,
   "meta": {
-    "description": "Get the full review of stock brokers and credit cards online, brokerage charges, annual fees and many more in just few clicks.",
-    "keywords": "credit card, best credit cards, student credit card, credit card apply, free credit card,, stock marketers, stock broker, brokerage, demat account, open demat account, demat, brokerage charges, brokerage account, trading platform, best demat account, online stock trading, online trading platform, free demat account, stock broker near me, demat account charges, open demat account online, best broker for trading brokerages, free demat account opening, discount broker, online demat account, best, broker for option trading, demat and trading account, stock market broker, lowest brokerage charges, benefits of demat account, share market brokers, open a trading account, best indian trading platform, best indian stock broker, broker comparison",
+    "description": null,
+    "keywords": null,
     "author": null,
     "robots": null,
-    "viewport": "width=device-width, initial-scale=1",
     "og": {},
     "twitter": {}
   },
-  "headings": [
+  "sections": [
     {
+      "heading": "Main",
       "level": "h1",
-      "text": "Featured Credit Cards"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "nav_link": "Home (current)",
+              "nav_link_url": "https://select.finology.in/",
+              "sr_only": "(current)",
+              "_type": "item"
+            },
+            {
+              "nav_link": "Discover",
+              "nav_link_url": "https://select.finology.in/articles",
+              "_type": "item"
+            },
+            {
+              "nav_link": "Account",
+              "nav_link_url": "https://select.finology.in/app/account/my-brokers",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Cut the time-taking fuss with in-depth research, data analytics and comparison tools that make you go #BigOnLife ."
+        },
+        {
+          "type": "block_list",
+          "block_type": "col_12",
+          "items": [
+            {
+              "heroproduct1": "Brokers with no agenda. Take both bold and shubh-kadams into investing with India’s most exclusive Brokers. Yes, they suit your investing needs. No, they don’t charge more than they should.\r\n                    Compare and analyse top brokers with Select's no-nonsense data and features that ease it all for you. 📈 Featured Brokers",
+              "fw_700": "Brokers with no agenda.",
+              "fw_400": "Take both bold and shubh-kadams into investing with India’s most exclusive Brokers. Yes, they suit your investing needs. No, they don’t charge more than they should.\r\n                    Compare and analyse top brokers with Select's no-nonsense data and features that ease it all for you.",
+              "btn": "📈 Featured Brokers",
+              "btn_url": "https://select.finology.in/#featuredbrokers",
+              "_type": "col_12"
+            },
+            {
+              "heroproduct2": "Credit Cards that don’t rob. Give spending a solid shubh-laabh boost. Live large without breaking bank. Select’s hand-picked credit cards are designed to make your pocket thank you. Take charge of your choice with Genie, expert insights, and best deals and offers. That way, you won’t have to sell your soul to pay back Credit Card Debt. 💳 Featured Cards",
+              "fw_700": "Credit Cards that don’t rob.",
+              "fw_400": "Give spending a solid shubh-laabh boost. Live large without breaking bank. Select’s hand-picked credit cards are designed to make your pocket thank you. Take charge of your choice with Genie, expert insights, and best deals and offers. That way, you won’t have to sell your soul to pay back Credit Card Debt.",
+              "btn": "💳 Featured Cards",
+              "btn_url": "https://select.finology.in/#featuredcards",
+              "_type": "col_12"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Brokers with no agenda.",
       "level": "h2",
-      "text": "Brokers with no agenda."
+      "content": [
+        {
+          "type": "text",
+          "value": "Take both bold and shubh-kadams into investing with India’s most exclusive Brokers. Yes, they suit your investing needs. No, they don’t charge more than they should.\r\n                    Compare and analyse top brokers with Select's no-nonsense data and features that ease it all for you."
+        }
+      ]
     },
     {
+      "heading": "Credit Cards that don’t rob.",
       "level": "h2",
-      "text": "Credit Cards that don’t rob."
+      "content": [
+        {
+          "type": "text",
+          "value": "Give spending a solid shubh-laabh boost. Live large without breaking bank. Select’s hand-picked credit cards are designed to make your pocket thank you. Take charge of your choice with Genie, expert insights, and best deals and offers. That way, you won’t have to sell your soul to pay back Credit Card Debt."
+        },
+        {
+          "type": "block_list",
+          "block_type": "col_12",
+          "items": [
+            {
+              "card": "Groww (3.5) Full Details Discount Broker Equity Commodity Currency Futures Options Account Opening Charge ₹0 Account Maintenance Charge ₹0 Equity Delivery Brokerage 0.1% Equity Intraday Brokerage 0.1%",
+              "card_body": "Groww (3.5) Full Details Discount Broker Equity Commodity Currency Futures Options Account Opening Charge ₹0 Account Maintenance Charge ₹0 Equity Delivery Brokerage 0.1% Equity Intraday Brokerage 0.1%",
+              "no_gutters": "Groww (3.5) Full Details Discount Broker Equity Commodity Currency Futures Options Account Opening Charge ₹0 Account Maintenance Charge ₹0 Equity Delivery Brokerage 0.1% Equity Intraday Brokerage 0.1%",
+              "col_12": "Groww (3.5) Full Details Discount Broker Equity Commodity Currency Futures Options Account Opening Charge ₹0 Account Maintenance Charge ₹0 Equity Delivery Brokerage 0.1% Equity Intraday Brokerage 0.1%",
+              "h4": "Groww (3.5) Full Details",
+              "stars": "(3.5)",
+              "small": "Account Maintenance Charge",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/broker/groww",
+              "brokertype": "Discount Broker",
+              "badge": "Discount Broker",
+              "d_md_flex": "Commodity",
+              "cardicon": "Commodity",
+              "col_6": "Equity Delivery Brokerage 0.1%",
+              "span": "Brokerage",
+              "text_black": "0.1%",
+              "_type": "col_12"
+            },
+            {
+              "card": "Zerodha (3.8) Full Details Discount Broker Equity Commodity Currency Futures Options Account Opening Charge Free Account Maintenance Charge ₹ 300 Equity Delivery Brokerage Zero Equity Intraday Brokerage 0.03%",
+              "card_body": "Zerodha (3.8) Full Details Discount Broker Equity Commodity Currency Futures Options Account Opening Charge Free Account Maintenance Charge ₹ 300 Equity Delivery Brokerage Zero Equity Intraday Brokerage 0.03%",
+              "no_gutters": "Zerodha (3.8) Full Details Discount Broker Equity Commodity Currency Futures Options Account Opening Charge Free Account Maintenance Charge ₹ 300 Equity Delivery Brokerage Zero Equity Intraday Brokerage 0.03%",
+              "col_12": "Zerodha (3.8) Full Details Discount Broker Equity Commodity Currency Futures Options Account Opening Charge Free Account Maintenance Charge ₹ 300 Equity Delivery Brokerage Zero Equity Intraday Brokerage 0.03%",
+              "h4": "Zerodha (3.8) Full Details",
+              "stars": "(3.8)",
+              "small": "Account Maintenance Charge",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/broker/zerodha",
+              "brokertype": "Discount Broker",
+              "badge": "Discount Broker",
+              "d_md_flex": "Commodity",
+              "cardicon": "Commodity",
+              "col_6": "Account Maintenance Charge ₹ 300",
+              "span": "Brokerage",
+              "text_black": "₹ 300",
+              "_type": "col_12"
+            },
+            {
+              "card": "Angel One (3.2) Full Details Full Service Broker Equity Commodity Currency Futures Options Account Opening Charge ₹0 Account Maintenance Charge ₹240 Equity Delivery Brokerage ₹0 Equity Intraday Brokerage 0.03%",
+              "card_body": "Angel One (3.2) Full Details Full Service Broker Equity Commodity Currency Futures Options Account Opening Charge ₹0 Account Maintenance Charge ₹240 Equity Delivery Brokerage ₹0 Equity Intraday Brokerage 0.03%",
+              "no_gutters": "Angel One (3.2) Full Details Full Service Broker Equity Commodity Currency Futures Options Account Opening Charge ₹0 Account Maintenance Charge ₹240 Equity Delivery Brokerage ₹0 Equity Intraday Brokerage 0.03%",
+              "col_12": "Angel One (3.2) Full Details Full Service Broker Equity Commodity Currency Futures Options Account Opening Charge ₹0 Account Maintenance Charge ₹240 Equity Delivery Brokerage ₹0 Equity Intraday Brokerage 0.03%",
+              "h4": "Angel One (3.2) Full Details",
+              "stars": "(3.2)",
+              "small": "Account Maintenance Charge",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/broker/angel-one",
+              "brokertype": "Full Service Broker",
+              "badge": "Full Service Broker",
+              "d_md_flex": "Commodity",
+              "cardicon": "Commodity",
+              "col_6": "Account Maintenance Charge ₹240",
+              "span": "Brokerage",
+              "text_black": "0.03%",
+              "_type": "col_12"
+            },
+            {
+              "card": "Upstox (3.4) Full Details Discount Broker Equity Commodity Currency Futures Options Account Opening Charge ₹0 Account Maintenance Charge ₹300 Equity Delivery Brokerage ₹20 Equity Intraday Brokerage 0.1%",
+              "card_body": "Upstox (3.4) Full Details Discount Broker Equity Commodity Currency Futures Options Account Opening Charge ₹0 Account Maintenance Charge ₹300 Equity Delivery Brokerage ₹20 Equity Intraday Brokerage 0.1%",
+              "no_gutters": "Upstox (3.4) Full Details Discount Broker Equity Commodity Currency Futures Options Account Opening Charge ₹0 Account Maintenance Charge ₹300 Equity Delivery Brokerage ₹20 Equity Intraday Brokerage 0.1%",
+              "col_12": "Upstox (3.4) Full Details Discount Broker Equity Commodity Currency Futures Options Account Opening Charge ₹0 Account Maintenance Charge ₹300 Equity Delivery Brokerage ₹20 Equity Intraday Brokerage 0.1%",
+              "h4": "Upstox (3.4) Full Details",
+              "stars": "(3.4)",
+              "small": "Account Maintenance Charge",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/broker/upstox",
+              "brokertype": "Discount Broker",
+              "badge": "Discount Broker",
+              "d_md_flex": "Commodity",
+              "cardicon": "Commodity",
+              "col_6": "Account Maintenance Charge ₹300",
+              "span": "Brokerage",
+              "text_black": "₹300",
+              "_type": "col_12"
+            },
+            {
+              "card": "ICICI Direct (3) Full Details Full Service Broker Equity Commodity Currency Futures Options Account Opening Charge ₹0 Account Maintenance Charge ₹300 Equity Delivery Brokerage 0.29% Equity Intraday Brokerage ₹20",
+              "card_body": "ICICI Direct (3) Full Details Full Service Broker Equity Commodity Currency Futures Options Account Opening Charge ₹0 Account Maintenance Charge ₹300 Equity Delivery Brokerage 0.29% Equity Intraday Brokerage ₹20",
+              "no_gutters": "ICICI Direct (3) Full Details Full Service Broker Equity Commodity Currency Futures Options Account Opening Charge ₹0 Account Maintenance Charge ₹300 Equity Delivery Brokerage 0.29% Equity Intraday Brokerage ₹20",
+              "col_12": "ICICI Direct (3) Full Details Full Service Broker Equity Commodity Currency Futures Options Account Opening Charge ₹0 Account Maintenance Charge ₹300 Equity Delivery Brokerage 0.29% Equity Intraday Brokerage ₹20",
+              "h4": "ICICI Direct (3) Full Details",
+              "stars": "(3)",
+              "small": "Account Maintenance Charge",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/broker/icici-direct",
+              "brokertype": "Full Service Broker",
+              "badge": "Full Service Broker",
+              "d_md_flex": "Commodity",
+              "cardicon": "Commodity",
+              "col_6": "Account Maintenance Charge ₹300",
+              "span": "Brokerage",
+              "text_black": "0.29%",
+              "_type": "col_12"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Groww (3.5) Full Details",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Equity",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Commodity",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Currency",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Futures",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Options",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Account Opening Charge",
+              "span": "Charge",
+              "text_black": "₹0",
+              "_type": "card"
+            },
+            {
+              "small": "Account Maintenance Charge",
+              "span": "Account",
+              "text_black": "₹0",
+              "_type": "card"
+            },
+            {
+              "small": "Equity Delivery Brokerage",
+              "span": "Brokerage",
+              "text_black": "0.1%",
+              "_type": "card"
+            },
+            {
+              "small": "Equity Intraday Brokerage",
+              "span": "Brokerage",
+              "text_black": "0.1%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        },
+        {
+          "type": "text",
+          "value": "Account Maintenance Charge"
+        },
+        {
+          "type": "text",
+          "value": "Equity Delivery Brokerage"
+        },
+        {
+          "type": "text",
+          "value": "Equity Intraday Brokerage"
+        }
+      ]
+    },
+    {
+      "heading": "Zerodha (3.8) Full Details",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Equity",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Commodity",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Currency",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Futures",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Options",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Account Opening Charge",
+              "span": "Charge",
+              "text_black": "Free",
+              "_type": "card"
+            },
+            {
+              "small": "Account Maintenance Charge",
+              "span": "Account",
+              "text_black": "₹ 300",
+              "_type": "card"
+            },
+            {
+              "small": "Equity Delivery Brokerage",
+              "span": "Brokerage",
+              "text_black": "Zero",
+              "_type": "card"
+            },
+            {
+              "small": "Equity Intraday Brokerage",
+              "span": "Brokerage",
+              "text_black": "0.03%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        },
+        {
+          "type": "text",
+          "value": "Account Maintenance Charge"
+        },
+        {
+          "type": "text",
+          "value": "Equity Delivery Brokerage"
+        },
+        {
+          "type": "text",
+          "value": "Equity Intraday Brokerage"
+        }
+      ]
+    },
+    {
+      "heading": "Angel One (3.2) Full Details",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Equity",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Commodity",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Currency",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Futures",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Options",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Account Opening Charge",
+              "span": "Charge",
+              "text_black": "₹0",
+              "_type": "card"
+            },
+            {
+              "small": "Account Maintenance Charge",
+              "span": "Account",
+              "text_black": "₹240",
+              "_type": "card"
+            },
+            {
+              "small": "Equity Delivery Brokerage",
+              "span": "Brokerage",
+              "text_black": "₹0",
+              "_type": "card"
+            },
+            {
+              "small": "Equity Intraday Brokerage",
+              "span": "Brokerage",
+              "text_black": "0.03%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        },
+        {
+          "type": "text",
+          "value": "Account Maintenance Charge"
+        },
+        {
+          "type": "text",
+          "value": "Equity Delivery Brokerage"
+        },
+        {
+          "type": "text",
+          "value": "Equity Intraday Brokerage"
+        }
+      ]
+    },
+    {
+      "heading": "Upstox (3.4) Full Details",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Equity",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Commodity",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Currency",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Futures",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Options",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Account Opening Charge",
+              "span": "Charge",
+              "text_black": "₹0",
+              "_type": "card"
+            },
+            {
+              "small": "Account Maintenance Charge",
+              "span": "Account",
+              "text_black": "₹300",
+              "_type": "card"
+            },
+            {
+              "small": "Equity Delivery Brokerage",
+              "span": "Brokerage",
+              "text_black": "₹20",
+              "_type": "card"
+            },
+            {
+              "small": "Equity Intraday Brokerage",
+              "span": "Brokerage",
+              "text_black": "0.1%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        },
+        {
+          "type": "text",
+          "value": "Account Maintenance Charge"
+        },
+        {
+          "type": "text",
+          "value": "Equity Delivery Brokerage"
+        },
+        {
+          "type": "text",
+          "value": "Equity Intraday Brokerage"
+        }
+      ]
+    },
+    {
+      "heading": "ICICI Direct (3) Full Details",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Equity",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Commodity",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Currency",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Futures",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Options",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Account Opening Charge",
+              "span": "Charge",
+              "text_black": "₹0",
+              "_type": "card"
+            },
+            {
+              "small": "Account Maintenance Charge",
+              "span": "Account",
+              "text_black": "₹300",
+              "_type": "card"
+            },
+            {
+              "small": "Equity Delivery Brokerage",
+              "span": "Brokerage",
+              "text_black": "0.29%",
+              "_type": "card"
+            },
+            {
+              "small": "Equity Intraday Brokerage",
+              "span": "Brokerage",
+              "text_black": "₹20",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Account Opening Charge"
+        },
+        {
+          "type": "text",
+          "value": "Account Maintenance Charge"
+        },
+        {
+          "type": "text",
+          "value": "Equity Delivery Brokerage"
+        },
+        {
+          "type": "text",
+          "value": "Equity Intraday Brokerage"
+        }
+      ]
+    },
+    {
+      "heading": "Rewards & Freebies",
       "level": "h2",
-      "text": "Featured Brokers"
+      "content": [
+        {
+          "type": "text",
+          "value": "Good Picks = Great Rewards🎉"
+        },
+        {
+          "type": "text",
+          "value": "Select gives you perks beyond the ones you choose. Get complimentary access to Finology's exclusive tools by either opening a Demat account or choosing a credit card from Select!"
+        },
+        {
+          "type": "text",
+          "value": "Get 1-month access to Premium Bundles, Valuation Calculators & Smart Screener on TickerPlus."
+        },
+        {
+          "type": "text",
+          "value": "Learn applicable Finance and Investing Concepts with any 5 research-based courses on Quest."
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "card": "SBI Cashback (4.8) Full Details Cashback Best For: Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 5% Joining Fee ₹999 Annual Fee ₹999 Annual Percentage Rate 45%",
+              "card_body": "SBI Cashback (4.8) Full Details Cashback Best For: Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 5% Joining Fee ₹999 Annual Fee ₹999 Annual Percentage Rate 45%",
+              "no_gutters": "SBI Cashback (4.8) Full Details Cashback Best For: Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 5% Joining Fee ₹999 Annual Fee ₹999 Annual Percentage Rate 45%",
+              "col_12": "SBI Cashback (4.8) Full Details Cashback Best For: Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 5% Joining Fee ₹999 Annual Fee ₹999 Annual Percentage Rate 45%",
+              "d_md_flex": "SBI Cashback (4.8) Full Details",
+              "h4": "SBI Cashback (4.8)",
+              "text_decoration_none": "SBI Cashback",
+              "text_decoration_none_url": "https://select.finology.in/credit-card/sbi-cashback-credit-card",
+              "stars": "(4.8)",
+              "small": "Annual Percentage Rate",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/credit-card/sbi-cashback-credit-card",
+              "card_benefits": "Cashback Best For: Cashback Welcome Bonus Travel Fuel Rewards Shopping",
+              "d_flex": "Cashback Best For: Cashback",
+              "brokertype": "Best For: Cashback",
+              "badge": "Best For: Cashback",
+              "card_badges": "Welcome Bonus Travel Fuel Rewards Shopping",
+              "cardicon": "Welcome Bonus",
+              "col_6": "Annual Percentage Rate 45%",
+              "text_black": "1% to 5%",
+              "span": "Rate",
+              "_type": "card"
+            },
+            {
+              "card": "Tata Neu Infinity HDFC Bank (4.7) Full Details Co-Branded Best For: Reward Points Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 5% Joining Fee ₹ 1,499 Annual Fee ₹ 1,499 Annual Percentage Rate 41.88%",
+              "card_body": "Tata Neu Infinity HDFC Bank (4.7) Full Details Co-Branded Best For: Reward Points Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 5% Joining Fee ₹ 1,499 Annual Fee ₹ 1,499 Annual Percentage Rate 41.88%",
+              "no_gutters": "Tata Neu Infinity HDFC Bank (4.7) Full Details Co-Branded Best For: Reward Points Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 5% Joining Fee ₹ 1,499 Annual Fee ₹ 1,499 Annual Percentage Rate 41.88%",
+              "col_12": "Tata Neu Infinity HDFC Bank (4.7) Full Details Co-Branded Best For: Reward Points Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 5% Joining Fee ₹ 1,499 Annual Fee ₹ 1,499 Annual Percentage Rate 41.88%",
+              "d_md_flex": "Tata Neu Infinity HDFC Bank (4.7) Full Details",
+              "h4": "Tata Neu Infinity HDFC Bank (4.7)",
+              "text_decoration_none": "Tata Neu Infinity HDFC Bank",
+              "text_decoration_none_url": "https://select.finology.in/credit-card/tata-neu-infinity-hdfc-credit-card",
+              "stars": "(4.7)",
+              "small": "Annual Percentage Rate",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/credit-card/tata-neu-infinity-hdfc-credit-card",
+              "card_benefits": "Co-Branded Best For: Reward Points Welcome Bonus Travel Fuel Rewards Shopping",
+              "d_flex": "Co-Branded Best For: Reward Points",
+              "brokertype": "Best For: Reward Points",
+              "badge": "Best For: Reward Points",
+              "card_badges": "Welcome Bonus Travel Fuel Rewards Shopping",
+              "cardicon": "Welcome Bonus",
+              "col_6": "Annual Percentage Rate 41.88%",
+              "text_black": "1% to 5%",
+              "span": "Rate",
+              "_type": "card"
+            },
+            {
+              "card": "American Express SmartEarn (4.5) Full Details Premium Best For: Rewards Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 10% Joining Fee ₹495 Annual Fee ₹495 Annual Percentage Rate 42%",
+              "card_body": "American Express SmartEarn (4.5) Full Details Premium Best For: Rewards Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 10% Joining Fee ₹495 Annual Fee ₹495 Annual Percentage Rate 42%",
+              "no_gutters": "American Express SmartEarn (4.5) Full Details Premium Best For: Rewards Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 10% Joining Fee ₹495 Annual Fee ₹495 Annual Percentage Rate 42%",
+              "col_12": "American Express SmartEarn (4.5) Full Details Premium Best For: Rewards Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 10% Joining Fee ₹495 Annual Fee ₹495 Annual Percentage Rate 42%",
+              "d_md_flex": "American Express SmartEarn (4.5) Full Details",
+              "h4": "American Express SmartEarn (4.5)",
+              "text_decoration_none": "American Express SmartEarn",
+              "text_decoration_none_url": "https://select.finology.in/credit-card/american-express-bank-smart-earn-credit-card",
+              "stars": "(4.5)",
+              "small": "Annual Percentage Rate",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/credit-card/american-express-bank-smart-earn-credit-card",
+              "card_benefits": "Premium Best For: Rewards Welcome Bonus Travel Fuel Rewards Shopping",
+              "d_flex": "Premium Best For: Rewards",
+              "brokertype": "Best For: Rewards",
+              "badge": "Best For: Rewards",
+              "card_badges": "Welcome Bonus Travel Fuel Rewards Shopping",
+              "cardicon": "Welcome Bonus",
+              "col_6": "Annual Percentage Rate 42%",
+              "text_black": "1% to 10%",
+              "span": "Rate",
+              "_type": "card"
+            },
+            {
+              "card": "HDFC Diners Club Metal Edition (4.5) Full Details Premium Best For: Reward Points Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 3.3% to 33% Joining Fee ₹10,000 Annual Fee ₹10,000 Annual Percentage Rate 23.88%",
+              "card_body": "HDFC Diners Club Metal Edition (4.5) Full Details Premium Best For: Reward Points Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 3.3% to 33% Joining Fee ₹10,000 Annual Fee ₹10,000 Annual Percentage Rate 23.88%",
+              "no_gutters": "HDFC Diners Club Metal Edition (4.5) Full Details Premium Best For: Reward Points Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 3.3% to 33% Joining Fee ₹10,000 Annual Fee ₹10,000 Annual Percentage Rate 23.88%",
+              "col_12": "HDFC Diners Club Metal Edition (4.5) Full Details Premium Best For: Reward Points Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 3.3% to 33% Joining Fee ₹10,000 Annual Fee ₹10,000 Annual Percentage Rate 23.88%",
+              "d_md_flex": "HDFC Diners Club Metal Edition (4.5) Full Details",
+              "h4": "HDFC Diners Club Metal Edition (4.5)",
+              "text_decoration_none": "HDFC Diners Club Metal Edition",
+              "text_decoration_none_url": "https://select.finology.in/credit-card/hdfc-bank-diners-club-black-metal-edition-credit-card",
+              "stars": "(4.5)",
+              "small": "Annual Percentage Rate",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/credit-card/hdfc-bank-diners-club-black-metal-edition-credit-card",
+              "card_benefits": "Premium Best For: Reward Points Welcome Bonus Travel Fuel Rewards Shopping",
+              "d_flex": "Premium Best For: Reward Points",
+              "brokertype": "Best For: Reward Points",
+              "badge": "Best For: Reward Points",
+              "card_badges": "Welcome Bonus Travel Fuel Rewards Shopping",
+              "cardicon": "Welcome Bonus",
+              "col_6": "Annual Percentage Rate 23.88%",
+              "text_black": "3.3% to 33%",
+              "span": "Rate",
+              "_type": "card"
+            },
+            {
+              "card": "Axis Bank MyZone (4.5) Full Details Regular Best For: Lifestyle Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.4% Joining Fee ₹500 Annual Fee ₹500 Annual Percentage Rate 52.86%",
+              "card_body": "Axis Bank MyZone (4.5) Full Details Regular Best For: Lifestyle Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.4% Joining Fee ₹500 Annual Fee ₹500 Annual Percentage Rate 52.86%",
+              "no_gutters": "Axis Bank MyZone (4.5) Full Details Regular Best For: Lifestyle Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.4% Joining Fee ₹500 Annual Fee ₹500 Annual Percentage Rate 52.86%",
+              "col_12": "Axis Bank MyZone (4.5) Full Details Regular Best For: Lifestyle Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.4% Joining Fee ₹500 Annual Fee ₹500 Annual Percentage Rate 52.86%",
+              "d_md_flex": "Axis Bank MyZone (4.5) Full Details",
+              "h4": "Axis Bank MyZone (4.5)",
+              "text_decoration_none": "Axis Bank MyZone",
+              "text_decoration_none_url": "https://select.finology.in/credit-card/axis-bank-myzone-credit-card",
+              "stars": "(4.5)",
+              "small": "Annual Percentage Rate",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/credit-card/axis-bank-myzone-credit-card",
+              "card_benefits": "Regular Best For: Lifestyle Welcome Bonus Travel Fuel Rewards Shopping",
+              "d_flex": "Regular Best For: Lifestyle",
+              "brokertype": "Best For: Lifestyle",
+              "badge": "Best For: Lifestyle",
+              "card_badges": "Welcome Bonus Travel Fuel Rewards Shopping",
+              "cardicon": "Welcome Bonus",
+              "col_6": "Annual Percentage Rate 52.86%",
+              "text_black": "52.86%",
+              "span": "Rate",
+              "_type": "card"
+            }
+          ]
+        }
+      ]
     },
     {
-      "level": "h2",
-      "text": "Rewards & Freebies"
-    },
-    {
-      "level": "h2",
-      "text": "Escape mediocrity with Select!"
-    },
-    {
+      "heading": "SBI Cashback (4.8)",
       "level": "h4",
-      "text": "Groww (3.5) Full Details"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Welcome Bonus",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Travel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Fuel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Rewards",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Reward Rate",
+              "text_black": "1% to 5%",
+              "_type": "card"
+            },
+            {
+              "small": "Joining Fee",
+              "text_black": "₹999",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Fee",
+              "text_black": "₹999",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "span": "Rate",
+              "text_black": "45%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Reward Rate"
+        },
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        }
+      ]
     },
     {
+      "heading": "Tata Neu Infinity HDFC Bank (4.7)",
       "level": "h4",
-      "text": "Zerodha (3.8) Full Details"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Welcome Bonus",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Travel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Fuel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Rewards",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Reward Rate",
+              "text_black": "1% to 5%",
+              "_type": "card"
+            },
+            {
+              "small": "Joining Fee",
+              "text_black": "₹ 1,499",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Fee",
+              "text_black": "₹ 1,499",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "span": "Rate",
+              "text_black": "41.88%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Reward Rate"
+        },
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        }
+      ]
     },
     {
+      "heading": "American Express SmartEarn (4.5)",
       "level": "h4",
-      "text": "Angel One (3.2) Full Details"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Welcome Bonus",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Travel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Fuel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Rewards",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Reward Rate",
+              "text_black": "1% to 10%",
+              "_type": "card"
+            },
+            {
+              "small": "Joining Fee",
+              "text_black": "₹495",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Fee",
+              "text_black": "₹495",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "span": "Rate",
+              "text_black": "42%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Reward Rate"
+        },
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        }
+      ]
     },
     {
+      "heading": "HDFC Diners Club Metal Edition (4.5)",
       "level": "h4",
-      "text": "Upstox (3.4) Full Details"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Welcome Bonus",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Travel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Fuel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Rewards",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Reward Rate",
+              "text_black": "3.3% to 33%",
+              "_type": "card"
+            },
+            {
+              "small": "Joining Fee",
+              "text_black": "₹10,000",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Fee",
+              "text_black": "₹10,000",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "span": "Rate",
+              "text_black": "23.88%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Reward Rate"
+        },
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        }
+      ]
     },
     {
+      "heading": "Axis Bank MyZone (4.5)",
       "level": "h4",
-      "text": "ICICI Direct (3) Full Details"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Welcome Bonus",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Travel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Fuel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Rewards",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Reward Rate",
+              "text_black": "0.4%",
+              "_type": "card"
+            },
+            {
+              "small": "Joining Fee",
+              "text_black": "₹500",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Fee",
+              "text_black": "₹500",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "span": "Rate",
+              "text_black": "52.86%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Reward Rate"
+        },
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "col_12": "Escape mediocrity with Select!",
+              "section_heading": "Escape mediocrity with Select!",
+              "_type": "item"
+            },
+            {
+              "col_12": "Comfortable or Broke: It’s your choice. Don't let sales people with a low financial IQ tell you what to do. You know you better. Power up your spending game by choosing the right Credit Card based on your needs or behavior on Select. Genie to pick a Credit Card based on Network, Income and  Privileges. Credit Card comparison with expert insights & data-driven reviews. Know the details that cards don't tell you. Strong community reviews that help you decide.",
+              "h4": "Comfortable or Broke: It’s your choice.",
+              "p": "Don't let sales people with a low financial IQ tell you what to do. You know you better. Power up your spending game by choosing the right Credit Card based on your needs or behavior on Select.",
+              "ul": "Genie to pick a Credit Card based on Network, Income and  Privileges. Credit Card comparison with expert insights & data-driven reviews. Know the details that cards don't tell you. Strong community reviews that help you decide.",
+              "li": "Genie to pick a Credit Card based on Network, Income and  Privileges.",
+              "_type": "item"
+            },
+            {
+              "col_12": "Demat Account: No scope for poor choices here Money talks, so make it sing. Get the edge you need with Select’s intelligent tools, advanced features, and credible data to choose a Broker that'll “reward” your investments for a lifetime. Find Feature to access your best Broker fit. Compare up to 3 Brokers with credible data and advanced features. Find hidden info about brokers, that you dont get anywhere else. Brokerage Calculators : Know before you are charged.",
+              "h4": "Demat Account: No scope for poor choices here",
+              "p": "Money talks, so make it sing. Get the edge you need with Select’s intelligent tools, advanced features, and credible data to choose a Broker that'll “reward” your investments for a lifetime.",
+              "ul": "Find Feature to access your best Broker fit. Compare up to 3 Brokers with credible data and advanced features. Find hidden info about brokers, that you dont get anywhere else. Brokerage Calculators : Know before you are charged.",
+              "li": "Compare up to 3 Brokers with credible data and advanced features.",
+              "_type": "item"
+            },
+            {
+              "col_12": "Exciting Rewards & Freebies Stop settling for the bare minimum. Dominate your financial journey with Rewards for opening a  Demat Account on Select! Screener, Bundles and Valuation Calculators from Ticker 5 Courses on Quest",
+              "h4": "Exciting Rewards & Freebies",
+              "p": "Stop settling for the bare minimum. Dominate your financial journey with Rewards for opening a  Demat Account on Select!",
+              "ul": "Screener, Bundles and Valuation Calculators from Ticker 5 Courses on Quest",
+              "li": "Screener, Bundles and Valuation Calculators from Ticker",
+              "_type": "item"
+            },
+            {
+              "col_12": "The Only tool in market Nobody will spend money to build such a tool again, we did. No, we’re not calling others lazy; Select is so pro-active with its advanced features, it’s got you covered by keeping its eyes and ears open! Expert-analysed options for informed decisions. Credible user reviews for confident choices. Compare side by side upto 3 cards or brokers and decide..",
+              "h4": "The Only tool in market",
+              "p": "Nobody will spend money to build such a tool again, we did. No, we’re not calling others lazy; Select is so pro-active with its advanced features, it’s got you covered by keeping its eyes and ears open!",
+              "ul": "Expert-analysed options for informed decisions. Credible user reviews for confident choices. Compare side by side upto 3 cards or brokers and decide..",
+              "li": "Compare side by side upto 3 cards or brokers and decide..",
+              "_type": "item"
+            },
+            {
+              "col_12": "Our Methodology",
+              "btn": "Our Methodology",
+              "btn_url": "https://select.finology.in/methodology",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Comfortable or Broke: It’s your choice.",
       "level": "h4",
-      "text": "SBI Cashback (4.8)"
+      "content": [
+        {
+          "type": "text",
+          "value": "Don't let sales people with a low financial IQ tell you what to do. You know you better. Power up your spending game by choosing the right Credit Card based on your needs or behavior on Select."
+        }
+      ]
     },
     {
+      "heading": "Demat Account: No scope for poor choices here",
       "level": "h4",
-      "text": "Tata Neu Infinity HDFC Bank (4.7)"
+      "content": [
+        {
+          "type": "text",
+          "value": "Money talks, so make it sing. Get the edge you need with Select’s intelligent tools, advanced features, and credible data to choose a Broker that'll “reward” your investments for a lifetime."
+        }
+      ]
     },
     {
+      "heading": "Exciting Rewards & Freebies",
       "level": "h4",
-      "text": "American Express SmartEarn (4.5)"
+      "content": [
+        {
+          "type": "text",
+          "value": "Stop settling for the bare minimum. Dominate your financial journey with Rewards for opening a  Demat Account on Select!"
+        }
+      ]
     },
     {
+      "heading": "The Only tool in market",
       "level": "h4",
-      "text": "HDFC Diners Club Metal Edition (4.5)"
+      "content": [
+        {
+          "type": "text",
+          "value": "Nobody will spend money to build such a tool again, we did. No, we’re not calling others lazy; Select is so pro-active with its advanced features, it’s got you covered by keeping its eyes and ears open!"
+        }
+      ]
     },
     {
-      "level": "h4",
-      "text": "Axis Bank MyZone (4.5)"
-    },
-    {
-      "level": "h4",
-      "text": "Comfortable or Broke: It’s your choice."
-    },
-    {
-      "level": "h4",
-      "text": "Demat Account: No scope for poor choices here"
-    },
-    {
-      "level": "h4",
-      "text": "Exciting Rewards & Freebies"
-    },
-    {
-      "level": "h4",
-      "text": "The Only tool in market"
-    },
-    {
+      "heading": "Frequently Asked Questions",
       "level": "h5",
-      "text": "Frequently Asked Questions"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "card_header": "1.  How does Select work?",
+              "mb_0": "1.  How does Select work?",
+              "btn": "1.  How does Select work?",
+              "faq_header": "1.  How does Select work?",
+              "m_fs1": "1.  How does Select work?",
+              "collapse": "Select is a comparison platform that helps users find the right stock broker and credit card. Select has a Broker questionnaire and the Card Genie feature to help you find the right broker and credit card for you.",
+              "card_body": "Select is a comparison platform that helps users find the right stock broker and credit card. Select has a Broker questionnaire and the Card Genie feature to help you find the right broker and credit card for you.",
+              "faq_body": "Select is a comparison platform that helps users find the right stock broker and credit card. Select has a Broker questionnaire and the Card Genie feature to help you find the right broker and credit card for you.",
+              "p": "Select is a comparison platform that helps users find the right stock broker and credit card. Select has a Broker questionnaire and the Card Genie feature to help you find the right broker and credit card for you.",
+              "_type": "card"
+            },
+            {
+              "card_header": "2.  How can I compare Brokers on Select?",
+              "mb_0": "2.  How can I compare Brokers on Select?",
+              "btn": "2.  How can I compare Brokers on Select?",
+              "faq_header": "2.  How can I compare Brokers on Select?",
+              "m_fs1": "2.  How can I compare Brokers on Select?",
+              "collapse": "There are many options to choose from when it comes to brokers, so many that it can get confusing. To ease this confusion, you can go to https://select.finology.in/compare and compare up to three brokers together.",
+              "card_body": "There are many options to choose from when it comes to brokers, so many that it can get confusing. To ease this confusion, you can go to https://select.finology.in/compare and compare up to three brokers together.",
+              "faq_body": "There are many options to choose from when it comes to brokers, so many that it can get confusing. To ease this confusion, you can go to https://select.finology.in/compare and compare up to three brokers together.",
+              "p": "There are many options to choose from when it comes to brokers, so many that it can get confusing. To ease this confusion, you can go to https://select.finology.in/compare and compare up to three brokers together.",
+              "a": "https://select.finology.in/compare",
+              "a_url": "https://select.finology.in/compare",
+              "_type": "card"
+            },
+            {
+              "card_header": "3.  How will Select help you in selecting the right broker?",
+              "mb_0": "3.  How will Select help you in selecting the right broker?",
+              "btn": "3.  How will Select help you in selecting the right broker?",
+              "faq_header": "3.  How will Select help you in selecting the right broker?",
+              "m_fs1": "3.  How will Select help you in selecting the right broker?",
+              "collapse": "Investment is an ever growing and expanding industry, investors themselves have multiple styles and approaches to investing. With this variety in mind, we made a questionnaire to help you find the right broker for you. Head on over to https://select.finology.in/app/find and take the quick 30 second quiz.",
+              "card_body": "Investment is an ever growing and expanding industry, investors themselves have multiple styles and approaches to investing. With this variety in mind, we made a questionnaire to help you find the right broker for you. Head on over to https://select.finology.in/app/find and take the quick 30 second quiz.",
+              "faq_body": "Investment is an ever growing and expanding industry, investors themselves have multiple styles and approaches to investing. With this variety in mind, we made a questionnaire to help you find the right broker for you. Head on over to https://select.finology.in/app/find and take the quick 30 second quiz.",
+              "p": "Investment is an ever growing and expanding industry, investors themselves have multiple styles and approaches to investing. With this variety in mind, we made a questionnaire to help you find the right broker for you. Head on over to https://select.finology.in/app/find and take the quick 30 second quiz.",
+              "a": "https://select.finology.in/app/find",
+              "a_url": "https://select.finology.in/app/find",
+              "_type": "card"
+            },
+            {
+              "card_header": "4.  Can I apply for a credit card through Select?",
+              "mb_0": "4.  Can I apply for a credit card through Select?",
+              "btn": "4.  Can I apply for a credit card through Select?",
+              "faq_header": "4.  Can I apply for a credit card through Select?",
+              "m_fs1": "4.  Can I apply for a credit card through Select?",
+              "collapse": "Yes you can apply for a credit card through Select. All you need to do is click in the “Apply Now” button on the credit card page and go through the steps in the process to get your own credit card.",
+              "card_body": "Yes you can apply for a credit card through Select. All you need to do is click in the “Apply Now” button on the credit card page and go through the steps in the process to get your own credit card.",
+              "faq_body": "Yes you can apply for a credit card through Select. All you need to do is click in the “Apply Now” button on the credit card page and go through the steps in the process to get your own credit card.",
+              "p": "Yes you can apply for a credit card through Select. All you need to do is click in the “Apply Now” button on the credit card page and go through the steps in the process to get your own credit card.",
+              "_type": "card"
+            },
+            {
+              "card_header": "5.  How does Select ensure the accuracy of its comparisons?",
+              "mb_0": "5.  How does Select ensure the accuracy of its comparisons?",
+              "btn": "5.  How does Select ensure the accuracy of its comparisons?",
+              "faq_header": "5.  How does Select ensure the accuracy of its comparisons?",
+              "m_fs1": "5.  How does Select ensure the accuracy of its comparisons?",
+              "collapse": "Here at Select we try to ensure accuracy to help you make better informed decisions. To the effect, Select uses only the most trusted data sources like official websites, regulatory bodies, financial institutions, and industry experts, to obtain information about brokers and credit cards. Various measures are also put in place, like cross checking multiple sources, verifying specific details with relevant providers and conducting regular updates to ensure correctness and recency of information.",
+              "card_body": "Here at Select we try to ensure accuracy to help you make better informed decisions. To the effect, Select uses only the most trusted data sources like official websites, regulatory bodies, financial institutions, and industry experts, to obtain information about brokers and credit cards. Various measures are also put in place, like cross checking multiple sources, verifying specific details with relevant providers and conducting regular updates to ensure correctness and recency of information.",
+              "faq_body": "Here at Select we try to ensure accuracy to help you make better informed decisions. To the effect, Select uses only the most trusted data sources like official websites, regulatory bodies, financial institutions, and industry experts, to obtain information about brokers and credit cards. Various measures are also put in place, like cross checking multiple sources, verifying specific details with relevant providers and conducting regular updates to ensure correctness and recency of information.",
+              "p": "Here at Select we try to ensure accuracy to help you make better informed decisions. To the effect, Select uses only the most trusted data sources like official websites, regulatory bodies, financial institutions, and industry experts, to obtain information about brokers and credit cards.",
+              "_type": "card"
+            },
+            {
+              "card_header": "6.  How can I contact Select for further assistance?",
+              "mb_0": "6.  How can I contact Select for further assistance?",
+              "btn": "6.  How can I contact Select for further assistance?",
+              "faq_header": "6.  How can I contact Select for further assistance?",
+              "m_fs1": "6.  How can I contact Select for further assistance?",
+              "collapse": "If you have any queries regarding Select or any other Finology product, feel free to reach out to us at support@finology.in . We would be happy to help you out. We even have a live chat support to help you out in case you need instant assistance. Go to https://www.finology.in/support and scroll down to the chat section. Click on the “Chat Now” button, and we will get to solving your problems super quick!",
+              "card_body": "If you have any queries regarding Select or any other Finology product, feel free to reach out to us at support@finology.in . We would be happy to help you out. We even have a live chat support to help you out in case you need instant assistance. Go to https://www.finology.in/support and scroll down to the chat section. Click on the “Chat Now” button, and we will get to solving your problems super quick!",
+              "faq_body": "If you have any queries regarding Select or any other Finology product, feel free to reach out to us at support@finology.in . We would be happy to help you out. We even have a live chat support to help you out in case you need instant assistance. Go to https://www.finology.in/support and scroll down to the chat section. Click on the “Chat Now” button, and we will get to solving your problems super quick!",
+              "p": "We even have a live chat support to help you out in case you need instant assistance. Go to https://www.finology.in/support and scroll down to the chat section. Click on the “Chat Now” button, and we will get to solving your problems super quick!",
+              "a": "https://www.finology.in/support",
+              "a_url": "https://www.finology.in/support",
+              "_type": "card"
+            },
+            {
+              "card_header": "7.   Can I trust the reviews and ratings on Select?",
+              "mb_0": "7.   Can I trust the reviews and ratings on Select?",
+              "btn": "7.   Can I trust the reviews and ratings on Select?",
+              "faq_header": "7.   Can I trust the reviews and ratings on Select?",
+              "m_fs1": "7.   Can I trust the reviews and ratings on Select?",
+              "collapse": "Yes, you can trust the reviews and ratings on Select. Select takes the authenticity and accuracy of its reviews and ratings very seriously. The integrity of the review system is maintained through various systems, like users needing to create an account to submit a review, internal moderation of reviews to avoid spams. The review system is also made comprehensive by letting users rate the brokers and cards on various parameters like fees, features, services, reputation, and customer support. The rating is given on a scale of 1 to 5 stars. Select also maintains unbiasedness of its reviews by displaying both positive and negative reviews submitted by various users without favouring any particular brand.",
+              "card_body": "Yes, you can trust the reviews and ratings on Select. Select takes the authenticity and accuracy of its reviews and ratings very seriously. The integrity of the review system is maintained through various systems, like users needing to create an account to submit a review, internal moderation of reviews to avoid spams. The review system is also made comprehensive by letting users rate the brokers and cards on various parameters like fees, features, services, reputation, and customer support. The rating is given on a scale of 1 to 5 stars. Select also maintains unbiasedness of its reviews by displaying both positive and negative reviews submitted by various users without favouring any particular brand.",
+              "faq_body": "Yes, you can trust the reviews and ratings on Select. Select takes the authenticity and accuracy of its reviews and ratings very seriously. The integrity of the review system is maintained through various systems, like users needing to create an account to submit a review, internal moderation of reviews to avoid spams. The review system is also made comprehensive by letting users rate the brokers and cards on various parameters like fees, features, services, reputation, and customer support. The rating is given on a scale of 1 to 5 stars. Select also maintains unbiasedness of its reviews by displaying both positive and negative reviews submitted by various users without favouring any particular brand.",
+              "p": "The review system is also made comprehensive by letting users rate the brokers and cards on various parameters like fees, features, services, reputation, and customer support. The rating is given on a scale of 1 to 5 stars.",
+              "_type": "card"
+            },
+            {
+              "card_header": "8.  How can I contact customer support on Select?",
+              "mb_0": "8.  How can I contact customer support on Select?",
+              "btn": "8.  How can I contact customer support on Select?",
+              "faq_header": "8.  How can I contact customer support on Select?",
+              "m_fs1": "8.  How can I contact customer support on Select?",
+              "collapse": "We are always alert and ready to help you out! For any queries reach out to us at support@finology.in . We would love to hear from you.",
+              "card_body": "We are always alert and ready to help you out! For any queries reach out to us at support@finology.in . We would love to hear from you.",
+              "faq_body": "We are always alert and ready to help you out! For any queries reach out to us at support@finology.in . We would love to hear from you.",
+              "p": "We are always alert and ready to help you out! For any queries reach out to us at support@finology.in . We would love to hear from you.",
+              "a": "support@finology.in",
+              "a_url": "mailto:support@finology.in",
+              "_type": "card"
+            },
+            {
+              "card_header": "9.  How will Finology Select help you in selecting the right credit card?",
+              "mb_0": "9.  How will Finology Select help you in selecting the right credit card?",
+              "btn": "9.  How will Finology Select help you in selecting the right credit card?",
+              "faq_header": "9.  How will Finology Select help you in selecting the right credit card?",
+              "m_fs1": "9.  How will Finology Select help you in selecting the right credit card?",
+              "collapse": "Select has comprehensive ratings and reviews in place to help users make informed decisions when choosing a credit card. The website also has a Card Genie that helps users sort and look through cards based on their needs from a credit card.",
+              "card_body": "Select has comprehensive ratings and reviews in place to help users make informed decisions when choosing a credit card. The website also has a Card Genie that helps users sort and look through cards based on their needs from a credit card.",
+              "faq_body": "Select has comprehensive ratings and reviews in place to help users make informed decisions when choosing a credit card. The website also has a Card Genie that helps users sort and look through cards based on their needs from a credit card.",
+              "p": "Select has comprehensive ratings and reviews in place to help users make informed decisions when choosing a credit card. The website also has a Card Genie that helps users sort and look through cards based on their needs from a credit card.",
+              "_type": "card"
+            },
+            {
+              "card_header": "10.  Why didn't I receive the free rewards and freebies after opening an account through the Select?",
+              "mb_0": "10.  Why didn't I receive the free rewards and freebies after opening an account through the Select?",
+              "btn": "10.  Why didn't I receive the free rewards and freebies after opening an account through the Select?",
+              "faq_header": "10.  Why didn't I receive the free rewards and freebies after opening an account through the Select?",
+              "m_fs1": "10.  Why didn't I receive the free rewards and freebies after opening an account through the Select?",
+              "collapse": "If you opened a demat account by clicking on the banner marked 'Sponsored' from Select, it's possible that this particular promotion did not include freebies. Often, promotions may vary, and certain banners marked as 'Sponsored' might not offer the same incentives as others.",
+              "card_body": "If you opened a demat account by clicking on the banner marked 'Sponsored' from Select, it's possible that this particular promotion did not include freebies. Often, promotions may vary, and certain banners marked as 'Sponsored' might not offer the same incentives as others.",
+              "faq_body": "If you opened a demat account by clicking on the banner marked 'Sponsored' from Select, it's possible that this particular promotion did not include freebies. Often, promotions may vary, and certain banners marked as 'Sponsored' might not offer the same incentives as others.",
+              "p": "If you opened a demat account by clicking on the banner marked 'Sponsored' from Select, it's possible that this particular promotion did not include freebies. Often, promotions may vary, and certain banners marked as 'Sponsored' might not offer the same incentives as others.",
+              "_type": "card"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "1.  How does Select work?",
       "level": "h5",
-      "text": "1.  How does Select work?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Select is a comparison platform that helps users find the right stock broker and credit card. Select has a Broker questionnaire and the Card Genie feature to help you find the right broker and credit card for you."
+        }
+      ]
     },
     {
+      "heading": "2.  How can I compare Brokers on Select?",
       "level": "h5",
-      "text": "2.  How can I compare Brokers on Select?"
+      "content": [
+        {
+          "type": "text",
+          "value": "There are many options to choose from when it comes to brokers, so many that it can get confusing. To ease this confusion, you can go to https://select.finology.in/compare and compare up to three brokers together."
+        }
+      ]
     },
     {
+      "heading": "3.  How will Select help you in selecting the right broker?",
       "level": "h5",
-      "text": "3.  How will Select help you in selecting the right broker?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Investment is an ever growing and expanding industry, investors themselves have multiple styles and approaches to investing. With this variety in mind, we made a questionnaire to help you find the right broker for you. Head on over to https://select.finology.in/app/find and take the quick 30 second quiz."
+        }
+      ]
     },
     {
+      "heading": "4.  Can I apply for a credit card through Select?",
       "level": "h5",
-      "text": "4.  Can I apply for a credit card through Select?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Yes you can apply for a credit card through Select. All you need to do is click in the “Apply Now” button on the credit card page and go through the steps in the process to get your own credit card."
+        }
+      ]
     },
     {
+      "heading": "5.  How does Select ensure the accuracy of its comparisons?",
       "level": "h5",
-      "text": "5.  How does Select ensure the accuracy of its comparisons?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Here at Select we try to ensure accuracy to help you make better informed decisions. To the effect, Select uses only the most trusted data sources like official websites, regulatory bodies, financial institutions, and industry experts, to obtain information about brokers and credit cards."
+        },
+        {
+          "type": "text",
+          "value": "Various measures are also put in place, like cross checking multiple sources, verifying specific details with relevant providers and conducting regular updates to ensure correctness and recency of information."
+        }
+      ]
     },
     {
+      "heading": "6.  How can I contact Select for further assistance?",
       "level": "h5",
-      "text": "6.  How can I contact Select for further assistance?"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "a": "support@finology.in",
+              "a_url": "mailto:support@finology.in",
+              "_type": "item"
+            },
+            {
+              "a": "https://www.finology.in/support",
+              "a_url": "https://www.finology.in/support",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "If you have any queries regarding Select or any other Finology product, feel free to reach out to us at support@finology.in . We would be happy to help you out."
+        },
+        {
+          "type": "text",
+          "value": "We even have a live chat support to help you out in case you need instant assistance. Go to https://www.finology.in/support and scroll down to the chat section. Click on the “Chat Now” button, and we will get to solving your problems super quick!"
+        }
+      ]
     },
     {
+      "heading": "7.   Can I trust the reviews and ratings on Select?",
       "level": "h5",
-      "text": "7.   Can I trust the reviews and ratings on Select?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Yes, you can trust the reviews and ratings on Select. Select takes the authenticity and accuracy of its reviews and ratings very seriously."
+        },
+        {
+          "type": "text",
+          "value": "The integrity of the review system is maintained through various systems, like users needing to create an account to submit a review, internal moderation of reviews to avoid spams."
+        },
+        {
+          "type": "text",
+          "value": "The review system is also made comprehensive by letting users rate the brokers and cards on various parameters like fees, features, services, reputation, and customer support. The rating is given on a scale of 1 to 5 stars."
+        },
+        {
+          "type": "text",
+          "value": "Select also maintains unbiasedness of its reviews by displaying both positive and negative reviews submitted by various users without favouring any particular brand."
+        }
+      ]
     },
     {
+      "heading": "8.  How can I contact customer support on Select?",
       "level": "h5",
-      "text": "8.  How can I contact customer support on Select?"
+      "content": [
+        {
+          "type": "text",
+          "value": "We are always alert and ready to help you out! For any queries reach out to us at support@finology.in . We would love to hear from you."
+        }
+      ]
     },
     {
+      "heading": "9.  How will Finology Select help you in selecting the right credit card?",
       "level": "h5",
-      "text": "9.  How will Finology Select help you in selecting the right credit card?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Select has comprehensive ratings and reviews in place to help users make informed decisions when choosing a credit card. The website also has a Card Genie that helps users sort and look through cards based on their needs from a credit card."
+        }
+      ]
     },
     {
+      "heading": "10.  Why didn't I receive the free rewards and freebies after opening an account through the Select?",
       "level": "h5",
-      "text": "10.  Why didn't I receive the free rewards and freebies after opening an account through the Select?"
+      "content": [
+        {
+          "type": "text",
+          "value": "If you opened a demat account by clicking on the banner marked 'Sponsored' from Select, it's possible that this particular promotion did not include freebies. Often, promotions may vary, and certain banners marked as 'Sponsored' might not offer the same incentives as others."
+        },
+        {
+          "type": "text",
+          "value": "Select understands market trends and users' temperaments. That's why you can never go wrong with it."
+        },
+        {
+          "type": "block_list",
+          "block_type": "col_6",
+          "items": [
+            {
+              "text_white": "Finology",
+              "d_block": "Finology Subscriptions",
+              "d_block_url": "https://insider.finology.in",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Select",
+              "d_block": "Find My Broker",
+              "d_block_url": "https://select.finology.in/app/account/my-rewards",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Credit Card",
+              "d_block": "Application Status",
+              "d_block_url": "https://select.finology.in/credit-card-application-status",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Help",
+              "d_block": "Stock Market Glossary",
+              "d_block_url": "https://select.finology.in/broker/faq",
+              "_type": "col_6"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Help",
       "level": "h5",
-      "text": "Finology"
+      "content": [
+        {
+          "type": "text",
+          "value": "Follow us:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "small",
+          "items": [
+            {
+              "strong": "Investment Advisory Disclosure:",
+              "_type": "small"
+            }
+          ]
+        }
+      ]
     },
     {
-      "level": "h5",
-      "text": "Select"
-    },
-    {
-      "level": "h5",
-      "text": "Credit Card"
-    },
-    {
-      "level": "h5",
-      "text": "Help"
-    },
-    {
+      "heading": "Why Select?",
       "level": "h6",
-      "text": "Why Select?"
-    }
-  ],
-  "paragraphs": [
-    "Cut the time-taking fuss with in-depth research, data analytics and comparison tools that make you go #BigOnLife .",
-    "Take both bold and shubh-kadams into investing with India’s most exclusive Brokers. Yes, they suit your investing needs. No, they don’t charge more than they should.\r\n                    Compare and analyse top brokers with Select's no-nonsense data and features that ease it all for you.",
-    "Give spending a solid shubh-laabh boost. Live large without breaking bank. Select’s hand-picked credit cards are designed to make your pocket thank you. Take charge of your choice with Genie, expert insights, and best deals and offers. That way, you won’t have to sell your soul to pay back Credit Card Debt.",
-    "Account Opening Charge",
-    "Account Maintenance Charge",
-    "Equity Delivery Brokerage",
-    "Equity Intraday Brokerage",
-    "Account Opening Charge",
-    "Account Maintenance Charge",
-    "Equity Delivery Brokerage",
-    "Equity Intraday Brokerage",
-    "Account Opening Charge",
-    "Account Maintenance Charge",
-    "Equity Delivery Brokerage",
-    "Equity Intraday Brokerage",
-    "Account Opening Charge",
-    "Account Maintenance Charge",
-    "Equity Delivery Brokerage",
-    "Equity Intraday Brokerage",
-    "Account Opening Charge",
-    "Account Maintenance Charge",
-    "Equity Delivery Brokerage",
-    "Equity Intraday Brokerage",
-    "Good Picks = Great Rewards🎉",
-    "Select gives you perks beyond the ones you choose. Get complimentary access to Finology's exclusive tools by either opening a Demat account or choosing a credit card from Select!",
-    "Get 1-month access to Premium Bundles, Valuation Calculators & Smart Screener on TickerPlus.",
-    "Learn applicable Finance and Investing Concepts with any 5 research-based courses on Quest.",
-    "Reward Rate",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "Reward Rate",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "Reward Rate",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "Reward Rate",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "Reward Rate",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "Don't let sales people with a low financial IQ tell you what to do. You know you better. Power up your spending game by choosing the right Credit Card based on your needs or behavior on Select.",
-    "Money talks, so make it sing. Get the edge you need with Select’s intelligent tools, advanced features, and credible data to choose a Broker that'll “reward” your investments for a lifetime.",
-    "Stop settling for the bare minimum. Dominate your financial journey with Rewards for opening a  Demat Account on Select!",
-    "Nobody will spend money to build such a tool again, we did. No, we’re not calling others lazy; Select is so pro-active with its advanced features, it’s got you covered by keeping its eyes and ears open!",
-    "Select is a comparison platform that helps users find the right stock broker and credit card. Select has a Broker questionnaire and the Card Genie feature to help you find the right broker and credit card for you.",
-    "There are many options to choose from when it comes to brokers, so many that it can get confusing. To ease this confusion, you can go to https://select.finology.in/compare and compare up to three brokers together.",
-    "Investment is an ever growing and expanding industry, investors themselves have multiple styles and approaches to investing. With this variety in mind, we made a questionnaire to help you find the right broker for you. Head on over to https://select.finology.in/app/find and take the quick 30 second quiz.",
-    "Yes you can apply for a credit card through Select. All you need to do is click in the “Apply Now” button on the credit card page and go through the steps in the process to get your own credit card.",
-    "Here at Select we try to ensure accuracy to help you make better informed decisions. To the effect, Select uses only the most trusted data sources like official websites, regulatory bodies, financial institutions, and industry experts, to obtain information about brokers and credit cards.",
-    "Various measures are also put in place, like cross checking multiple sources, verifying specific details with relevant providers and conducting regular updates to ensure correctness and recency of information.",
-    "If you have any queries regarding Select or any other Finology product, feel free to reach out to us at support@finology.in . We would be happy to help you out.",
-    "We even have a live chat support to help you out in case you need instant assistance. Go to https://www.finology.in/support and scroll down to the chat section. Click on the “Chat Now” button, and we will get to solving your problems super quick!",
-    "Yes, you can trust the reviews and ratings on Select. Select takes the authenticity and accuracy of its reviews and ratings very seriously.",
-    "The integrity of the review system is maintained through various systems, like users needing to create an account to submit a review, internal moderation of reviews to avoid spams.",
-    "The review system is also made comprehensive by letting users rate the brokers and cards on various parameters like fees, features, services, reputation, and customer support. The rating is given on a scale of 1 to 5 stars.",
-    "Select also maintains unbiasedness of its reviews by displaying both positive and negative reviews submitted by various users without favouring any particular brand.",
-    "We are always alert and ready to help you out! For any queries reach out to us at support@finology.in . We would love to hear from you.",
-    "Select has comprehensive ratings and reviews in place to help users make informed decisions when choosing a credit card. The website also has a Card Genie that helps users sort and look through cards based on their needs from a credit card.",
-    "If you opened a demat account by clicking on the banner marked 'Sponsored' from Select, it's possible that this particular promotion did not include freebies. Often, promotions may vary, and certain banners marked as 'Sponsored' might not offer the same incentives as others.",
-    "Select understands market trends and users' temperaments. That's why you can never go wrong with it.",
-    "Follow us:",
-    "Informed decision-making on your part is Select's utmost priority. That's why it works as a one-stop shop with multiple money-saving verticals for you. With credible data, technically advanced tools and independent reviews, Select eases the selection process in your major money matters.",
-    "Investment Advisory Disclosure:",
-    "In terms of the regulatory requirements, you as a user can either avail of our distribution/facilitation services or investment advisory services and not both. The Company shall make all endeavours to ensure segregation of the distribution and advisory activities by not offering both to the same user by placing appropriate post-login disablement/accessibility blocking checks on the website.",
-    "However, as a user, it is your responsibility not to subscribe to / avail of the distribution services of this platform in case any of the following is a user of our group company’s product “Finology Reserve” -",
-    "• You yourself;",
-    "• Your dependent family member (i.e. your spouse, parents or children who invest using your money); or",
-    "• family members on whom you are dependent (i.e. spouse, parents or children whose money you invest)",
-    "At any point in time, if it is found that you have been availing services of “SELECT” and ”RESERVE” or any other advisory product, together in any of the manner specified above, then in that case the company (including its group companies) have the sole right to decide upon stopping any one service immediately.",
-    "Select is a platform of Finology Technologies Private Limited. | © 2026 All Rights Reserved. Disclaimer | Terms | Privacy"
-  ],
-  "links": [
-    {
-      "text": null,
-      "href": "https://select.finology.in/"
-    },
-    {
-      "text": "All Stock Brokers",
-      "href": "https://select.finology.in/broker"
-    },
-    {
-      "text": "Find My Broker",
-      "href": "https://select.finology.in/broker/find"
-    },
-    {
-      "text": "Broker Comparison",
-      "href": "https://select.finology.in/broker/compare"
-    },
-    {
-      "text": "Brokerage Calculators",
-      "href": "https://select.finology.in/broker/calculator"
-    },
-    {
-      "text": "Demat Account",
-      "href": "https://select.finology.in/broker/demat-account-opening"
-    },
-    {
-      "text": "Brokerage Comparison",
-      "href": "https://select.finology.in/broker/brokerage-comparison"
-    },
-    {
-      "text": "Broker Customer Reviews",
-      "href": "https://select.finology.in/broker/broker-customer-reviews"
-    },
-    {
-      "text": "Stock Market Glossary",
-      "href": "https://select.finology.in/broker/glossary"
-    },
-    {
-      "text": "All Credit Cards",
-      "href": "https://select.finology.in/credit-card"
-    },
-    {
-      "text": "Card Genie",
-      "href": "https://select.finology.in/card-genie"
-    },
-    {
-      "text": "Card Issuers",
-      "href": "https://select.finology.in/credit-card-issuer"
-    },
-    {
-      "text": "Card Comparison",
-      "href": "https://select.finology.in/compare-credit-card"
-    },
-    {
-      "text": "Application Status",
-      "href": "https://select.finology.in/credit-card-application-status"
-    },
-    {
-      "text": "Credit Card Calculators",
-      "href": "https://select.finology.in/credit-card/calculators"
-    },
-    {
-      "text": "Credit Card Glossary",
-      "href": "https://select.finology.in/credit-card-glossary"
-    },
-    {
-      "text": "Check Credit Score",
-      "href": "https://select.finology.in/check-credit-score"
-    },
-    {
-      "text": "Discover",
-      "href": "https://select.finology.in/articles"
-    },
-    {
-      "text": "Account",
-      "href": "https://select.finology.in/app/account/my-brokers"
-    },
-    {
-      "text": "Full Details",
-      "href": "https://select.finology.in/broker/groww"
-    },
-    {
-      "text": "Full Details",
-      "href": "https://select.finology.in/broker/zerodha"
-    },
-    {
-      "text": "Full Details",
-      "href": "https://select.finology.in/broker/angel-one"
-    },
-    {
-      "text": "Full Details",
-      "href": "https://select.finology.in/broker/upstox"
-    },
-    {
-      "text": "Full Details",
-      "href": "https://select.finology.in/broker/icici-direct"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/credit-card/sbi-cashback-credit-card"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/credit-card/tata-neu-infinity-hdfc-credit-card"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/credit-card/american-express-bank-smart-earn-credit-card"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/credit-card/hdfc-bank-diners-club-black-metal-edition-credit-card"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/credit-card/axis-bank-myzone-credit-card"
-    },
-    {
-      "text": "Our Methodology",
-      "href": "https://select.finology.in/methodology"
-    },
-    {
-      "text": "https://select.finology.in/compare",
-      "href": "https://select.finology.in/compare"
-    },
-    {
-      "text": "https://select.finology.in/app/find",
-      "href": "https://select.finology.in/app/find"
-    },
-    {
-      "text": "https://www.finology.in/support",
-      "href": "https://www.finology.in/support"
-    },
-    {
-      "text": "Finology Subscriptions",
-      "href": "https://www.finology.in/subscribe"
-    },
-    {
-      "text": "Recipe",
-      "href": "https://recipe.finology.in"
-    },
-    {
-      "text": "Quest",
-      "href": "https://quest.finology.in"
-    },
-    {
-      "text": "Ticker",
-      "href": "https://ticker.finology.in"
-    },
-    {
-      "text": "Insider",
-      "href": "https://insider.finology.in"
-    },
-    {
-      "text": "My Rewards",
-      "href": "https://select.finology.in/app/account/my-rewards"
-    },
-    {
-      "text": "FAQs",
-      "href": "https://select.finology.in/broker/faq"
-    },
-    {
-      "text": null,
-      "href": "https://twitter.com/Select_Finology"
-    },
-    {
-      "text": null,
-      "href": "https://facebook.com/myfinology"
-    },
-    {
-      "text": null,
-      "href": "https://www.instagram.com/select_finology/"
-    },
-    {
-      "text": null,
-      "href": "https://youtube.com/pranjalkamra"
-    },
-    {
-      "text": "Disclaimer",
-      "href": "https://select.finology.in/disclaimer"
-    },
-    {
-      "text": "Terms",
-      "href": "https://www.finology.in/terms"
-    },
-    {
-      "text": "Privacy",
-      "href": "https://www.finology.in/privacy"
+      "content": [
+        {
+          "type": "text",
+          "value": "Informed decision-making on your part is Select's utmost priority. That's why it works as a one-stop shop with multiple money-saving verticals for you. With credible data, technically advanced tools and independent reviews, Select eases the selection process in your major money matters."
+        },
+        {
+          "type": "text",
+          "value": "Investment Advisory Disclosure:"
+        },
+        {
+          "type": "text",
+          "value": "In terms of the regulatory requirements, you as a user can either avail of our distribution/facilitation services or investment advisory services and not both. The Company shall make all endeavours to ensure segregation of the distribution and advisory activities by not offering both to the same user by placing appropriate post-login disablement/accessibility blocking checks on the website."
+        },
+        {
+          "type": "text",
+          "value": "However, as a user, it is your responsibility not to subscribe to / avail of the distribution services of this platform in case any of the following is a user of our group company’s product “Finology Reserve” -"
+        },
+        {
+          "type": "text",
+          "value": "• You yourself;"
+        },
+        {
+          "type": "text",
+          "value": "• Your dependent family member (i.e. your spouse, parents or children who invest using your money); or"
+        },
+        {
+          "type": "text",
+          "value": "• family members on whom you are dependent (i.e. spouse, parents or children whose money you invest)"
+        },
+        {
+          "type": "text",
+          "value": "At any point in time, if it is found that you have been availing services of “SELECT” and ”RESERVE” or any other advisory product, together in any of the manner specified above, then in that case the company (including its group companies) have the sole right to decide upon stopping any one service immediately."
+        },
+        {
+          "type": "text",
+          "value": "Select is a platform of Finology Technologies Private Limited. | © 2026 All Rights Reserved. Disclaimer | Terms | Privacy"
+        }
+      ]
     }
   ],
   "images": [
-    {
-      "alt": null,
-      "src": "https://www.facebook.com/tr?id=230598415012625&ev=PageView&noscript=1"
-    },
     {
       "alt": null,
       "src": "https://select.finology.in/images/New-Select-Logo.svg?v=YBEVj54F0AmQi38ASk_Cr9CRQR3-kI-wBq2BgkwUzYI"
@@ -536,53 +1647,6 @@
     }
   ],
   "tables": [],
-  "lists": [
-    {
-      "type": "ul",
-      "items": [
-        "Home (current)",
-        "Brokers All Stock Brokers Find My Broker Broker Comparison Brokerage Calculators Demat Account Brokerage Comparison Broker Customer Reviews Stock Market Glossary",
-        "Credit Cards All Credit Cards Card Genie Card Issuers Card Comparison Application Status Credit Card Calculators Credit Card Glossary Check Credit Score",
-        "Discover",
-        "Account"
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Genie to pick a Credit Card based on Network, Income and  Privileges.",
-        "Credit Card comparison with expert insights & data-driven reviews.",
-        "Know the details that cards don't tell you.",
-        "Strong community reviews that help you decide."
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Find Feature to access your best Broker fit.",
-        "Compare up to 3 Brokers with credible data and advanced features.",
-        "Find hidden info about brokers, that you dont get anywhere else.",
-        "Brokerage Calculators : Know before you are charged."
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Screener, Bundles and Valuation Calculators from Ticker",
-        "5 Courses on Quest"
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Expert-analysed options for informed decisions.",
-        "Credible user reviews for confident choices.",
-        "Compare side by side upto 3 cards or brokers and decide.."
-      ]
-    }
-  ],
-  "structured_data": [
-    "{\r\n\t\t\t\t\"@context\": \"https://schema.org\",\r\n\t\t\t\t\"@type\": \"WebPage\",\r\n\t\t\t\t\"name\": \"Best Stock Brokers and Credit Cards in India\",\r\n\t\t\t\t\"description\": \"Get the full review of stock brokers and credit cards online, brokerage charges, annual fees and many more in just few clicks.\",\r\n\t\t\t\t\"url\": \"https://stest.finology.in/\",\r\n\t\t\t\t\"publisher\": {\r\n\t\t\t\t\t\"@type\": \"Organization\",\r\n\t\t\t\t\t\"name\": \"Finology Select\",\r\n\t\t\t\t\t\"url\": \"https://stest.finology.in/images/finology-select-logo-1.svg?v=dELi8hYLXwaOg0cl_iym1H5uGHoQGHadG3muzLgYQbo\",\r\n\t\t\t\t\t\"logo\": {\r\n\t\t\t\t\t\t\"@type\": \"ImageObject\",\r\n\t\t\t\t\t\t\"contentUrl\": \"https://stest.finology.in/\"\r\n\t\t\t\t\t}\r\n\t\t\t\t}\r\n\t\t\t}"
-  ],
-  "canonical_url": "https://stest.finology.in/"
+  "structured_data": [],
+  "canonical_url": null
 }

@@ -1,328 +1,810 @@
 {
   "url": "https://select.finology.in/broker/groww/calculator",
-  "title": "Groww Brokerage Calculator",
+  "title": null,
   "meta": {
-    "description": "Use Groww brokerage calculator to calculate the charges you have to pay to execute trade for NSE, BSE & MCX trades. Also compare and calculate brokerage charges for Future, Option, Intraday and Equity Segments.",
-    "keywords": "Groww brokerage calculator, Groww calculator, brokerage calculator Groww, Groww brokerage charges, Groww margin calculator, Groww charges calculator",
+    "description": null,
+    "keywords": null,
     "author": null,
     "robots": null,
-    "viewport": "width=device-width, initial-scale=1",
     "og": {},
     "twitter": {}
   },
-  "headings": [
+  "sections": [
     {
+      "heading": "Main",
       "level": "h1",
-      "text": "Groww Brokerage Calculator"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "nav_link": "Home (current)",
+              "nav_link_url": "https://select.finology.in/",
+              "sr_only": "(current)",
+              "_type": "item"
+            },
+            {
+              "nav_link": "Discover",
+              "nav_link_url": "https://select.finology.in/articles",
+              "_type": "item"
+            },
+            {
+              "nav_link": "Account",
+              "nav_link_url": "https://select.finology.in/app/account/my-brokers",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fw_600": "Select",
+              "fw_600_url": "https://select.finology.in",
+              "span": "Select",
+              "_type": "item"
+            },
+            {
+              "fw_600": "Stock Brokers",
+              "fw_600_url": "https://select.finology.in/broker",
+              "span": "Stock Brokers",
+              "_type": "item"
+            },
+            {
+              "fw_600": "Brokerage Calculators",
+              "fw_600_url": "https://select.finology.in/broker/calculator",
+              "span": "Brokerage Calculators",
+              "_type": "item"
+            },
+            {
+              "span": "Groww Brokerage Calculator",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Here's a sample Groww calculation.",
       "level": "h2",
-      "text": "Here's a sample Groww calculation."
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "col_6",
+          "items": [
+            {
+              "fw_600": "Quantity",
+              "_type": "col_6"
+            },
+            {
+              "fw_600": "Price",
+              "_type": "col_6"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "col_6",
+          "items": [
+            {
+              "fw_600": "Order Type",
+              "calc_p": "Sell",
+              "_type": "col_6"
+            },
+            {
+              "fw_600": "Exchange",
+              "calc_p": "BSE",
+              "_type": "col_6"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Order Type"
+        },
+        {
+          "type": "text",
+          "value": "Exchange"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "nav_link": "Intraday",
+              "nav_link_url": "https://select.finology.in/broker/groww/calculator#intradayResult",
+              "_type": "item"
+            },
+            {
+              "nav_link": "Delivery",
+              "nav_link_url": "https://select.finology.in/broker/groww/calculator#deliveryResult",
+              "_type": "item"
+            },
+            {
+              "nav_link": "Futures",
+              "nav_link_url": "https://select.finology.in/broker/groww/calculator#futuresResult",
+              "_type": "item"
+            },
+            {
+              "nav_link": "Option",
+              "nav_link_url": "https://select.finology.in/broker/groww/calculator#optionResult",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "fade",
+          "items": [
+            {
+              "div": "Turnover Delivery Brokerage Rate Brokerage Applicable STT Exchange Charges GST SEBI Charges Stamp Duty Charges Total Tax and Charges Net Debit",
+              "fw_500": "Total Tax and Charges",
+              "col_md_6": "Delivery Brokerage Rate",
+              "text_primary_50": "Delivery Brokerage Rate",
+              "_type": "fade"
+            },
+            {
+              "div": "Turnover Futures Brokerage Rate Brokerage Applicable STT Exchange Charges GST SEBI Charges Stamp Duty Charges Total Tax and Charges Net Debit",
+              "fw_500": "Total Tax and Charges",
+              "col_md_6": "Futures Brokerage Rate",
+              "text_primary_50": "Futures Brokerage Rate",
+              "_type": "fade"
+            },
+            {
+              "div": "Turnover Options Brokerage Rate Brokerage Applicable STT Exchange Charges GST SEBI Charges Stamp Duty Charges Total Tax and Charges Net Debit",
+              "fw_500": "Total Tax and Charges",
+              "col_md_6": "Options Brokerage Rate",
+              "text_primary_50": "Options Brokerage Rate",
+              "_type": "fade"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "text_primary_50",
+          "items": [
+            {
+              "col_md_6": "Delivery Brokerage Rate",
+              "_type": "text_primary_50"
+            },
+            {
+              "col_md_6": "Brokerage Applicable",
+              "_type": "text_primary_50"
+            },
+            {
+              "col_md_6": "STT",
+              "_type": "text_primary_50"
+            },
+            {
+              "col_md_6": "Exchange Charges",
+              "_type": "text_primary_50"
+            },
+            {
+              "col_md_6": "GST",
+              "_type": "text_primary_50"
+            },
+            {
+              "col_md_6": "SEBI Charges",
+              "_type": "text_primary_50"
+            },
+            {
+              "col_md_6": "Stamp Duty Charges",
+              "_type": "text_primary_50"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "text_primary_50",
+          "items": [
+            {
+              "col_md_6": "Intraday Brokerage Rate",
+              "_type": "text_primary_50"
+            },
+            {
+              "col_md_6": "Brokerage Applicable",
+              "_type": "text_primary_50"
+            },
+            {
+              "col_md_6": "STT",
+              "_type": "text_primary_50"
+            },
+            {
+              "col_md_6": "Exchange Charges",
+              "_type": "text_primary_50"
+            },
+            {
+              "col_md_6": "GST",
+              "_type": "text_primary_50"
+            },
+            {
+              "col_md_6": "SEBI Charges",
+              "_type": "text_primary_50"
+            },
+            {
+              "col_md_6": "Stamp Duty Charges",
+              "_type": "text_primary_50"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "text_primary_50",
+          "items": [
+            {
+              "col_md_6": "Futures Brokerage Rate",
+              "_type": "text_primary_50"
+            },
+            {
+              "col_md_6": "Brokerage Applicable",
+              "_type": "text_primary_50"
+            },
+            {
+              "col_md_6": "STT",
+              "_type": "text_primary_50"
+            },
+            {
+              "col_md_6": "Exchange Charges",
+              "_type": "text_primary_50"
+            },
+            {
+              "col_md_6": "GST",
+              "_type": "text_primary_50"
+            },
+            {
+              "col_md_6": "SEBI Charges",
+              "_type": "text_primary_50"
+            },
+            {
+              "col_md_6": "Stamp Duty Charges",
+              "_type": "text_primary_50"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "text_primary_50",
+          "items": [
+            {
+              "col_md_6": "Options Brokerage Rate",
+              "_type": "text_primary_50"
+            },
+            {
+              "col_md_6": "Brokerage Applicable",
+              "_type": "text_primary_50"
+            },
+            {
+              "col_md_6": "STT",
+              "_type": "text_primary_50"
+            },
+            {
+              "col_md_6": "Exchange Charges",
+              "_type": "text_primary_50"
+            },
+            {
+              "col_md_6": "GST",
+              "_type": "text_primary_50"
+            },
+            {
+              "col_md_6": "SEBI Charges",
+              "_type": "text_primary_50"
+            },
+            {
+              "col_md_6": "Stamp Duty Charges",
+              "_type": "text_primary_50"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Note: Charges may vary due to change in taxes and brokerage plans."
+        },
+        {
+          "type": "block_list",
+          "block_type": "col_12",
+          "items": [
+            {
+              "cardlink": "Groww (3.5) Zerodha (3.8) Upstox (3.4)",
+              "cardlink_url": "https://select.finology.in/broker/compare/groww/zerodha/upstox",
+              "card": "Groww (3.5) Zerodha (3.8) Upstox (3.4)",
+              "card_body": "Groww (3.5) Zerodha (3.8) Upstox (3.4)",
+              "no_gutters": "Groww (3.5) Zerodha (3.8) Upstox (3.4)",
+              "col_12": "Zerodha (3.8)",
+              "brokerdetails": "Zerodha (3.8)",
+              "fw_600": "Zerodha",
+              "stars": "(3.5)",
+              "small": "(3.5)",
+              "_type": "col_12"
+            },
+            {
+              "cardlink": "Groww (3.5) Paytm Money (3.4) Zerodha (3.8)",
+              "cardlink_url": "https://select.finology.in/broker/compare/groww/paytm-money/zerodha",
+              "card": "Groww (3.5) Paytm Money (3.4) Zerodha (3.8)",
+              "card_body": "Groww (3.5) Paytm Money (3.4) Zerodha (3.8)",
+              "no_gutters": "Groww (3.5) Paytm Money (3.4) Zerodha (3.8)",
+              "col_12": "Paytm Money (3.4)",
+              "brokerdetails": "Paytm Money (3.4)",
+              "fw_600": "Paytm Money",
+              "stars": "(3.5)",
+              "small": "(3.5)",
+              "_type": "col_12"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Most Frequently Compared Brokers with Groww",
       "level": "h2",
-      "text": "Most Frequently Compared Brokers with Groww"
+      "content": [
+        {
+          "type": "text",
+          "value": "Choose from the most frequently compared brokers with Groww by Finology Select users."
+        },
+        {
+          "type": "block_list",
+          "block_type": "col_12",
+          "items": [
+            {
+              "brokerdetails": "Groww (3.5)",
+              "fw_600": "Groww",
+              "stars": "(3.5)",
+              "small": "(3.5)",
+              "_type": "col_12"
+            },
+            {
+              "brokerdetails": "Zerodha (3.8)",
+              "fw_600": "Zerodha",
+              "stars": "(3.8)",
+              "small": "(3.8)",
+              "_type": "col_12"
+            },
+            {
+              "brokerdetails": "Upstox (3.4)",
+              "fw_600": "Upstox",
+              "stars": "(3.4)",
+              "small": "(3.4)",
+              "_type": "col_12"
+            }
+          ]
+        }
+      ]
     },
     {
-      "level": "h2",
-      "text": "What is the Groww Brokerage Calculator?"
-    },
-    {
-      "level": "h2",
-      "text": "How Does the Groww Calculator Work?"
-    },
-    {
-      "level": "h2",
-      "text": "Why Use the Groww Brokerage Charges Calculator?"
-    },
-    {
-      "level": "h2",
-      "text": "Key Features of the Groww Brokerage Calculator"
-    },
-    {
-      "level": "h2",
-      "text": "Advantages of Using the Groww Brokerage Calculator"
-    },
-    {
-      "level": "h2",
-      "text": "Common Scenarios Where Groww Brokerage Calculator is Useful"
-    },
-    {
-      "level": "h2",
-      "text": "Groww Intraday Brokerage Calculator"
-    },
-    {
-      "level": "h2",
-      "text": "Groww Delivery Brokerage Calculator"
-    },
-    {
-      "level": "h2",
-      "text": "Groww Futures Brokerage Calculator"
-    },
-    {
-      "level": "h2",
-      "text": "Groww Option Brokerage Calculator"
-    },
-    {
+      "heading": "Upstox",
       "level": "h4",
-      "text": "Groww"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "col_12",
+          "items": [
+            {
+              "brokerdetails": "Groww (3.5)",
+              "fw_600": "Groww",
+              "stars": "(3.5)",
+              "small": "(3.5)",
+              "_type": "col_12"
+            },
+            {
+              "brokerdetails": "Paytm Money (3.4)",
+              "fw_600": "Paytm Money",
+              "stars": "(3.4)",
+              "small": "(3.4)",
+              "_type": "col_12"
+            },
+            {
+              "brokerdetails": "Zerodha (3.8)",
+              "fw_600": "Zerodha",
+              "stars": "(3.8)",
+              "small": "(3.8)",
+              "_type": "col_12"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Zerodha",
       "level": "h4",
-      "text": "Zerodha"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "a": "Groww platform",
+              "a_url": "https://select.finology.in/broker/groww?utm_source=Page-Content&utm_medium=Groww-Calculator&utm_campaign=Traffic",
+              "strong": "Groww platform",
+              "_type": "item"
+            },
+            {
+              "a": "different brokerage fees compared",
+              "a_url": "https://select.finology.in/brokerage-comparison?utm_source=Page-Content&utm_medium=Groww-Calculator&utm_campaign=Traffic",
+              "strong": "different brokerage fees compared",
+              "_type": "item"
+            },
+            {
+              "a": "brokerage calculator",
+              "a_url": "https://select.finology.in/calculator?utm_source=Page-Content&utm_medium=Groww-Calculator&utm_campaign=Traffic",
+              "strong": "brokerage calculator",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "When trading on Groww, knowing your brokerage fees is essential for effective financial planning. The Groww Brokerage Calculator is a powerful tool designed to help you estimate your trading costs accurately. Whether you are trading intraday, delivery, futures, or options, the Groww Calculator ensures you have a clear understanding of your fees before making any trades."
+        }
+      ]
     },
     {
-      "level": "h4",
-      "text": "Upstox"
+      "heading": "What is the Groww Brokerage Calculator?",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "value": "The Groww Brokerage Calculator is an online tool that calculates the brokerage fees associated with your trades on the Groww platform . By inputting specific trade details, such as trade volume, trade value, and trade type, you can get an accurate estimate of your brokerage charges. This tool is essential for traders who want to manage their investment costs effectively."
+        }
+      ]
     },
     {
-      "level": "h4",
-      "text": "Groww"
+      "heading": "How Does the Groww Calculator Work?",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "value": "The Groww Calculator operates by taking various trade details as inputs. You provide information such as the type of trade (intraday, delivery, futures, options), trade volume, and trade value. The calculator then uses Groww's fee structure to compute the brokerage charges. This results in a precise estimate of your costs, helping you plan your trades better."
+        }
+      ]
     },
     {
-      "level": "h4",
-      "text": "Paytm Money"
+      "heading": "Why Use the Groww Brokerage Charges Calculator?",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "value": "Utilizing the Groww Brokerage Charges Calculator offers several benefits:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "p": "Precision: It provides accurate estimates of brokerage fees based on Groww's current rates.",
+              "strong": "Precision:",
+              "_type": "item"
+            },
+            {
+              "p": "Transparency: It clarifies how different trading parameters affect your fees.",
+              "strong": "Transparency:",
+              "_type": "item"
+            },
+            {
+              "p": "Effective Budgeting: Knowing your fees in advance aids in better budget management.",
+              "strong": "Effective Budgeting:",
+              "_type": "item"
+            },
+            {
+              "p": "Informed Decisions: It helps you make well-informed trading decisions by understanding the cost implications.",
+              "strong": "Informed Decisions:",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Precision: It provides accurate estimates of brokerage fees based on Groww's current rates."
+        },
+        {
+          "type": "text",
+          "value": "Transparency: It clarifies how different trading parameters affect your fees."
+        },
+        {
+          "type": "text",
+          "value": "Effective Budgeting: Knowing your fees in advance aids in better budget management."
+        },
+        {
+          "type": "text",
+          "value": "Informed Decisions: It helps you make well-informed trading decisions by understanding the cost implications."
+        }
+      ]
     },
     {
-      "level": "h4",
-      "text": "Zerodha"
+      "heading": "Key Features of the Groww Brokerage Calculator",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "value": "The Groww Brokerage Calculator includes several notable features:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "p": "Support for Multiple Trade Types: Calculates brokerage for intraday, delivery, futures, and options trades.",
+              "strong": "Support for Multiple Trade Types:",
+              "_type": "item"
+            },
+            {
+              "p": "User-Friendly Interface: Designed to be intuitive and easy to navigate.",
+              "strong": "User-Friendly Interface:",
+              "_type": "item"
+            },
+            {
+              "p": "Instant Results: Provides immediate calculations based on input data.",
+              "strong": "Instant Results:",
+              "_type": "item"
+            },
+            {
+              "p": "Adjustable Parameters: You can modify parameters such as trade value and volume to see their impact on brokerage fees.",
+              "strong": "Adjustable Parameters:",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Support for Multiple Trade Types: Calculates brokerage for intraday, delivery, futures, and options trades."
+        },
+        {
+          "type": "text",
+          "value": "User-Friendly Interface: Designed to be intuitive and easy to navigate."
+        },
+        {
+          "type": "text",
+          "value": "Instant Results: Provides immediate calculations based on input data."
+        },
+        {
+          "type": "text",
+          "value": "Adjustable Parameters: You can modify parameters such as trade value and volume to see their impact on brokerage fees."
+        }
+      ]
     },
     {
+      "heading": "Advantages of Using the Groww Brokerage Calculator",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "value": "The Groww Brokerage Calculator provides numerous advantages:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "p": "Cost Management: Helps you manage and minimize your trading costs by offering clear fee estimates.",
+              "strong": "Cost Management:",
+              "_type": "item"
+            },
+            {
+              "p": "Better Planning: Facilitates better trading strategy planning and financial forecasting.",
+              "strong": "Better Planning:",
+              "_type": "item"
+            },
+            {
+              "p": "Efficiency: Streamlines the fee calculation process, saving you time and effort.",
+              "strong": "Efficiency:",
+              "_type": "item"
+            },
+            {
+              "p": "Accuracy: Reduces the likelihood of errors in fee calculations.",
+              "strong": "Accuracy:",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Cost Management: Helps you manage and minimize your trading costs by offering clear fee estimates."
+        },
+        {
+          "type": "text",
+          "value": "Better Planning: Facilitates better trading strategy planning and financial forecasting."
+        },
+        {
+          "type": "text",
+          "value": "Efficiency: Streamlines the fee calculation process, saving you time and effort."
+        },
+        {
+          "type": "text",
+          "value": "Accuracy: Reduces the likelihood of errors in fee calculations."
+        }
+      ]
+    },
+    {
+      "heading": "Common Scenarios Where Groww Brokerage Calculator is Useful",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "value": "The Groww Brokerage Calculator is particularly useful in various scenarios:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "p": "Pre-Trade Analysis: Before executing trades, use the calculator to estimate your costs and adjust your strategy as needed.",
+              "strong": "Pre-Trade Analysis:",
+              "_type": "item"
+            },
+            {
+              "p": "Comparing Trading Strategies: Compare the costs associated with different trading types, such as intraday vs. delivery.",
+              "strong": "Comparing Trading Strategies:",
+              "_type": "item"
+            },
+            {
+              "p": "Post-Trade Review: After executing trades, use the calculator to verify your brokerage charges and evaluate your trading performance.",
+              "strong": "Post-Trade Review:",
+              "_type": "item"
+            },
+            {
+              "p": "Financial Planning: Helps forecast trading costs for future budgeting and planning.",
+              "strong": "Financial Planning:",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Pre-Trade Analysis: Before executing trades, use the calculator to estimate your costs and adjust your strategy as needed."
+        },
+        {
+          "type": "text",
+          "value": "Comparing Trading Strategies: Compare the costs associated with different trading types, such as intraday vs. delivery."
+        },
+        {
+          "type": "text",
+          "value": "Post-Trade Review: After executing trades, use the calculator to verify your brokerage charges and evaluate your trading performance."
+        },
+        {
+          "type": "text",
+          "value": "Financial Planning: Helps forecast trading costs for future budgeting and planning."
+        }
+      ]
+    },
+    {
+      "heading": "Groww Intraday Brokerage Calculator",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "value": "The Groww Intraday Brokerage Calculator is tailored for traders who engage in intraday trading. Intraday trading involves buying and selling securities within the same trading day. The Groww brokerage calculator for intraday trades estimates the brokerage fees based on the frequency and volume of trades. This calculation helps intraday traders understand their cost structure and manage their trading expenses more effectively."
+        }
+      ]
+    },
+    {
+      "heading": "Groww Delivery Brokerage Calculator",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "value": "For traders who prefer delivery trading, the Groww Delivery Brokerage Calculator is designed to provide precise cost estimates. Delivery trading involves purchasing stocks and holding them for a longer period, which typically incurs different brokerage fees compared to intraday trading. The Groww brokerage calculator for delivery trades helps estimate these costs based on the trade value and delivery charges, providing a clear understanding of your investment expenses."
+        }
+      ]
+    },
+    {
+      "heading": "Groww Futures Brokerage Calculator",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "value": "The Groww Futures Brokerage Calculator is intended for traders involved in futures contracts. Futures trading requires buying or selling contracts for assets at a predetermined price in the future. The brokerage calculator Groww for futures calculates the brokerage fees based on the contract size and trade volume. This tool helps futures traders understand their costs and plan their trades more effectively."
+        }
+      ]
+    },
+    {
+      "heading": "Groww Option Brokerage Calculator",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "value": "For options traders, the Groww Option Brokerage Calculator provides a specialized solution. Options trading involves buying and selling options contracts, and the brokerage fees can vary from other types of trading. The brokerage tool for options calculates the fees based on the type of option and trading volume, giving you a comprehensive view of your trading costs."
+        },
+        {
+          "type": "text",
+          "value": "Select understands market trends and users' temperaments. That's why you can never go wrong with it."
+        },
+        {
+          "type": "block_list",
+          "block_type": "col_6",
+          "items": [
+            {
+              "text_white": "Finology",
+              "d_block": "Finology Subscriptions",
+              "d_block_url": "https://insider.finology.in",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Select",
+              "d_block": "Find My Broker",
+              "d_block_url": "https://select.finology.in/app/account/my-rewards",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Credit Card",
+              "d_block": "Application Status",
+              "d_block_url": "https://select.finology.in/credit-card-application-status",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Help",
+              "d_block": "Stock Market Glossary",
+              "d_block_url": "https://select.finology.in/broker/faq",
+              "_type": "col_6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Help",
       "level": "h5",
-      "text": "Finology"
+      "content": [
+        {
+          "type": "text",
+          "value": "Follow us:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "small",
+          "items": [
+            {
+              "strong": "Investment Advisory Disclosure:",
+              "_type": "small"
+            }
+          ]
+        }
+      ]
     },
     {
-      "level": "h5",
-      "text": "Select"
-    },
-    {
-      "level": "h5",
-      "text": "Credit Card"
-    },
-    {
-      "level": "h5",
-      "text": "Help"
-    },
-    {
+      "heading": "Why Select?",
       "level": "h6",
-      "text": "Why Select?"
-    }
-  ],
-  "paragraphs": [
-    "Order Type",
-    "Exchange",
-    "Note: Charges may vary due to change in taxes and brokerage plans.",
-    "Choose from the most frequently compared brokers with Groww by Finology Select users.",
-    "When trading on Groww, knowing your brokerage fees is essential for effective financial planning. The Groww Brokerage Calculator is a powerful tool designed to help you estimate your trading costs accurately. Whether you are trading intraday, delivery, futures, or options, the Groww Calculator ensures you have a clear understanding of your fees before making any trades.",
-    "The Groww Brokerage Calculator is an online tool that calculates the brokerage fees associated with your trades on the Groww platform . By inputting specific trade details, such as trade volume, trade value, and trade type, you can get an accurate estimate of your brokerage charges. This tool is essential for traders who want to manage their investment costs effectively.",
-    "The Groww Calculator operates by taking various trade details as inputs. You provide information such as the type of trade (intraday, delivery, futures, options), trade volume, and trade value. The calculator then uses Groww's fee structure to compute the brokerage charges. This results in a precise estimate of your costs, helping you plan your trades better.",
-    "Utilizing the Groww Brokerage Charges Calculator offers several benefits:",
-    "Precision: It provides accurate estimates of brokerage fees based on Groww's current rates.",
-    "Transparency: It clarifies how different trading parameters affect your fees.",
-    "Effective Budgeting: Knowing your fees in advance aids in better budget management.",
-    "Informed Decisions: It helps you make well-informed trading decisions by understanding the cost implications.",
-    "The Groww Brokerage Calculator includes several notable features:",
-    "Support for Multiple Trade Types: Calculates brokerage for intraday, delivery, futures, and options trades.",
-    "User-Friendly Interface: Designed to be intuitive and easy to navigate.",
-    "Instant Results: Provides immediate calculations based on input data.",
-    "Adjustable Parameters: You can modify parameters such as trade value and volume to see their impact on brokerage fees.",
-    "The Groww Brokerage Calculator provides numerous advantages:",
-    "Cost Management: Helps you manage and minimize your trading costs by offering clear fee estimates.",
-    "Better Planning: Facilitates better trading strategy planning and financial forecasting.",
-    "Efficiency: Streamlines the fee calculation process, saving you time and effort.",
-    "Accuracy: Reduces the likelihood of errors in fee calculations.",
-    "The Groww Brokerage Calculator is particularly useful in various scenarios:",
-    "Pre-Trade Analysis: Before executing trades, use the calculator to estimate your costs and adjust your strategy as needed.",
-    "Comparing Trading Strategies: Compare the costs associated with different trading types, such as intraday vs. delivery.",
-    "Post-Trade Review: After executing trades, use the calculator to verify your brokerage charges and evaluate your trading performance.",
-    "Financial Planning: Helps forecast trading costs for future budgeting and planning.",
-    "The Groww Intraday Brokerage Calculator is tailored for traders who engage in intraday trading. Intraday trading involves buying and selling securities within the same trading day. The Groww brokerage calculator for intraday trades estimates the brokerage fees based on the frequency and volume of trades. This calculation helps intraday traders understand their cost structure and manage their trading expenses more effectively.",
-    "For traders who prefer delivery trading, the Groww Delivery Brokerage Calculator is designed to provide precise cost estimates. Delivery trading involves purchasing stocks and holding them for a longer period, which typically incurs different brokerage fees compared to intraday trading. The Groww brokerage calculator for delivery trades helps estimate these costs based on the trade value and delivery charges, providing a clear understanding of your investment expenses.",
-    "The Groww Futures Brokerage Calculator is intended for traders involved in futures contracts. Futures trading requires buying or selling contracts for assets at a predetermined price in the future. The brokerage calculator Groww for futures calculates the brokerage fees based on the contract size and trade volume. This tool helps futures traders understand their costs and plan their trades more effectively.",
-    "For options traders, the Groww Option Brokerage Calculator provides a specialized solution. Options trading involves buying and selling options contracts, and the brokerage fees can vary from other types of trading. The brokerage tool for options calculates the fees based on the type of option and trading volume, giving you a comprehensive view of your trading costs.",
-    "Select understands market trends and users' temperaments. That's why you can never go wrong with it.",
-    "Follow us:",
-    "Informed decision-making on your part is Select's utmost priority. That's why it works as a one-stop shop with multiple money-saving verticals for you. With credible data, technically advanced tools and independent reviews, Select eases the selection process in your major money matters.",
-    "Investment Advisory Disclosure:",
-    "In terms of the regulatory requirements, you as a user can either avail of our distribution/facilitation services or investment advisory services and not both. The Company shall make all endeavours to ensure segregation of the distribution and advisory activities by not offering both to the same user by placing appropriate post-login disablement/accessibility blocking checks on the website.",
-    "However, as a user, it is your responsibility not to subscribe to / avail of the distribution services of this platform in case any of the following is a user of our group company’s product “Finology Reserve” -",
-    "• You yourself;",
-    "• Your dependent family member (i.e. your spouse, parents or children who invest using your money); or",
-    "• family members on whom you are dependent (i.e. spouse, parents or children whose money you invest)",
-    "At any point in time, if it is found that you have been availing services of “SELECT” and ”RESERVE” or any other advisory product, together in any of the manner specified above, then in that case the company (including its group companies) have the sole right to decide upon stopping any one service immediately.",
-    "Select is a platform of Finology Technologies Private Limited. | © 2026 All Rights Reserved. Disclaimer | Terms | Privacy"
-  ],
-  "links": [
-    {
-      "text": null,
-      "href": "https://select.finology.in/"
-    },
-    {
-      "text": "All Stock Brokers",
-      "href": "https://select.finology.in/broker"
-    },
-    {
-      "text": "Find My Broker",
-      "href": "https://select.finology.in/broker/find"
-    },
-    {
-      "text": "Broker Comparison",
-      "href": "https://select.finology.in/broker/compare"
-    },
-    {
-      "text": "Brokerage Calculators",
-      "href": "https://select.finology.in/broker/calculator"
-    },
-    {
-      "text": "Demat Account",
-      "href": "https://select.finology.in/broker/demat-account-opening"
-    },
-    {
-      "text": "Brokerage Comparison",
-      "href": "https://select.finology.in/broker/brokerage-comparison"
-    },
-    {
-      "text": "Broker Customer Reviews",
-      "href": "https://select.finology.in/broker/broker-customer-reviews"
-    },
-    {
-      "text": "Stock Market Glossary",
-      "href": "https://select.finology.in/broker/glossary"
-    },
-    {
-      "text": "All Credit Cards",
-      "href": "https://select.finology.in/credit-card"
-    },
-    {
-      "text": "Card Genie",
-      "href": "https://select.finology.in/card-genie"
-    },
-    {
-      "text": "Card Issuers",
-      "href": "https://select.finology.in/credit-card-issuer"
-    },
-    {
-      "text": "Card Comparison",
-      "href": "https://select.finology.in/compare-credit-card"
-    },
-    {
-      "text": "Application Status",
-      "href": "https://select.finology.in/credit-card-application-status"
-    },
-    {
-      "text": "Credit Card Calculators",
-      "href": "https://select.finology.in/credit-card/calculators"
-    },
-    {
-      "text": "Credit Card Glossary",
-      "href": "https://select.finology.in/credit-card-glossary"
-    },
-    {
-      "text": "Check Credit Score",
-      "href": "https://select.finology.in/check-credit-score"
-    },
-    {
-      "text": "Discover",
-      "href": "https://select.finology.in/articles"
-    },
-    {
-      "text": "Account",
-      "href": "https://select.finology.in/app/account/my-brokers"
-    },
-    {
-      "text": "Select",
-      "href": "https://select.finology.in"
-    },
-    {
-      "text": "Intraday",
-      "href": "https://select.finology.in/broker/groww/calculator"
-    },
-    {
-      "text": "Groww (3.5) Zerodha (3.8) Upstox (3.4)",
-      "href": "https://select.finology.in/broker/compare/groww/zerodha/upstox"
-    },
-    {
-      "text": "Groww (3.5) Paytm Money (3.4) Zerodha (3.8)",
-      "href": "https://select.finology.in/broker/compare/groww/paytm-money/zerodha"
-    },
-    {
-      "text": "Groww platform",
-      "href": "https://select.finology.in/broker/groww?utm_source=Page-Content&utm_medium=Groww-Calculator&utm_campaign=Traffic"
-    },
-    {
-      "text": "different brokerage fees compared",
-      "href": "https://select.finology.in/brokerage-comparison?utm_source=Page-Content&utm_medium=Groww-Calculator&utm_campaign=Traffic"
-    },
-    {
-      "text": "brokerage calculator",
-      "href": "https://select.finology.in/calculator?utm_source=Page-Content&utm_medium=Groww-Calculator&utm_campaign=Traffic"
-    },
-    {
-      "text": "Finology Subscriptions",
-      "href": "https://www.finology.in/subscribe"
-    },
-    {
-      "text": "Recipe",
-      "href": "https://recipe.finology.in"
-    },
-    {
-      "text": "Quest",
-      "href": "https://quest.finology.in"
-    },
-    {
-      "text": "Ticker",
-      "href": "https://ticker.finology.in"
-    },
-    {
-      "text": "Insider",
-      "href": "https://insider.finology.in"
-    },
-    {
-      "text": "My Rewards",
-      "href": "https://select.finology.in/app/account/my-rewards"
-    },
-    {
-      "text": "Methodology",
-      "href": "https://select.finology.in/methodology"
-    },
-    {
-      "text": "FAQs",
-      "href": "https://select.finology.in/broker/faq"
-    },
-    {
-      "text": null,
-      "href": "https://twitter.com/Select_Finology"
-    },
-    {
-      "text": null,
-      "href": "https://facebook.com/myfinology"
-    },
-    {
-      "text": null,
-      "href": "https://www.instagram.com/select_finology/"
-    },
-    {
-      "text": null,
-      "href": "https://youtube.com/pranjalkamra"
-    },
-    {
-      "text": "Disclaimer",
-      "href": "https://select.finology.in/disclaimer"
-    },
-    {
-      "text": "Terms",
-      "href": "https://www.finology.in/terms"
-    },
-    {
-      "text": "Privacy",
-      "href": "https://www.finology.in/privacy"
+      "content": [
+        {
+          "type": "text",
+          "value": "Informed decision-making on your part is Select's utmost priority. That's why it works as a one-stop shop with multiple money-saving verticals for you. With credible data, technically advanced tools and independent reviews, Select eases the selection process in your major money matters."
+        },
+        {
+          "type": "text",
+          "value": "Investment Advisory Disclosure:"
+        },
+        {
+          "type": "text",
+          "value": "In terms of the regulatory requirements, you as a user can either avail of our distribution/facilitation services or investment advisory services and not both. The Company shall make all endeavours to ensure segregation of the distribution and advisory activities by not offering both to the same user by placing appropriate post-login disablement/accessibility blocking checks on the website."
+        },
+        {
+          "type": "text",
+          "value": "However, as a user, it is your responsibility not to subscribe to / avail of the distribution services of this platform in case any of the following is a user of our group company’s product “Finology Reserve” -"
+        },
+        {
+          "type": "text",
+          "value": "• You yourself;"
+        },
+        {
+          "type": "text",
+          "value": "• Your dependent family member (i.e. your spouse, parents or children who invest using your money); or"
+        },
+        {
+          "type": "text",
+          "value": "• family members on whom you are dependent (i.e. spouse, parents or children whose money you invest)"
+        },
+        {
+          "type": "text",
+          "value": "At any point in time, if it is found that you have been availing services of “SELECT” and ”RESERVE” or any other advisory product, together in any of the manner specified above, then in that case the company (including its group companies) have the sole right to decide upon stopping any one service immediately."
+        },
+        {
+          "type": "text",
+          "value": "Select is a platform of Finology Technologies Private Limited. | © 2026 All Rights Reserved. Disclaimer | Terms | Privacy"
+        }
+      ]
     }
   ],
   "images": [
-    {
-      "alt": null,
-      "src": "https://www.facebook.com/tr?id=230598415012625&ev=PageView&noscript=1"
-    },
     {
       "alt": null,
       "src": "https://select.finology.in/images/New-Select-Logo.svg?v=YBEVj54F0AmQi38ASk_Cr9CRQR3-kI-wBq2BgkwUzYI"
@@ -365,74 +847,6 @@
     }
   ],
   "tables": [],
-  "lists": [
-    {
-      "type": "ul",
-      "items": [
-        "Home (current)",
-        "Brokers All Stock Brokers Find My Broker Broker Comparison Brokerage Calculators Demat Account Brokerage Comparison Broker Customer Reviews Stock Market Glossary",
-        "Credit Cards All Credit Cards Card Genie Card Issuers Card Comparison Application Status Credit Card Calculators Credit Card Glossary Check Credit Score",
-        "Discover",
-        "Account"
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Select >",
-        "Stock Brokers >",
-        "Brokerage Calculators >",
-        "Groww Brokerage Calculator"
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Intraday",
-        "Delivery",
-        "Futures",
-        "Option"
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Precision: It provides accurate estimates of brokerage fees based on Groww's current rates.",
-        "Transparency: It clarifies how different trading parameters affect your fees.",
-        "Effective Budgeting: Knowing your fees in advance aids in better budget management.",
-        "Informed Decisions: It helps you make well-informed trading decisions by understanding the cost implications."
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Support for Multiple Trade Types: Calculates brokerage for intraday, delivery, futures, and options trades.",
-        "User-Friendly Interface: Designed to be intuitive and easy to navigate.",
-        "Instant Results: Provides immediate calculations based on input data.",
-        "Adjustable Parameters: You can modify parameters such as trade value and volume to see their impact on brokerage fees."
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Cost Management: Helps you manage and minimize your trading costs by offering clear fee estimates.",
-        "Better Planning: Facilitates better trading strategy planning and financial forecasting.",
-        "Efficiency: Streamlines the fee calculation process, saving you time and effort.",
-        "Accuracy: Reduces the likelihood of errors in fee calculations."
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Pre-Trade Analysis: Before executing trades, use the calculator to estimate your costs and adjust your strategy as needed.",
-        "Comparing Trading Strategies: Compare the costs associated with different trading types, such as intraday vs. delivery.",
-        "Post-Trade Review: After executing trades, use the calculator to verify your brokerage charges and evaluate your trading performance.",
-        "Financial Planning: Helps forecast trading costs for future budgeting and planning."
-      ]
-    }
-  ],
-  "structured_data": [
-    "{\r\n\t\t\t\t\"@context\": \"https://schema.org\",\r\n\t\t\t\t\"@type\": \"WebPage\",\r\n\t\t\t\t\"name\": \"\",\r\n\t\t\t\t\"description\": \"\",\r\n\t\t\t\t\"url\": \"https://select.finology.in/broker/groww/calculator\",\r\n\t\t\t\t\"publisher\": {\r\n\t\t\t\t\t\"@type\": \"Organization\",\r\n\t\t\t\t\t\"name\": \"Finology Select\",\r\n\t\t\t\t\t\"url\": \"https://select.finology.in/\",\r\n\t\t\t\t\t\"logo\": {\r\n\t\t\t\t\t\t\"@type\": \"ImageObject\",\r\n\t\t\t\t\t\t\"contentUrl\": \"https://select.finology.in/images/New-Select-Logo.svg\"\r\n\t\t\t\t\t}\r\n\t\t\t\t}\r\n\t\t\t}"
-  ],
-  "canonical_url": "https://select.finology.in/broker/groww/calculator"
+  "structured_data": [],
+  "canonical_url": null
 }

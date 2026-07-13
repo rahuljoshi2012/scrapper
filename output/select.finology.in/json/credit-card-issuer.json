@@ -1,379 +1,833 @@
 {
   "url": "https://select.finology.in/credit-card-issuer",
-  "title": "Credit Card Banks in India: Check Top Credit Cards",
+  "title": null,
   "meta": {
-    "description": "Compare and explore the top credit card banks in India. Check features, benefits, eligibility, and rewards for the perfect card.",
-    "keywords": "credit card issuers in india, credit card banks, credit card issuers, top credit ccard issuers in india, top 10 credit card issuers in india, list of credit card issuers in india,list of major credit card issuers, list of top credit card companies in india, list of top credit card companies, credit card companies in india, all bank credit card list",
+    "description": null,
+    "keywords": null,
     "author": null,
     "robots": null,
-    "viewport": "width=device-width, initial-scale=1",
     "og": {},
     "twitter": {}
   },
-  "headings": [
+  "sections": [
     {
+      "heading": "Main",
       "level": "h1",
-      "text": "Credit Card Issuers in India"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "dropdown",
+          "items": [
+            {
+              "nav_link_dropdown": "Brokers",
+              "dropdown_menu": "All Stock Brokers Find My Broker Broker Comparison Brokerage Calculators Demat Account Brokerage Comparison Broker Customer Reviews Stock Market Glossary",
+              "dropdown_item": "Broker Customer Reviews",
+              "dropdown_item_url": "https://select.finology.in/broker/glossary",
+              "_type": "dropdown"
+            },
+            {
+              "nav_link_dropdown": "Credit Cards",
+              "dropdown_menu": "All Credit Cards Card Genie Card Issuers Card Comparison Application Status Credit Card Calculators Credit Card Glossary Check Credit Score",
+              "dropdown_item": "Credit Card Calculators",
+              "dropdown_item_url": "https://select.finology.in/check-credit-score",
+              "_type": "dropdown"
+            },
+            {
+              "nav_link": "Account",
+              "nav_link_url": "https://select.finology.in/app/account/my-brokers",
+              "_type": "dropdown"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fw_600": "Select",
+              "fw_600_url": "https://select.finology.in",
+              "span": "Select",
+              "_type": "item"
+            },
+            {
+              "span": "Credit Card Issuers",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
-      "level": "h2",
-      "text": "Best Credit Cards come through the best Issuers."
-    },
-    {
-      "level": "h2",
-      "text": "Leading Banks for Credit Cards in India"
-    },
-    {
+      "heading": "Find your Card By Issuers",
       "level": "h3",
-      "text": "Find your Card By Issuers"
+      "content": [
+        {
+          "type": "text",
+          "value": "Explore the limitless benefits, cashback and rewards that our Featured Credit Card Issuers have to offer so that every time you spend, you earn! Making an informed choice to select the right card can get you to achieve your aspirations quicker! So, Take control of your finances by finding your perfect credit card issuer match today."
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "col_11": "American Express Cards on Finology Select: 6 Total Cards Issued: 14,17,026 View Cards",
+              "card": "American Express Cards on Finology Select: 6 Total Cards Issued: 14,17,026 View Cards",
+              "card_body": "American Express Cards on Finology Select: 6 Total Cards Issued: 14,17,026 View Cards",
+              "d_flex": "American Express Cards on Finology Select: 6 Total Cards Issued: 14,17,026 View Cards",
+              "center": "American Express",
+              "fs_125": "American Express",
+              "pb_05": "Cards on Finology Select: 6",
+              "brokertype": "Cards on Finology Select: 6",
+              "mb_0": "Total Cards Issued: 14,17,026",
+              "m_pb1": "Total Cards Issued: 14,17,026",
+              "btn": "View Cards",
+              "btn_url": "https://select.finology.in/credit-card-issuer/american-express",
+              "_type": "item"
+            },
+            {
+              "col_11": "AU Small Finance Bank Cards on Finology Select: 6 Total Cards Issued: 9,90,149 View Cards",
+              "card": "AU Small Finance Bank Cards on Finology Select: 6 Total Cards Issued: 9,90,149 View Cards",
+              "card_body": "AU Small Finance Bank Cards on Finology Select: 6 Total Cards Issued: 9,90,149 View Cards",
+              "d_flex": "AU Small Finance Bank Cards on Finology Select: 6 Total Cards Issued: 9,90,149 View Cards",
+              "center": "AU Small Finance Bank",
+              "fs_125": "AU Small Finance Bank",
+              "pb_05": "Cards on Finology Select: 6",
+              "brokertype": "Cards on Finology Select: 6",
+              "mb_0": "Total Cards Issued: 9,90,149",
+              "m_pb1": "Total Cards Issued: 9,90,149",
+              "btn": "View Cards",
+              "btn_url": "https://select.finology.in/credit-card-issuer/au-small-finance-bank",
+              "_type": "item"
+            },
+            {
+              "col_11": "Axis Bank Cards on Finology Select: 15 Total Cards Issued: 1,50,60,789 View Cards",
+              "card": "Axis Bank Cards on Finology Select: 15 Total Cards Issued: 1,50,60,789 View Cards",
+              "card_body": "Axis Bank Cards on Finology Select: 15 Total Cards Issued: 1,50,60,789 View Cards",
+              "d_flex": "Axis Bank Cards on Finology Select: 15 Total Cards Issued: 1,50,60,789 View Cards",
+              "center": "Axis Bank",
+              "fs_125": "Axis Bank",
+              "pb_05": "Cards on Finology Select: 15",
+              "brokertype": "Cards on Finology Select: 15",
+              "mb_0": "Total Cards Issued: 1,50,60,789",
+              "m_pb1": "Total Cards Issued: 1,50,60,789",
+              "btn": "View Cards",
+              "btn_url": "https://select.finology.in/credit-card-issuer/axis-bank",
+              "_type": "item"
+            },
+            {
+              "col_11": "Citi Bank Cards on Finology Select: 4 Total Cards Issued: 2,40,148 View Cards",
+              "card": "Citi Bank Cards on Finology Select: 4 Total Cards Issued: 2,40,148 View Cards",
+              "card_body": "Citi Bank Cards on Finology Select: 4 Total Cards Issued: 2,40,148 View Cards",
+              "d_flex": "Citi Bank Cards on Finology Select: 4 Total Cards Issued: 2,40,148 View Cards",
+              "center": "Citi Bank",
+              "fs_125": "Citi Bank",
+              "pb_05": "Cards on Finology Select: 4",
+              "brokertype": "Cards on Finology Select: 4",
+              "mb_0": "Total Cards Issued: 2,40,148",
+              "m_pb1": "Total Cards Issued: 2,40,148",
+              "btn": "View Cards",
+              "btn_url": "https://select.finology.in/credit-card-issuer/citi-bank",
+              "_type": "item"
+            },
+            {
+              "col_11": "Federal Bank Cards on Finology Select: 1 Total Cards Issued: 12,62,333 View Cards",
+              "card": "Federal Bank Cards on Finology Select: 1 Total Cards Issued: 12,62,333 View Cards",
+              "card_body": "Federal Bank Cards on Finology Select: 1 Total Cards Issued: 12,62,333 View Cards",
+              "d_flex": "Federal Bank Cards on Finology Select: 1 Total Cards Issued: 12,62,333 View Cards",
+              "center": "Federal Bank",
+              "fs_125": "Federal Bank",
+              "pb_05": "Cards on Finology Select: 1",
+              "brokertype": "Cards on Finology Select: 1",
+              "mb_0": "Total Cards Issued: 12,62,333",
+              "m_pb1": "Total Cards Issued: 12,62,333",
+              "btn": "View Cards",
+              "btn_url": "https://select.finology.in/credit-card-issuer/federal-bank",
+              "_type": "item"
+            },
+            {
+              "col_11": "HDFC Bank Cards on Finology Select: 13 Total Cards Issued: 2,42,76,236 View Cards",
+              "card": "HDFC Bank Cards on Finology Select: 13 Total Cards Issued: 2,42,76,236 View Cards",
+              "card_body": "HDFC Bank Cards on Finology Select: 13 Total Cards Issued: 2,42,76,236 View Cards",
+              "d_flex": "HDFC Bank Cards on Finology Select: 13 Total Cards Issued: 2,42,76,236 View Cards",
+              "center": "HDFC Bank",
+              "fs_125": "HDFC Bank",
+              "pb_05": "Cards on Finology Select: 13",
+              "brokertype": "Cards on Finology Select: 13",
+              "mb_0": "Total Cards Issued: 2,42,76,236",
+              "m_pb1": "Total Cards Issued: 2,42,76,236",
+              "btn": "View Cards",
+              "btn_url": "https://select.finology.in/credit-card-issuer/hdfc-bank",
+              "_type": "item"
+            },
+            {
+              "col_11": "HSBC Bank Cards on Finology Select: 3 Total Cards Issued: 9,15,980 View Cards",
+              "card": "HSBC Bank Cards on Finology Select: 3 Total Cards Issued: 9,15,980 View Cards",
+              "card_body": "HSBC Bank Cards on Finology Select: 3 Total Cards Issued: 9,15,980 View Cards",
+              "d_flex": "HSBC Bank Cards on Finology Select: 3 Total Cards Issued: 9,15,980 View Cards",
+              "center": "HSBC Bank",
+              "fs_125": "HSBC Bank",
+              "pb_05": "Cards on Finology Select: 3",
+              "brokertype": "Cards on Finology Select: 3",
+              "mb_0": "Total Cards Issued: 9,15,980",
+              "m_pb1": "Total Cards Issued: 9,15,980",
+              "btn": "View Cards",
+              "btn_url": "https://select.finology.in/credit-card-issuer/hsbc-bank",
+              "_type": "item"
+            },
+            {
+              "col_11": "ICICI Bank Cards on Finology Select: 8 Total Cards Issued: 1,82,68,429 View Cards",
+              "card": "ICICI Bank Cards on Finology Select: 8 Total Cards Issued: 1,82,68,429 View Cards",
+              "card_body": "ICICI Bank Cards on Finology Select: 8 Total Cards Issued: 1,82,68,429 View Cards",
+              "d_flex": "ICICI Bank Cards on Finology Select: 8 Total Cards Issued: 1,82,68,429 View Cards",
+              "center": "ICICI Bank",
+              "fs_125": "ICICI Bank",
+              "pb_05": "Cards on Finology Select: 8",
+              "brokertype": "Cards on Finology Select: 8",
+              "mb_0": "Total Cards Issued: 1,82,68,429",
+              "m_pb1": "Total Cards Issued: 1,82,68,429",
+              "btn": "View Cards",
+              "btn_url": "https://select.finology.in/credit-card-issuer/icici-bank",
+              "_type": "item"
+            },
+            {
+              "col_11": "IDFC FIRST Bank Cards on Finology Select: 8 Total Cards Issued: 37,04,375 View Cards",
+              "card": "IDFC FIRST Bank Cards on Finology Select: 8 Total Cards Issued: 37,04,375 View Cards",
+              "card_body": "IDFC FIRST Bank Cards on Finology Select: 8 Total Cards Issued: 37,04,375 View Cards",
+              "d_flex": "IDFC FIRST Bank Cards on Finology Select: 8 Total Cards Issued: 37,04,375 View Cards",
+              "center": "IDFC FIRST Bank",
+              "fs_125": "IDFC FIRST Bank",
+              "pb_05": "Cards on Finology Select: 8",
+              "brokertype": "Cards on Finology Select: 8",
+              "mb_0": "Total Cards Issued: 37,04,375",
+              "m_pb1": "Total Cards Issued: 37,04,375",
+              "btn": "View Cards",
+              "btn_url": "https://select.finology.in/credit-card-issuer/idfc-first-bank",
+              "_type": "item"
+            },
+            {
+              "col_11": "IndusInd Bank Cards on Finology Select: 4 Total Cards Issued: 31,89,282 View Cards",
+              "card": "IndusInd Bank Cards on Finology Select: 4 Total Cards Issued: 31,89,282 View Cards",
+              "card_body": "IndusInd Bank Cards on Finology Select: 4 Total Cards Issued: 31,89,282 View Cards",
+              "d_flex": "IndusInd Bank Cards on Finology Select: 4 Total Cards Issued: 31,89,282 View Cards",
+              "center": "IndusInd Bank",
+              "fs_125": "IndusInd Bank",
+              "pb_05": "Cards on Finology Select: 4",
+              "brokertype": "Cards on Finology Select: 4",
+              "mb_0": "Total Cards Issued: 31,89,282",
+              "m_pb1": "Total Cards Issued: 31,89,282",
+              "btn": "View Cards",
+              "btn_url": "https://select.finology.in/credit-card-issuer/indusind-bank",
+              "_type": "item"
+            },
+            {
+              "col_11": "Kotak Bank Cards on Finology Select: 4 Total Cards Issued: 48,66,190 View Cards",
+              "card": "Kotak Bank Cards on Finology Select: 4 Total Cards Issued: 48,66,190 View Cards",
+              "card_body": "Kotak Bank Cards on Finology Select: 4 Total Cards Issued: 48,66,190 View Cards",
+              "d_flex": "Kotak Bank Cards on Finology Select: 4 Total Cards Issued: 48,66,190 View Cards",
+              "center": "Kotak Bank",
+              "fs_125": "Kotak Bank",
+              "pb_05": "Cards on Finology Select: 4",
+              "brokertype": "Cards on Finology Select: 4",
+              "mb_0": "Total Cards Issued: 48,66,190",
+              "m_pb1": "Total Cards Issued: 48,66,190",
+              "btn": "View Cards",
+              "btn_url": "https://select.finology.in/credit-card-issuer/kotak-bank",
+              "_type": "item"
+            },
+            {
+              "col_11": "RBL Bank Cards on Finology Select: 3 Total Cards Issued: 47,35,288 View Cards",
+              "card": "RBL Bank Cards on Finology Select: 3 Total Cards Issued: 47,35,288 View Cards",
+              "card_body": "RBL Bank Cards on Finology Select: 3 Total Cards Issued: 47,35,288 View Cards",
+              "d_flex": "RBL Bank Cards on Finology Select: 3 Total Cards Issued: 47,35,288 View Cards",
+              "center": "RBL Bank",
+              "fs_125": "RBL Bank",
+              "pb_05": "Cards on Finology Select: 3",
+              "brokertype": "Cards on Finology Select: 3",
+              "mb_0": "Total Cards Issued: 47,35,288",
+              "m_pb1": "Total Cards Issued: 47,35,288",
+              "btn": "View Cards",
+              "btn_url": "https://select.finology.in/credit-card-issuer/rbl-bank",
+              "_type": "item"
+            },
+            {
+              "col_11": "SBI Card Cards on Finology Select: 12 Total Cards Issued: 2,11,09,673 View Cards",
+              "card": "SBI Card Cards on Finology Select: 12 Total Cards Issued: 2,11,09,673 View Cards",
+              "card_body": "SBI Card Cards on Finology Select: 12 Total Cards Issued: 2,11,09,673 View Cards",
+              "d_flex": "SBI Card Cards on Finology Select: 12 Total Cards Issued: 2,11,09,673 View Cards",
+              "center": "SBI Card",
+              "fs_125": "SBI Card",
+              "pb_05": "Cards on Finology Select: 12",
+              "brokertype": "Cards on Finology Select: 12",
+              "mb_0": "Total Cards Issued: 2,11,09,673",
+              "m_pb1": "Total Cards Issued: 2,11,09,673",
+              "btn": "View Cards",
+              "btn_url": "https://select.finology.in/credit-card-issuer/sbi-bank",
+              "_type": "item"
+            },
+            {
+              "col_11": "Standard Chartered Bank Cards on Finology Select: 5 Total Cards Issued: 8,23,827 View Cards",
+              "card": "Standard Chartered Bank Cards on Finology Select: 5 Total Cards Issued: 8,23,827 View Cards",
+              "card_body": "Standard Chartered Bank Cards on Finology Select: 5 Total Cards Issued: 8,23,827 View Cards",
+              "d_flex": "Standard Chartered Bank Cards on Finology Select: 5 Total Cards Issued: 8,23,827 View Cards",
+              "center": "Standard Chartered Bank",
+              "fs_125": "Standard Chartered Bank",
+              "pb_05": "Cards on Finology Select: 5",
+              "brokertype": "Cards on Finology Select: 5",
+              "mb_0": "Total Cards Issued: 8,23,827",
+              "m_pb1": "Total Cards Issued: 8,23,827",
+              "btn": "View Cards",
+              "btn_url": "https://select.finology.in/credit-card-issuer/standard-chartered",
+              "_type": "item"
+            },
+            {
+              "col_11": "YES Bank Cards on Finology Select: 1 Total Cards Issued: 26,87,571 View Cards",
+              "card": "YES Bank Cards on Finology Select: 1 Total Cards Issued: 26,87,571 View Cards",
+              "card_body": "YES Bank Cards on Finology Select: 1 Total Cards Issued: 26,87,571 View Cards",
+              "d_flex": "YES Bank Cards on Finology Select: 1 Total Cards Issued: 26,87,571 View Cards",
+              "center": "YES Bank",
+              "fs_125": "YES Bank",
+              "pb_05": "Cards on Finology Select: 1",
+              "brokertype": "Cards on Finology Select: 1",
+              "mb_0": "Total Cards Issued: 26,87,571",
+              "m_pb1": "Total Cards Issued: 26,87,571",
+              "btn": "View Cards",
+              "btn_url": "https://select.finology.in/credit-card-issuer/yes-bank",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Leading Banks for Credit Cards in India",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "value": "Choose from the best credit card issuers handpicked by our experts for you."
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fs_125": "American Express",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "American Express",
       "level": "h4",
-      "text": "American Express"
+      "content": [
+        {
+          "type": "text",
+          "value": "Total Cards Issued: 14,17,026"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fs_125": "AU Small Finance Bank",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "AU Small Finance Bank",
       "level": "h4",
-      "text": "AU Small Finance Bank"
+      "content": [
+        {
+          "type": "text",
+          "value": "Total Cards Issued: 9,90,149"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fs_125": "Axis Bank",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Axis Bank",
       "level": "h4",
-      "text": "Axis Bank"
+      "content": [
+        {
+          "type": "text",
+          "value": "Total Cards Issued: 1,50,60,789"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fs_125": "Citi Bank",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Citi Bank",
       "level": "h4",
-      "text": "Citi Bank"
+      "content": [
+        {
+          "type": "text",
+          "value": "Total Cards Issued: 2,40,148"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fs_125": "Federal Bank",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Federal Bank",
       "level": "h4",
-      "text": "Federal Bank"
+      "content": [
+        {
+          "type": "text",
+          "value": "Total Cards Issued: 12,62,333"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fs_125": "HDFC Bank",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "HDFC Bank",
       "level": "h4",
-      "text": "HDFC Bank"
+      "content": [
+        {
+          "type": "text",
+          "value": "Total Cards Issued: 2,42,76,236"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fs_125": "HSBC Bank",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "HSBC Bank",
       "level": "h4",
-      "text": "HSBC Bank"
+      "content": [
+        {
+          "type": "text",
+          "value": "Total Cards Issued: 9,15,980"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fs_125": "ICICI Bank",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "ICICI Bank",
       "level": "h4",
-      "text": "ICICI Bank"
+      "content": [
+        {
+          "type": "text",
+          "value": "Total Cards Issued: 1,82,68,429"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fs_125": "IDFC FIRST Bank",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "IDFC FIRST Bank",
       "level": "h4",
-      "text": "IDFC FIRST Bank"
+      "content": [
+        {
+          "type": "text",
+          "value": "Total Cards Issued: 37,04,375"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fs_125": "IndusInd Bank",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "IndusInd Bank",
       "level": "h4",
-      "text": "IndusInd Bank"
+      "content": [
+        {
+          "type": "text",
+          "value": "Total Cards Issued: 31,89,282"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fs_125": "Kotak Bank",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Kotak Bank",
       "level": "h4",
-      "text": "Kotak Bank"
+      "content": [
+        {
+          "type": "text",
+          "value": "Total Cards Issued: 48,66,190"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fs_125": "RBL Bank",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "RBL Bank",
       "level": "h4",
-      "text": "RBL Bank"
+      "content": [
+        {
+          "type": "text",
+          "value": "Total Cards Issued: 47,35,288"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fs_125": "SBI Card",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "SBI Card",
       "level": "h4",
-      "text": "SBI Card"
+      "content": [
+        {
+          "type": "text",
+          "value": "Total Cards Issued: 2,11,09,673"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fs_125": "Standard Chartered Bank",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Standard Chartered Bank",
       "level": "h4",
-      "text": "Standard Chartered Bank"
+      "content": [
+        {
+          "type": "text",
+          "value": "Total Cards Issued: 8,23,827"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fs_125": "YES Bank",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "YES Bank",
       "level": "h4",
-      "text": "YES Bank"
+      "content": [
+        {
+          "type": "text",
+          "value": "Total Cards Issued: 26,87,571"
+        }
+      ]
     },
     {
+      "heading": "Frequently Asked Questions",
       "level": "h5",
-      "text": "Frequently Asked Questions"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "card_header": "1.  Who is the largest issuer of credit cards in India?",
+              "mb_0": "1.  Who is the largest issuer of credit cards in India?",
+              "btn": "1.  Who is the largest issuer of credit cards in India?",
+              "faq_header": "1.  Who is the largest issuer of credit cards in India?",
+              "m_fs1": "1.  Who is the largest issuer of credit cards in India?",
+              "collapse": "HDFC Bank is not only one of the largest private banks in India but also has the major market share in terms of credit card offerings. Other major issuers include ICICI Bank, SBI Cards, Axis Bank, and Citibank.",
+              "card_body": "HDFC Bank is not only one of the largest private banks in India but also has the major market share in terms of credit card offerings. Other major issuers include ICICI Bank, SBI Cards, Axis Bank, and Citibank.",
+              "faq_body": "HDFC Bank is not only one of the largest private banks in India but also has the major market share in terms of credit card offerings. Other major issuers include ICICI Bank, SBI Cards, Axis Bank, and Citibank.",
+              "p": "HDFC Bank is not only one of the largest private banks in India but also has the major market share in terms of credit card offerings. Other major issuers include ICICI Bank, SBI Cards, Axis Bank, and Citibank.",
+              "_type": "card"
+            },
+            {
+              "card_header": "2.  Which bank is best for getting a credit card?",
+              "mb_0": "2.  Which bank is best for getting a credit card?",
+              "btn": "2.  Which bank is best for getting a credit card?",
+              "faq_header": "2.  Which bank is best for getting a credit card?",
+              "m_fs1": "2.  Which bank is best for getting a credit card?",
+              "collapse": "The \"best\" bank for getting a credit card will depend on your individual needs and preferences, as well as your eligibility for the card. You may want to consider factors such as the card's rewards program, annual fees, interest rates, and credit limit when choosing a bank and a card. It may be helpful to compare credit cards and their terms and conditions from different banks to find the one that best fits your needs.",
+              "card_body": "The \"best\" bank for getting a credit card will depend on your individual needs and preferences, as well as your eligibility for the card. You may want to consider factors such as the card's rewards program, annual fees, interest rates, and credit limit when choosing a bank and a card. It may be helpful to compare credit cards and their terms and conditions from different banks to find the one that best fits your needs.",
+              "faq_body": "The \"best\" bank for getting a credit card will depend on your individual needs and preferences, as well as your eligibility for the card. You may want to consider factors such as the card's rewards program, annual fees, interest rates, and credit limit when choosing a bank and a card. It may be helpful to compare credit cards and their terms and conditions from different banks to find the one that best fits your needs.",
+              "p": "The \"best\" bank for getting a credit card will depend on your individual needs and preferences, as well as your eligibility for the card. You may want to consider factors such as the card's rewards program, annual fees, interest rates, and credit limit when choosing a bank and a card. It may be helpful to compare credit cards and their terms and conditions from different banks to find the one that best fits your needs.",
+              "_type": "card"
+            },
+            {
+              "card_header": "3.  What are the factors that affect credit card eligibility?",
+              "mb_0": "3.  What are the factors that affect credit card eligibility?",
+              "btn": "3.  What are the factors that affect credit card eligibility?",
+              "faq_header": "3.  What are the factors that affect credit card eligibility?",
+              "m_fs1": "3.  What are the factors that affect credit card eligibility?",
+              "collapse": "Several factors can affect credit card eligibility, including credit score, income, employment status, age, credit history, existing debts, and relationship with the bank.",
+              "card_body": "Several factors can affect credit card eligibility, including credit score, income, employment status, age, credit history, existing debts, and relationship with the bank.",
+              "faq_body": "Several factors can affect credit card eligibility, including credit score, income, employment status, age, credit history, existing debts, and relationship with the bank.",
+              "p": "Several factors can affect credit card eligibility, including credit score, income, employment status, age, credit history, existing debts, and relationship with the bank.",
+              "_type": "card"
+            },
+            {
+              "card_header": "4.  What do credit issuers do?",
+              "mb_0": "4.  What do credit issuers do?",
+              "btn": "4.  What do credit issuers do?",
+              "faq_header": "4.  What do credit issuers do?",
+              "m_fs1": "4.  What do credit issuers do?",
+              "collapse": "Credit card issuers are financial institutions, such as banks or credit unions, that offer credit cards to consumers. They create, distribute, and manage credit card accounts for individuals or businesses and set terms and conditions for the use of credit cards, such as interest rates, fees, and rewards programs. Credit card issuers are responsible for approving or denying applications for credit cards, as well as providing customer service and handling billing and payment processing. They also assess the risk of each individual applying for a credit card and set credit limits accordingly.",
+              "card_body": "Credit card issuers are financial institutions, such as banks or credit unions, that offer credit cards to consumers. They create, distribute, and manage credit card accounts for individuals or businesses and set terms and conditions for the use of credit cards, such as interest rates, fees, and rewards programs. Credit card issuers are responsible for approving or denying applications for credit cards, as well as providing customer service and handling billing and payment processing. They also assess the risk of each individual applying for a credit card and set credit limits accordingly.",
+              "faq_body": "Credit card issuers are financial institutions, such as banks or credit unions, that offer credit cards to consumers. They create, distribute, and manage credit card accounts for individuals or businesses and set terms and conditions for the use of credit cards, such as interest rates, fees, and rewards programs. Credit card issuers are responsible for approving or denying applications for credit cards, as well as providing customer service and handling billing and payment processing. They also assess the risk of each individual applying for a credit card and set credit limits accordingly.",
+              "p": "Credit card issuers are financial institutions, such as banks or credit unions, that offer credit cards to consumers. They create, distribute, and manage credit card accounts for individuals or businesses and set terms and conditions for the use of credit cards, such as interest rates, fees, and rewards programs. Credit card issuers are responsible for approving or denying applications for credit cards, as well as providing customer service and handling billing and payment processing. They also assess the risk of each individual applying for a credit card and set credit limits accordingly.",
+              "_type": "card"
+            },
+            {
+              "card_header": "5.  Who can issue credit cards in India?",
+              "mb_0": "5.  Who can issue credit cards in India?",
+              "btn": "5.  Who can issue credit cards in India?",
+              "faq_header": "5.  Who can issue credit cards in India?",
+              "m_fs1": "5.  Who can issue credit cards in India?",
+              "collapse": "In India, banks can issue credit cards, non-banking financial companies (NBFCs), and other authorized financial institutions that have been granted permission by the Reserve Bank of India (RBI). However, not all banks and NBFCs are authorized to issue credit cards. They must meet certain regulatory requirements and obtain necessary licenses from the RBI to be able to issue credit cards. Some of the major credit card issuers in India include the State Bank of India, HDFC Bank, ICICI Bank, Axis Bank, and Citibank.",
+              "card_body": "In India, banks can issue credit cards, non-banking financial companies (NBFCs), and other authorized financial institutions that have been granted permission by the Reserve Bank of India (RBI). However, not all banks and NBFCs are authorized to issue credit cards. They must meet certain regulatory requirements and obtain necessary licenses from the RBI to be able to issue credit cards. Some of the major credit card issuers in India include the State Bank of India, HDFC Bank, ICICI Bank, Axis Bank, and Citibank.",
+              "faq_body": "In India, banks can issue credit cards, non-banking financial companies (NBFCs), and other authorized financial institutions that have been granted permission by the Reserve Bank of India (RBI). However, not all banks and NBFCs are authorized to issue credit cards. They must meet certain regulatory requirements and obtain necessary licenses from the RBI to be able to issue credit cards. Some of the major credit card issuers in India include the State Bank of India, HDFC Bank, ICICI Bank, Axis Bank, and Citibank.",
+              "p": "In India, banks can issue credit cards, non-banking financial companies (NBFCs), and other authorized financial institutions that have been granted permission by the Reserve Bank of India (RBI). However, not all banks and NBFCs are authorized to issue credit cards. They must meet certain regulatory requirements and obtain necessary licenses from the RBI to be able to issue credit cards. Some of the major credit card issuers in India include the State Bank of India, HDFC Bank, ICICI Bank, Axis Bank, and Citibank.",
+              "_type": "card"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "1.  Who is the largest issuer of credit cards in India?",
       "level": "h5",
-      "text": "1.  Who is the largest issuer of credit cards in India?"
+      "content": [
+        {
+          "type": "text",
+          "value": "HDFC Bank is not only one of the largest private banks in India but also has the major market share in terms of credit card offerings. Other major issuers include ICICI Bank, SBI Cards, Axis Bank, and Citibank."
+        }
+      ]
     },
     {
+      "heading": "2.  Which bank is best for getting a credit card?",
       "level": "h5",
-      "text": "2.  Which bank is best for getting a credit card?"
+      "content": [
+        {
+          "type": "text",
+          "value": "The \"best\" bank for getting a credit card will depend on your individual needs and preferences, as well as your eligibility for the card. You may want to consider factors such as the card's rewards program, annual fees, interest rates, and credit limit when choosing a bank and a card. It may be helpful to compare credit cards and their terms and conditions from different banks to find the one that best fits your needs."
+        }
+      ]
     },
     {
+      "heading": "3.  What are the factors that affect credit card eligibility?",
       "level": "h5",
-      "text": "3.  What are the factors that affect credit card eligibility?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Several factors can affect credit card eligibility, including credit score, income, employment status, age, credit history, existing debts, and relationship with the bank."
+        }
+      ]
     },
     {
+      "heading": "4.  What do credit issuers do?",
       "level": "h5",
-      "text": "4.  What do credit issuers do?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Credit card issuers are financial institutions, such as banks or credit unions, that offer credit cards to consumers. They create, distribute, and manage credit card accounts for individuals or businesses and set terms and conditions for the use of credit cards, such as interest rates, fees, and rewards programs. Credit card issuers are responsible for approving or denying applications for credit cards, as well as providing customer service and handling billing and payment processing. They also assess the risk of each individual applying for a credit card and set credit limits accordingly."
+        }
+      ]
     },
     {
+      "heading": "5.  Who can issue credit cards in India?",
       "level": "h5",
-      "text": "5.  Who can issue credit cards in India?"
+      "content": [
+        {
+          "type": "text",
+          "value": "In India, banks can issue credit cards, non-banking financial companies (NBFCs), and other authorized financial institutions that have been granted permission by the Reserve Bank of India (RBI). However, not all banks and NBFCs are authorized to issue credit cards. They must meet certain regulatory requirements and obtain necessary licenses from the RBI to be able to issue credit cards. Some of the major credit card issuers in India include the State Bank of India, HDFC Bank, ICICI Bank, Axis Bank, and Citibank."
+        },
+        {
+          "type": "text",
+          "value": "Select understands market trends and users' temperaments. That's why you can never go wrong with it."
+        },
+        {
+          "type": "block_list",
+          "block_type": "col_6",
+          "items": [
+            {
+              "text_white": "Finology",
+              "d_block": "Finology Subscriptions",
+              "d_block_url": "https://insider.finology.in",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Select",
+              "d_block": "Find My Broker",
+              "d_block_url": "https://select.finology.in/app/account/my-rewards",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Credit Card",
+              "d_block": "Application Status",
+              "d_block_url": "https://select.finology.in/credit-card-application-status",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Help",
+              "d_block": "Stock Market Glossary",
+              "d_block_url": "https://select.finology.in/broker/faq",
+              "_type": "col_6"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Help",
       "level": "h5",
-      "text": "Finology"
+      "content": [
+        {
+          "type": "text",
+          "value": "Follow us:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "small",
+          "items": [
+            {
+              "strong": "Investment Advisory Disclosure:",
+              "_type": "small"
+            }
+          ]
+        }
+      ]
     },
     {
-      "level": "h5",
-      "text": "Select"
-    },
-    {
-      "level": "h5",
-      "text": "Credit Card"
-    },
-    {
-      "level": "h5",
-      "text": "Help"
-    },
-    {
+      "heading": "Why Select?",
       "level": "h6",
-      "text": "Why Select?"
-    }
-  ],
-  "paragraphs": [
-    "Explore the limitless benefits, cashback and rewards that our Featured Credit Card Issuers have to offer so that every time you spend, you earn! Making an informed choice to select the right card can get you to achieve your aspirations quicker! So, Take control of your finances by finding your perfect credit card issuer match today.",
-    "Choose from the best credit card issuers handpicked by our experts for you.",
-    "Total Cards Issued: 14,17,026",
-    "Total Cards Issued: 9,90,149",
-    "Total Cards Issued: 1,50,60,789",
-    "Total Cards Issued: 2,40,148",
-    "Total Cards Issued: 12,62,333",
-    "Total Cards Issued: 2,42,76,236",
-    "Total Cards Issued: 9,15,980",
-    "Total Cards Issued: 1,82,68,429",
-    "Total Cards Issued: 37,04,375",
-    "Total Cards Issued: 31,89,282",
-    "Total Cards Issued: 48,66,190",
-    "Total Cards Issued: 47,35,288",
-    "Total Cards Issued: 2,11,09,673",
-    "Total Cards Issued: 8,23,827",
-    "Total Cards Issued: 26,87,571",
-    "HDFC Bank is not only one of the largest private banks in India but also has the major market share in terms of credit card offerings. Other major issuers include ICICI Bank, SBI Cards, Axis Bank, and Citibank.",
-    "The \"best\" bank for getting a credit card will depend on your individual needs and preferences, as well as your eligibility for the card. You may want to consider factors such as the card's rewards program, annual fees, interest rates, and credit limit when choosing a bank and a card. It may be helpful to compare credit cards and their terms and conditions from different banks to find the one that best fits your needs.",
-    "Several factors can affect credit card eligibility, including credit score, income, employment status, age, credit history, existing debts, and relationship with the bank.",
-    "Credit card issuers are financial institutions, such as banks or credit unions, that offer credit cards to consumers. They create, distribute, and manage credit card accounts for individuals or businesses and set terms and conditions for the use of credit cards, such as interest rates, fees, and rewards programs. Credit card issuers are responsible for approving or denying applications for credit cards, as well as providing customer service and handling billing and payment processing. They also assess the risk of each individual applying for a credit card and set credit limits accordingly.",
-    "In India, banks can issue credit cards, non-banking financial companies (NBFCs), and other authorized financial institutions that have been granted permission by the Reserve Bank of India (RBI). However, not all banks and NBFCs are authorized to issue credit cards. They must meet certain regulatory requirements and obtain necessary licenses from the RBI to be able to issue credit cards. Some of the major credit card issuers in India include the State Bank of India, HDFC Bank, ICICI Bank, Axis Bank, and Citibank.",
-    "Select understands market trends and users' temperaments. That's why you can never go wrong with it.",
-    "Follow us:",
-    "Informed decision-making on your part is Select's utmost priority. That's why it works as a one-stop shop with multiple money-saving verticals for you. With credible data, technically advanced tools and independent reviews, Select eases the selection process in your major money matters.",
-    "Investment Advisory Disclosure:",
-    "In terms of the regulatory requirements, you as a user can either avail of our distribution/facilitation services or investment advisory services and not both. The Company shall make all endeavours to ensure segregation of the distribution and advisory activities by not offering both to the same user by placing appropriate post-login disablement/accessibility blocking checks on the website.",
-    "However, as a user, it is your responsibility not to subscribe to / avail of the distribution services of this platform in case any of the following is a user of our group company’s product “Finology Reserve” -",
-    "• You yourself;",
-    "• Your dependent family member (i.e. your spouse, parents or children who invest using your money); or",
-    "• family members on whom you are dependent (i.e. spouse, parents or children whose money you invest)",
-    "At any point in time, if it is found that you have been availing services of “SELECT” and ”RESERVE” or any other advisory product, together in any of the manner specified above, then in that case the company (including its group companies) have the sole right to decide upon stopping any one service immediately.",
-    "Select is a platform of Finology Technologies Private Limited.| © 2026 All Rights Reserved. Disclaimer | Terms | Privacy"
-  ],
-  "links": [
-    {
-      "text": null,
-      "href": "https://select.finology.in/"
-    },
-    {
-      "text": "All Stock Brokers",
-      "href": "https://select.finology.in/broker"
-    },
-    {
-      "text": "Find My Broker",
-      "href": "https://select.finology.in/broker/find"
-    },
-    {
-      "text": "Broker Comparison",
-      "href": "https://select.finology.in/broker/compare"
-    },
-    {
-      "text": "Brokerage Calculators",
-      "href": "https://select.finology.in/broker/calculator"
-    },
-    {
-      "text": "Demat Account",
-      "href": "https://select.finology.in/broker/demat-account-opening"
-    },
-    {
-      "text": "Brokerage Comparison",
-      "href": "https://select.finology.in/broker/brokerage-comparison"
-    },
-    {
-      "text": "Broker Customer Reviews",
-      "href": "https://select.finology.in/broker/broker-customer-reviews"
-    },
-    {
-      "text": "Stock Market Glossary",
-      "href": "https://select.finology.in/broker/glossary"
-    },
-    {
-      "text": "All Credit Cards",
-      "href": "https://select.finology.in/credit-card"
-    },
-    {
-      "text": "Card Genie",
-      "href": "https://select.finology.in/card-genie"
-    },
-    {
-      "text": "Card Issuers",
-      "href": "https://select.finology.in/credit-card-issuer"
-    },
-    {
-      "text": "Card Comparison",
-      "href": "https://select.finology.in/compare-credit-card"
-    },
-    {
-      "text": "Application Status",
-      "href": "https://select.finology.in/credit-card-application-status"
-    },
-    {
-      "text": "Credit Card Calculators",
-      "href": "https://select.finology.in/credit-card/calculators"
-    },
-    {
-      "text": "Credit Card Glossary",
-      "href": "https://select.finology.in/credit-card-glossary"
-    },
-    {
-      "text": "Check Credit Score",
-      "href": "https://select.finology.in/check-credit-score"
-    },
-    {
-      "text": "Discover",
-      "href": "https://select.finology.in/articles"
-    },
-    {
-      "text": "Account",
-      "href": "https://select.finology.in/app/account/my-brokers"
-    },
-    {
-      "text": "Select",
-      "href": "https://select.finology.in"
-    },
-    {
-      "text": "American Express Cards on Finology Select: 6 Total Cards Issued: 14,17,026 View Cards",
-      "href": "https://select.finology.in/credit-card-issuer/american-express"
-    },
-    {
-      "text": "AU Small Finance Bank Cards on Finology Select: 6 Total Cards Issued: 9,90,149 View Cards",
-      "href": "https://select.finology.in/credit-card-issuer/au-small-finance-bank"
-    },
-    {
-      "text": "Axis Bank Cards on Finology Select: 15 Total Cards Issued: 1,50,60,789 View Cards",
-      "href": "https://select.finology.in/credit-card-issuer/axis-bank"
-    },
-    {
-      "text": "Citi Bank Cards on Finology Select: 4 Total Cards Issued: 2,40,148 View Cards",
-      "href": "https://select.finology.in/credit-card-issuer/citi-bank"
-    },
-    {
-      "text": "Federal Bank Cards on Finology Select: 1 Total Cards Issued: 12,62,333 View Cards",
-      "href": "https://select.finology.in/credit-card-issuer/federal-bank"
-    },
-    {
-      "text": "HDFC Bank Cards on Finology Select: 13 Total Cards Issued: 2,42,76,236 View Cards",
-      "href": "https://select.finology.in/credit-card-issuer/hdfc-bank"
-    },
-    {
-      "text": "HSBC Bank Cards on Finology Select: 3 Total Cards Issued: 9,15,980 View Cards",
-      "href": "https://select.finology.in/credit-card-issuer/hsbc-bank"
-    },
-    {
-      "text": "ICICI Bank Cards on Finology Select: 8 Total Cards Issued: 1,82,68,429 View Cards",
-      "href": "https://select.finology.in/credit-card-issuer/icici-bank"
-    },
-    {
-      "text": "IDFC FIRST Bank Cards on Finology Select: 8 Total Cards Issued: 37,04,375 View Cards",
-      "href": "https://select.finology.in/credit-card-issuer/idfc-first-bank"
-    },
-    {
-      "text": "IndusInd Bank Cards on Finology Select: 4 Total Cards Issued: 31,89,282 View Cards",
-      "href": "https://select.finology.in/credit-card-issuer/indusind-bank"
-    },
-    {
-      "text": "Kotak Bank Cards on Finology Select: 4 Total Cards Issued: 48,66,190 View Cards",
-      "href": "https://select.finology.in/credit-card-issuer/kotak-bank"
-    },
-    {
-      "text": "RBL Bank Cards on Finology Select: 3 Total Cards Issued: 47,35,288 View Cards",
-      "href": "https://select.finology.in/credit-card-issuer/rbl-bank"
-    },
-    {
-      "text": "SBI Card Cards on Finology Select: 12 Total Cards Issued: 2,11,09,673 View Cards",
-      "href": "https://select.finology.in/credit-card-issuer/sbi-bank"
-    },
-    {
-      "text": "Standard Chartered Bank Cards on Finology Select: 5 Total Cards Issued: 8,23,827 View Cards",
-      "href": "https://select.finology.in/credit-card-issuer/standard-chartered"
-    },
-    {
-      "text": "YES Bank Cards on Finology Select: 1 Total Cards Issued: 26,87,571 View Cards",
-      "href": "https://select.finology.in/credit-card-issuer/yes-bank"
-    },
-    {
-      "text": "Finology Subscriptions",
-      "href": "https://www.finology.in/subscribe"
-    },
-    {
-      "text": "Recipe",
-      "href": "https://recipe.finology.in"
-    },
-    {
-      "text": "Quest",
-      "href": "https://quest.finology.in"
-    },
-    {
-      "text": "Ticker",
-      "href": "https://ticker.finology.in"
-    },
-    {
-      "text": "Insider",
-      "href": "https://insider.finology.in"
-    },
-    {
-      "text": "My Rewards",
-      "href": "https://select.finology.in/app/account/my-rewards"
-    },
-    {
-      "text": "Methodology",
-      "href": "https://select.finology.in/methodology"
-    },
-    {
-      "text": "FAQs",
-      "href": "https://select.finology.in/broker/faq"
-    },
-    {
-      "text": null,
-      "href": "https://twitter.com/Select_Finology"
-    },
-    {
-      "text": null,
-      "href": "https://facebook.com/myfinology"
-    },
-    {
-      "text": null,
-      "href": "https://www.instagram.com/select_finology/"
-    },
-    {
-      "text": null,
-      "href": "https://youtube.com/pranjalkamra"
-    },
-    {
-      "text": "Disclaimer",
-      "href": "https://select.finology.in/disclaimer"
-    },
-    {
-      "text": "Terms",
-      "href": "https://www.finology.in/terms"
-    },
-    {
-      "text": "Privacy",
-      "href": "https://www.finology.in/privacy"
+      "content": [
+        {
+          "type": "text",
+          "value": "Informed decision-making on your part is Select's utmost priority. That's why it works as a one-stop shop with multiple money-saving verticals for you. With credible data, technically advanced tools and independent reviews, Select eases the selection process in your major money matters."
+        },
+        {
+          "type": "text",
+          "value": "Investment Advisory Disclosure:"
+        },
+        {
+          "type": "text",
+          "value": "In terms of the regulatory requirements, you as a user can either avail of our distribution/facilitation services or investment advisory services and not both. The Company shall make all endeavours to ensure segregation of the distribution and advisory activities by not offering both to the same user by placing appropriate post-login disablement/accessibility blocking checks on the website."
+        },
+        {
+          "type": "text",
+          "value": "However, as a user, it is your responsibility not to subscribe to / avail of the distribution services of this platform in case any of the following is a user of our group company’s product “Finology Reserve” -"
+        },
+        {
+          "type": "text",
+          "value": "• You yourself;"
+        },
+        {
+          "type": "text",
+          "value": "• Your dependent family member (i.e. your spouse, parents or children who invest using your money); or"
+        },
+        {
+          "type": "text",
+          "value": "• family members on whom you are dependent (i.e. spouse, parents or children whose money you invest)"
+        },
+        {
+          "type": "text",
+          "value": "At any point in time, if it is found that you have been availing services of “SELECT” and ”RESERVE” or any other advisory product, together in any of the manner specified above, then in that case the company (including its group companies) have the sole right to decide upon stopping any one service immediately."
+        },
+        {
+          "type": "text",
+          "value": "Select is a platform of Finology Technologies Private Limited.| © 2026 All Rights Reserved. Disclaimer | Terms | Privacy"
+        }
+      ]
     }
   ],
   "images": [
-    {
-      "alt": null,
-      "src": "https://www.facebook.com/tr?id=230598415012625&ev=PageView&noscript=1"
-    },
     {
       "alt": null,
       "src": "https://select.finology.in/images/New-Select-Logo.svg?v=YBEVj54F0AmQi38ASk_Cr9CRQR3-kI-wBq2BgkwUzYI"
@@ -444,27 +898,6 @@
     }
   ],
   "tables": [],
-  "lists": [
-    {
-      "type": "ul",
-      "items": [
-        "Home (current)",
-        "Brokers All Stock Brokers Find My Broker Broker Comparison Brokerage Calculators Demat Account Brokerage Comparison Broker Customer Reviews Stock Market Glossary",
-        "Credit Cards All Credit Cards Card Genie Card Issuers Card Comparison Application Status Credit Card Calculators Credit Card Glossary Check Credit Score",
-        "Discover",
-        "Account"
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Select >",
-        "Credit Card Issuers"
-      ]
-    }
-  ],
-  "structured_data": [
-    "{\r\n\t\t\t\t\"@context\": \"https://schema.org\",\r\n\t\t\t\t\"@type\": \"WebPage\",\r\n\t\t\t\t\"name\": \"Credit Card Banks in India: Check Top Credit Cards\",\r\n\t\t\t\t\"description\": \"Compare and explore the top credit card banks in India. Compare features, benefits, eligibility, and rewards to find the perfect card.\",\r\n\t\t\t\t\"url\": \"https://select.finology.in/credit-card-issuer\",\r\n\t\t\t\t\"publisher\": {\r\n\t\t\t\t\t\"@type\": \"Organization\",\r\n\t\t\t\t\t\"name\": \"Finology Select\",\r\n\t\t\t\t\t\"url\": \"https://select.finology.in/\",\r\n\t\t\t\t\t\"logo\": {\r\n\t\t\t\t\t\t\"@type\": \"ImageObject\",\r\n\t\t\t\t\t\t\"contentUrl\": \"https://select.finology.in/images/New-Select-Logo.svg\"\r\n\t\t\t\t\t}\r\n\t\t\t\t}\r\n\t\t\t}"
-  ],
-  "canonical_url": "https://select.finology.in/credit-card-issuer"
+  "structured_data": [],
+  "canonical_url": null
 }

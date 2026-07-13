@@ -1,0 +1,54 @@
+2026-07-13 17:58:27 [INFO] axis.bank.in — === Starting crawl: https://www.axis.bank.in/cards/credit-card ===
+2026-07-13 17:58:27 [INFO] axis.bank.in — Crawl delay: 1.0 s
+2026-07-13 17:58:27 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/cards/credit-card
+2026-07-13 17:58:29 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/
+2026-07-13 17:58:29 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/business-banking
+2026-07-13 17:58:29 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/nri
+2026-07-13 17:58:29 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/burgundy-private
+2026-07-13 17:58:29 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/burgundy
+2026-07-13 17:58:30 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/priority-banking-program
+2026-07-13 17:58:32 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/corporate
+2026-07-13 17:58:32 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/agri-and-rural
+2026-07-13 17:58:32 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/ibu-gift-city
+2026-07-13 17:58:32 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/about-us/dil-se-open
+2026-07-13 17:58:33 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/about-us
+2026-07-13 17:58:33 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/hindi
+2026-07-13 17:58:35 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/bank-smart/open-by-axis-bank
+2026-07-13 17:58:35 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/forex-card-login
+2026-07-13 17:58:36 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/Ibu-gift-city
+2026-07-13 17:58:36 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts
+2026-07-13 17:58:37 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/digital-savings-account
+2026-07-13 17:58:37 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/savings-account
+2026-07-13 17:58:38 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/salary-account/digital-salary-account
+2026-07-13 17:58:39 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/salary-account
+2026-07-13 17:58:39 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/business-banking/digital-current-account
+2026-07-13 17:58:40 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/business-banking/current-account
+2026-07-13 17:58:40 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/nri/nri-accounts
+2026-07-13 17:58:41 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/savings-account/trust-ngo-institutional-savings-account
+2026-07-13 17:58:42 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/safe-deposit-locker
+2026-07-13 17:58:42 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/safe-custody
+2026-07-13 17:58:42 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/pension-disbursement-account
+2026-07-13 17:58:42 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/banking-programs
+2026-07-13 17:58:43 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/savings-account/easy-access-digital-savings-account
+2026-07-13 17:58:44 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/savings-account/priority-digital-savings-account
+2026-07-13 17:58:44 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/savings-account/burgundy-digital-savings-account
+2026-07-13 17:58:45 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/savings-account/liberty-digital-savings-account
+2026-07-13 17:58:46 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/savings-account/prestige-digital-savings-account
+2026-07-13 17:58:46 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/savings-account/amaze-zero-balance-savings-account
+2026-07-13 17:58:47 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/savings-account/savings-account-interest-rate
+2026-07-13 17:58:47 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/savings-account/easy-access-savings-account
+2026-07-13 17:58:47 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/savings-account/liberty-savings-account
+2026-07-13 17:58:48 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/savings-account/sahaj-savings-account
+2026-07-13 17:58:49 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/savings-account/sampann-savings-account
+2026-07-13 17:58:49 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/savings-account/prestige-savings-account
+2026-07-13 17:58:50 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/savings-account/arise-women-savings-account
+2026-07-13 17:58:50 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/savings-account/senior-privilege-savings-account
+2026-07-13 17:58:51 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/savings-account/future-stars-savings-account
+2026-07-13 17:58:51 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/savings-account/basic-savings-bank-deposit-account
+2026-07-13 17:58:51 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/savings-account/pension-savings-account
+2026-07-13 17:58:52 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/salary-account/easy-access-salary-account
+2026-07-13 17:58:53 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/salary-account/liberty-salary-account
+2026-07-13 17:58:53 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/salary-account/prestige-salary-account
+2026-07-13 17:58:53 [INFO] axis.bank.in — Scraping: https://www.axis.bank.in/accounts/salary-account/priority-salary-account
+2026-07-13 17:58:56 [INFO] axis.bank.in — Saved combined JSON → output/axis.bank.in/website_data.json
+2026-07-13 17:58:56 [INFO] axis.bank.in — === Crawl complete: axis.bank.in | scraped=50, failed=0 ===

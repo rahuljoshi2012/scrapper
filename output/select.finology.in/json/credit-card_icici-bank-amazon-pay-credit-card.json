@@ -1,503 +1,2074 @@
 {
   "url": "https://select.finology.in/credit-card/icici-bank-amazon-pay-credit-card",
-  "title": "Amazon Pay ICICI Credit Card - Features, Benefits, & Charges",
+  "title": null,
   "meta": {
-    "description": "A lifetime-free credit card issued by ICICI Bank in association with Amazon Pay (India) Private Limited and Visa. It is designed to reward every purchase in the form of Amazon Pay. Apply now!",
-    "keywords": "amazon icici credit card, amazon pay icici credit card, icici amazon credit card, icici amazon pay credit card, amazon pay icici bank credit card, icici bank amazon pay credit card, amazon icici credit card apply, amazon icici card, amazon pay icici credit card apply, amazon icici bank credit card, apply amazon pay icici credit card, icici bank amazon credit card, icici credit card amazon pay, amazon pay icici credit card login, amazon pay icici, amazon icici credit card status, amazon pay icici credit card status, icici amazon card, icici amazon credit card apply, icici credit card amazon, apply icici amazon credit card, apply for amazon pay icici credit card, apply amazon icici credit card, apply for icici amazon credit card, amazon icici credit card offers, amazon icici credit card apply online, icici credit card apply amazon, amazon credit card icici",
+    "description": null,
+    "keywords": null,
     "author": null,
     "robots": null,
-    "viewport": "width=device-width, initial-scale=1",
-    "og": {
-      "url": "https://select.finology.in/credit-card/icici-bank-amazon-pay-credit-card",
-      "type": "website",
-      "title": "Amazon Pay ICICI Bank Credit Card",
-      "description": null,
-      "image": "https://d3po6s2ufk88fh.cloudfront.net/1000x0/filters:format(webp)/Select/CreditCards/e02859f31bcd42eeb3cce06d11ba8568.png"
-    },
-    "twitter": {
-      "card": "summary",
-      "url": "https://select.finology.in/credit-card/icici-bank-amazon-pay-credit-card",
-      "title": "Amazon Pay ICICI Bank Credit Card",
-      "description": null,
-      "image": "https://d3po6s2ufk88fh.cloudfront.net/1000x0/filters:format(webp)/Select/CreditCards/e02859f31bcd42eeb3cce06d11ba8568.png"
-    }
+    "og": {},
+    "twitter": {}
   },
-  "headings": [
+  "sections": [
     {
+      "heading": "Main",
       "level": "h1",
-      "text": "Amazon Pay ICICI Bank Credit Card"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "dropdown",
+          "items": [
+            {
+              "nav_link_dropdown": "Brokers",
+              "dropdown_menu": "All Stock Brokers Find My Broker Broker Comparison Brokerage Calculators Demat Account Brokerage Comparison Broker Customer Reviews Stock Market Glossary",
+              "dropdown_item": "Broker Customer Reviews",
+              "dropdown_item_url": "https://select.finology.in/broker/glossary",
+              "_type": "dropdown"
+            },
+            {
+              "nav_link_dropdown": "Credit Cards",
+              "dropdown_menu": "All Credit Cards Card Genie Card Issuers Card Comparison Application Status Credit Card Calculators Credit Card Glossary Check Credit Score",
+              "dropdown_item": "Credit Card Calculators",
+              "dropdown_item_url": "https://select.finology.in/check-credit-score",
+              "_type": "dropdown"
+            },
+            {
+              "nav_link": "Account",
+              "nav_link_url": "https://select.finology.in/app/account/my-brokers",
+              "_type": "dropdown"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "col_12",
+          "items": [
+            {
+              "card": "Amazon Pay ICICI Bank Credit Card (4.7) Co-Branded Best For: Cashback From Powered By 168 Imagine a credit card that rewards you every time you pay, a card that sets no limits to your celebration. Well, don't just limit it to your imagination because Amazon Pay ICICI Credit Card lets you earn 5% cashback on Amazon if you are a Prime member, 3% if you're not a Prime member and 1% on international transactions as well. And guess what? This cashback credit card is absolutely free for a lifetime. 🤩 To know more, keep reading below! Check CIBIL Score",
+              "card_body": "Amazon Pay ICICI Bank Credit Card (4.7) Co-Branded Best For: Cashback From Powered By 168 Imagine a credit card that rewards you every time you pay, a card that sets no limits to your celebration. Well, don't just limit it to your imagination because Amazon Pay ICICI Credit Card lets you earn 5% cashback on Amazon if you are a Prime member, 3% if you're not a Prime member and 1% on international transactions as well. And guess what? This cashback credit card is absolutely free for a lifetime. 🤩 To know more, keep reading below! Check CIBIL Score",
+              "no_gutters": "Imagine a credit card that rewards you every time you pay, a card that sets no limits to your celebration. Well, don't just limit it to your imagination because Amazon Pay ICICI Credit Card lets you earn 5% cashback on Amazon if you are a Prime member, 3% if you're not a Prime member and 1% on international transactions as well. And guess what? This cashback credit card is absolutely free for a lifetime. 🤩 To know more, keep reading below! Check CIBIL Score",
+              "col_12": "Amazon Pay ICICI Bank Credit Card (4.7) Co-Branded Best For: Cashback From Powered By 168",
+              "cardname": "Amazon Pay ICICI Bank Credit Card",
+              "stars": "(4.7)",
+              "small": "(4.7)",
+              "d_flex": "Co-Branded Best For: Cashback From Powered By 168",
+              "badge": "Best For: Cashback",
+              "mb_3": "From",
+              "div": "Powered By",
+              "actions": "168",
+              "text_danger": "168",
+              "mt_1": "Imagine a credit card that rewards you every time you pay, a card that sets no limits to your celebration. Well, don't just limit it to your imagination because Amazon Pay ICICI Credit Card lets you earn 5% cashback on Amazon if you are a Prime member, 3% if you're not a Prime member and 1% on international transactions as well. And guess what? This cashback credit card is absolutely free for a lifetime. 🤩 To know more, keep reading below!",
+              "btn": "Check CIBIL Score",
+              "btn_url": "https://select.finology.in/check-credit-score/cibil",
+              "d_none": "Score",
+              "_type": "col_12"
+            },
+            {
+              "card": "Features and Benefits Aspects that make spending using this card lit as the sun! Welcome Bonus Travel Fuel Rewards Shopping Cashback Dining Insurance Interest Lounge",
+              "card_body": "Features and Benefits Aspects that make spending using this card lit as the sun! Welcome Bonus Travel Fuel Rewards Shopping Cashback Dining Insurance Interest Lounge",
+              "mb_2": "Features and Benefits",
+              "sectiondesc": "Aspects that make spending using this card lit as the sun!",
+              "no_gutters": "Welcome Bonus Travel Fuel Rewards Shopping Cashback Dining Insurance Interest Lounge",
+              "col_12": "Welcome Bonus Travel Fuel Rewards Shopping Cashback Dining Insurance Interest Lounge",
+              "mr_3": "Welcome Bonus",
+              "ml_0": "Welcome Bonus",
+              "div": "Lounge",
+              "_type": "col_12"
+            },
+            {
+              "swiper": "Welcome Bonus For Prime users , rewards worth ₹2,000. For Non-Prime Users , rewards worth ₹1500 + 3 months Amazon Prime Membership Fuel Surcharge 1% fuel fee waiver at all Indian gas stations, provided the transaction size does not exceed ₹4,000 . 5% cashback on the user’s first gasoline purchase of the month. A minimum purchase of ₹2,000 is necessary to take advantage of the deal, and the maximum monthly reward is ₹150 . Cashback Benefit 5% cashback on transactions made at  Amazon for Prime members. 3% cashback on transactions for Non-Amazon Prime members. 2% cashback on transacting at over 100 Amazon Pay merchant partners on using this card on Amazon Pay. 1% cashback on all other payments. Dining Benefit As part of ICICI Bank’s Culinary Treats program , this card saves users at least 15% on bill payments at all partner restaurants. Reward Points 1 Reward Point = ₹1 Reward Points transferred as cashback to Amazon Pay balance. No expiry date of Reward Points. No minimum amount is required for reward redemption.",
+              "swiper_wrapper": "Welcome Bonus For Prime users , rewards worth ₹2,000. For Non-Prime Users , rewards worth ₹1500 + 3 months Amazon Prime Membership Fuel Surcharge 1% fuel fee waiver at all Indian gas stations, provided the transaction size does not exceed ₹4,000 . 5% cashback on the user’s first gasoline purchase of the month. A minimum purchase of ₹2,000 is necessary to take advantage of the deal, and the maximum monthly reward is ₹150 . Cashback Benefit 5% cashback on transactions made at  Amazon for Prime members. 3% cashback on transactions for Non-Amazon Prime members. 2% cashback on transacting at over 100 Amazon Pay merchant partners on using this card on Amazon Pay. 1% cashback on all other payments. Dining Benefit As part of ICICI Bank’s Culinary Treats program , this card saves users at least 15% on bill payments at all partner restaurants. Reward Points 1 Reward Point = ₹1 Reward Points transferred as cashback to Amazon Pay balance. No expiry date of Reward Points. No minimum amount is required for reward redemption.",
+              "swiper_slide": "Fuel Surcharge 1% fuel fee waiver at all Indian gas stations, provided the transaction size does not exceed ₹4,000 . 5% cashback on the user’s first gasoline purchase of the month. A minimum purchase of ₹2,000 is necessary to take advantage of the deal, and the maximum monthly reward is ₹150 .",
+              "col_12": "Fuel Surcharge 1% fuel fee waiver at all Indian gas stations, provided the transaction size does not exceed ₹4,000 . 5% cashback on the user’s first gasoline purchase of the month. A minimum purchase of ₹2,000 is necessary to take advantage of the deal, and the maximum monthly reward is ₹150 .",
+              "mt_1": "Cashback Benefit",
+              "card_scroll": "1% fuel fee waiver at all Indian gas stations, provided the transaction size does not exceed ₹4,000 . 5% cashback on the user’s first gasoline purchase of the month. A minimum purchase of ₹2,000 is necessary to take advantage of the deal, and the maximum monthly reward is ₹150 .",
+              "ul": "5% cashback on transactions made at  Amazon for Prime members. 3% cashback on transactions for Non-Amazon Prime members. 2% cashback on transacting at over 100 Amazon Pay merchant partners on using this card on Amazon Pay. 1% cashback on all other payments.",
+              "li": "2% cashback on transacting at over 100 Amazon Pay merchant partners on using this card on Amazon Pay.",
+              "strong": "3 months Amazon Prime Membership",
+              "p": "5% cashback on the user’s first gasoline purchase of the month. A minimum purchase of ₹2,000 is necessary to take advantage of the deal, and the maximum monthly reward is ₹150 .",
+              "a": "Culinary Treats program",
+              "a_url": "https://www.icicibank.com/offers/categories/category-listing/dining-offers",
+              "_type": "col_12"
+            },
+            {
+              "card": "Fee and Charges Think of these as small investments to keep your credit card running smoothly. Charges Joining Fee Free Annual Fee Free Annual Percentage Rate 42% Add-on Card Fee Free Minimum Repayment Amount 5% Cash Withdrawal Fee 2.50% Cash Advance Limit NA Card Replacement Fee ₹100 Foreign Transaction Fee 3.50% Over Limit Penalty 2.50% Fuel Transaction Surcharge 1% Reward Point Value ₹1 Late Payment Charges Balance below  ₹100 ₹ 0 Balance from ₹100 to ₹500 ₹ 100 Balance from ₹501 to ₹5000 ₹500 Balance from ₹5001 to ₹10000 ₹ 750 Balance from ₹10001 to ₹25000 ₹ 900 Balance from ₹25001 to ₹50000 ₹ 1000 Balance more than ₹50000 ₹ 1200",
+              "card_body": "Fee and Charges Think of these as small investments to keep your credit card running smoothly. Charges Joining Fee Free Annual Fee Free Annual Percentage Rate 42% Add-on Card Fee Free Minimum Repayment Amount 5% Cash Withdrawal Fee 2.50% Cash Advance Limit NA Card Replacement Fee ₹100 Foreign Transaction Fee 3.50% Over Limit Penalty 2.50% Fuel Transaction Surcharge 1% Reward Point Value ₹1 Late Payment Charges Balance below  ₹100 ₹ 0 Balance from ₹100 to ₹500 ₹ 100 Balance from ₹501 to ₹5000 ₹500 Balance from ₹5001 to ₹10000 ₹ 750 Balance from ₹10001 to ₹25000 ₹ 900 Balance from ₹25001 to ₹50000 ₹ 1000 Balance more than ₹50000 ₹ 1200",
+              "no_gutters": "Charges Joining Fee Free Annual Fee Free Annual Percentage Rate 42% Add-on Card Fee Free Minimum Repayment Amount 5% Cash Withdrawal Fee 2.50% Cash Advance Limit NA Card Replacement Fee ₹100 Foreign Transaction Fee 3.50% Over Limit Penalty 2.50% Fuel Transaction Surcharge 1% Reward Point Value ₹1 Late Payment Charges Balance below  ₹100 ₹ 0 Balance from ₹100 to ₹500 ₹ 100 Balance from ₹501 to ₹5000 ₹500 Balance from ₹5001 to ₹10000 ₹ 750 Balance from ₹10001 to ₹25000 ₹ 900 Balance from ₹25001 to ₹50000 ₹ 1000 Balance more than ₹50000 ₹ 1200",
+              "d_md_flex": "Fee and Charges",
+              "sectiondesc": "Think of these as small investments to keep your credit card running smoothly.",
+              "tab_content": "Charges Joining Fee Free Annual Fee Free Annual Percentage Rate 42% Add-on Card Fee Free Minimum Repayment Amount 5% Cash Withdrawal Fee 2.50% Cash Advance Limit NA Card Replacement Fee ₹100 Foreign Transaction Fee 3.50% Over Limit Penalty 2.50% Fuel Transaction Surcharge 1% Reward Point Value ₹1 Late Payment Charges Balance below  ₹100 ₹ 0 Balance from ₹100 to ₹500 ₹ 100 Balance from ₹501 to ₹5000 ₹500 Balance from ₹5001 to ₹10000 ₹ 750 Balance from ₹10001 to ₹25000 ₹ 900 Balance from ₹25001 to ₹50000 ₹ 1000 Balance more than ₹50000 ₹ 1200",
+              "tab_pane": "Charges Joining Fee Free Annual Fee Free Annual Percentage Rate 42% Add-on Card Fee Free Minimum Repayment Amount 5% Cash Withdrawal Fee 2.50% Cash Advance Limit NA Card Replacement Fee ₹100 Foreign Transaction Fee 3.50% Over Limit Penalty 2.50% Fuel Transaction Surcharge 1% Reward Point Value ₹1 Late Payment Charges Balance below  ₹100 ₹ 0 Balance from ₹100 to ₹500 ₹ 100 Balance from ₹501 to ₹5000 ₹500 Balance from ₹5001 to ₹10000 ₹ 750 Balance from ₹10001 to ₹25000 ₹ 900 Balance from ₹25001 to ₹50000 ₹ 1000 Balance more than ₹50000 ₹ 1200",
+              "mt_0": "Charges",
+              "col_12": "Pros Aspects that make this credit card amazing. There are no joining or yearly fees. 3% Amazon cashback for all users. 15% savings on bills at over 2,500 partner restaurants. Round-the-clock client service. No cap on the earnings that can be made using this card. Unlimited reward points that can be redeemed for Amazon Pay balance",
+              "small": "Balance from ₹10001 to ₹25000",
+              "text_black": "₹ 1000",
+              "mt_5": "Late Payment Charges",
+              "div": "Pros Aspects that make this credit card amazing. There are no joining or yearly fees. 3% Amazon cashback for all users. 15% savings on bills at over 2,500 partner restaurants. Round-the-clock client service. No cap on the earnings that can be made using this card. Unlimited reward points that can be redeemed for Amazon Pay balance Cons Aspects this credit card lacks. No travel or domestic lounge access. No insurance benefits. No reward points for no-cost EMI option on Amazon.in. No entertainment benefits. The cashback is credited as Amazon Pay balance, not cash.",
+              "mb_2": "Pros",
+              "cardlist": "There are no joining or yearly fees. 3% Amazon cashback for all users. 15% savings on bills at over 2,500 partner restaurants. Round-the-clock client service. No cap on the earnings that can be made using this card. Unlimited reward points that can be redeemed for Amazon Pay balance",
+              "ol": "There are no joining or yearly fees. 3% Amazon cashback for all users. 15% savings on bills at over 2,500 partner restaurants. Round-the-clock client service. No cap on the earnings that can be made using this card. Unlimited reward points that can be redeemed for Amazon Pay balance",
+              "li": "3% Amazon cashback for all users. 15% savings on bills at over 2,500 partner restaurants.",
+              "span": "3% Amazon cashback for all users. 15% savings on bills at over 2,500 partner restaurants.",
+              "_type": "col_12"
+            },
+            {
+              "card": "Amazon Pay ICICI Bank Rating & Reviews This is the truth, the whole truth, and nothing but the truth; brought to you by the other users. Charges (4) Rewards (3.5) Customer Service (4) Amazon Pay ICICI Bank Credit Card Review If you are a loyal Amazon shopper, the Amazon Pay ICICI Credit Card might be a good option for you. It offers a 5% cashback on Amazon purchases for Prime Members and 3% for Non-Prime members. Additionally, cardholders can earn 2% cashback on purchases from Amazon Pay partner merchants and 1% on all other transactions. Although there are no benefits for travel or entertainment, the card comes with many cashback perks and discounts, and there is no annual or joining fee. If you frequently shop online and expect to benefit from the card's features, then it could be a great choice for you. However, if you prefer cashback on other categories as well, you can check out the following credit cards : 1. SBI Cashback Credit Card 2. Axis Bank Ace Credit Card 3. HDFC Millennia Credit Card Overview Best For Amazon Online Shoppers and Prime Members Joining Fee Nil Renewal Fee Nil Welcome benefits ₹1500 cashback on Amazon Pay Best Feature 5% cash back on purchases from Amazon (for Prime members) Who should get Amazon Pay ICICI Bank Credit Card? The Amazon Pay ICICI Bank Credit Card is a good option for the following people: Frequent Amazon shoppers: If you shop on Amazon frequently, you can earn 5% cashback on all of your purchases with this card. This is a higher cashback rate than what most other credit cards offer on Amazon purchases. People who want a simple and straightforward rewards program: The Amazon Pay ICICI Bank Credit Card offers a simple and straightforward rewards program. You earn 5% cashback on all of your Amazon purchases, and you can redeem your cashback for Amazon Pay balance. Amazon Pay ICICI Bank Cashback Without a doubt, the Amazon Pay ICICI Bank Credit Card is the best-suited and must-have card for Amazon shoppers, mainly if the user is a Prime member. If users adore Amazon, it goes without saying that users have a Prime membership! In any case, Amazon Prime members will appreciate the perks of this card much more. With a few exclusions, Prime members get 5% cash back on all purchases made on Amazon India. With the same exclusions applicable, non-prime customers receive 3% cashback Users should note that this 5% or 3% cashback on Amazon is only valid for Amazon India purchases. The cashback applicable for purchases from any other Amazon country-specific domain would be 1%, the same as for any other online transaction. Payments for books (including physical books, Kindle e-books, and Audible audiobooks), bill payments, mobile and DTH recharges, plane ticket reservations, movie or bus tickets, and loading balance to Amazon Pay Wallet all get a 2% reward. The Amazon payment option will also get 2% cash back on purchases from over 100 partner shops. The user will only get 2% cashback if they utilize the Login with Amazon option on the partner merchant's website; otherwise, the standard reward of 1% will apply. Amazon partner merchants featuring the Login with Amazon option include Swiggy, Yatra, Cafe Coffee Day, Red Bus, and others Except for purchases made at gas stations, 1% cashback is available on all other transactions made with the card, both online and offline. How to apply for an Amazon Pay ICICI Bank Credit Card? To Apply for the card through the Amazon shopping app, proceed with the following steps: Step 1: Go to the Amazon Pay section of the mobile app. Step 2 : Click on the \"Amazon Pay ICICI Card\" on the top, right below the \"Total Cashback earned\" section. You can also click on the promotional banner in the Amazon Pay section of the app. Step 3: You will be redirected to a page with the card's features. Click on the \"Complete my Application\" button. Step 4: Then, you will be redirected to ICICI Bank's page, where you must enter an OTP sent to the mobile number registered with your Amazon account. Step 5: After entering the OTP, fill in all the required details and upload all the necessary documents to complete the process. Amazon Pay ICICI Bank Credit Card Eligibility Age: 21 to 60 years Occupation: Salaried or Self Employed Income: Applicants must have a stable source of income to be eligible for this credit card. Documents Required Proof of identity: PAN Card, Aadhaar card, Driver’s License, Passport, Voter’s ID, Overseas Citizen of India Card, Person of Indian Origin Card, Job card issued by NREGA, Letters issued by the UIDAI or any other government-approved photo ID proof. Proof of Address: Aadhaar card, Driver’s License, Passport, Utility Bill not more than 3 months old, Ration Card, Property Registration Document, Person of Indian Origin Card, Job card issued by NREGA, Bank Account Statement, or any other government-approved address proof. Proof of Income: Latest one or two salary slips (not more than 3 months old), latest Form 16, and the last 3 months’ bank statement.",
+              "card_body": "Amazon Pay ICICI Bank Rating & Reviews This is the truth, the whole truth, and nothing but the truth; brought to you by the other users. Charges (4) Rewards (3.5) Customer Service (4) Amazon Pay ICICI Bank Credit Card Review If you are a loyal Amazon shopper, the Amazon Pay ICICI Credit Card might be a good option for you. It offers a 5% cashback on Amazon purchases for Prime Members and 3% for Non-Prime members. Additionally, cardholders can earn 2% cashback on purchases from Amazon Pay partner merchants and 1% on all other transactions. Although there are no benefits for travel or entertainment, the card comes with many cashback perks and discounts, and there is no annual or joining fee. If you frequently shop online and expect to benefit from the card's features, then it could be a great choice for you. However, if you prefer cashback on other categories as well, you can check out the following credit cards : 1. SBI Cashback Credit Card 2. Axis Bank Ace Credit Card 3. HDFC Millennia Credit Card Overview Best For Amazon Online Shoppers and Prime Members Joining Fee Nil Renewal Fee Nil Welcome benefits ₹1500 cashback on Amazon Pay Best Feature 5% cash back on purchases from Amazon (for Prime members) Who should get Amazon Pay ICICI Bank Credit Card? The Amazon Pay ICICI Bank Credit Card is a good option for the following people: Frequent Amazon shoppers: If you shop on Amazon frequently, you can earn 5% cashback on all of your purchases with this card. This is a higher cashback rate than what most other credit cards offer on Amazon purchases. People who want a simple and straightforward rewards program: The Amazon Pay ICICI Bank Credit Card offers a simple and straightforward rewards program. You earn 5% cashback on all of your Amazon purchases, and you can redeem your cashback for Amazon Pay balance. Amazon Pay ICICI Bank Cashback Without a doubt, the Amazon Pay ICICI Bank Credit Card is the best-suited and must-have card for Amazon shoppers, mainly if the user is a Prime member. If users adore Amazon, it goes without saying that users have a Prime membership! In any case, Amazon Prime members will appreciate the perks of this card much more. With a few exclusions, Prime members get 5% cash back on all purchases made on Amazon India. With the same exclusions applicable, non-prime customers receive 3% cashback Users should note that this 5% or 3% cashback on Amazon is only valid for Amazon India purchases. The cashback applicable for purchases from any other Amazon country-specific domain would be 1%, the same as for any other online transaction. Payments for books (including physical books, Kindle e-books, and Audible audiobooks), bill payments, mobile and DTH recharges, plane ticket reservations, movie or bus tickets, and loading balance to Amazon Pay Wallet all get a 2% reward. The Amazon payment option will also get 2% cash back on purchases from over 100 partner shops. The user will only get 2% cashback if they utilize the Login with Amazon option on the partner merchant's website; otherwise, the standard reward of 1% will apply. Amazon partner merchants featuring the Login with Amazon option include Swiggy, Yatra, Cafe Coffee Day, Red Bus, and others Except for purchases made at gas stations, 1% cashback is available on all other transactions made with the card, both online and offline. How to apply for an Amazon Pay ICICI Bank Credit Card? To Apply for the card through the Amazon shopping app, proceed with the following steps: Step 1: Go to the Amazon Pay section of the mobile app. Step 2 : Click on the \"Amazon Pay ICICI Card\" on the top, right below the \"Total Cashback earned\" section. You can also click on the promotional banner in the Amazon Pay section of the app. Step 3: You will be redirected to a page with the card's features. Click on the \"Complete my Application\" button. Step 4: Then, you will be redirected to ICICI Bank's page, where you must enter an OTP sent to the mobile number registered with your Amazon account. Step 5: After entering the OTP, fill in all the required details and upload all the necessary documents to complete the process. Amazon Pay ICICI Bank Credit Card Eligibility Age: 21 to 60 years Occupation: Salaried or Self Employed Income: Applicants must have a stable source of income to be eligible for this credit card. Documents Required Proof of identity: PAN Card, Aadhaar card, Driver’s License, Passport, Voter’s ID, Overseas Citizen of India Card, Person of Indian Origin Card, Job card issued by NREGA, Letters issued by the UIDAI or any other government-approved photo ID proof. Proof of Address: Aadhaar card, Driver’s License, Passport, Utility Bill not more than 3 months old, Ration Card, Property Registration Document, Person of Indian Origin Card, Job card issued by NREGA, Bank Account Statement, or any other government-approved address proof. Proof of Income: Latest one or two salary slips (not more than 3 months old), latest Form 16, and the last 3 months’ bank statement.",
+              "h2": "Amazon Pay ICICI Bank Rating & Reviews",
+              "sectiondesc": "This is the truth, the whole truth, and nothing but the truth; brought to you by the other users.",
+              "no_gutters": "Amazon Pay ICICI Bank Credit Card Review If you are a loyal Amazon shopper, the Amazon Pay ICICI Credit Card might be a good option for you. It offers a 5% cashback on Amazon purchases for Prime Members and 3% for Non-Prime members. Additionally, cardholders can earn 2% cashback on purchases from Amazon Pay partner merchants and 1% on all other transactions. Although there are no benefits for travel or entertainment, the card comes with many cashback perks and discounts, and there is no annual or joining fee. If you frequently shop online and expect to benefit from the card's features, then it could be a great choice for you. However, if you prefer cashback on other categories as well, you can check out the following credit cards : 1. SBI Cashback Credit Card 2. Axis Bank Ace Credit Card 3. HDFC Millennia Credit Card Overview Best For Amazon Online Shoppers and Prime Members Joining Fee Nil Renewal Fee Nil Welcome benefits ₹1500 cashback on Amazon Pay Best Feature 5% cash back on purchases from Amazon (for Prime members) Who should get Amazon Pay ICICI Bank Credit Card? The Amazon Pay ICICI Bank Credit Card is a good option for the following people: Frequent Amazon shoppers: If you shop on Amazon frequently, you can earn 5% cashback on all of your purchases with this card. This is a higher cashback rate than what most other credit cards offer on Amazon purchases. People who want a simple and straightforward rewards program: The Amazon Pay ICICI Bank Credit Card offers a simple and straightforward rewards program. You earn 5% cashback on all of your Amazon purchases, and you can redeem your cashback for Amazon Pay balance. Amazon Pay ICICI Bank Cashback Without a doubt, the Amazon Pay ICICI Bank Credit Card is the best-suited and must-have card for Amazon shoppers, mainly if the user is a Prime member. If users adore Amazon, it goes without saying that users have a Prime membership! In any case, Amazon Prime members will appreciate the perks of this card much more. With a few exclusions, Prime members get 5% cash back on all purchases made on Amazon India. With the same exclusions applicable, non-prime customers receive 3% cashback Users should note that this 5% or 3% cashback on Amazon is only valid for Amazon India purchases. The cashback applicable for purchases from any other Amazon country-specific domain would be 1%, the same as for any other online transaction. Payments for books (including physical books, Kindle e-books, and Audible audiobooks), bill payments, mobile and DTH recharges, plane ticket reservations, movie or bus tickets, and loading balance to Amazon Pay Wallet all get a 2% reward. The Amazon payment option will also get 2% cash back on purchases from over 100 partner shops. The user will only get 2% cashback if they utilize the Login with Amazon option on the partner merchant's website; otherwise, the standard reward of 1% will apply. Amazon partner merchants featuring the Login with Amazon option include Swiggy, Yatra, Cafe Coffee Day, Red Bus, and others Except for purchases made at gas stations, 1% cashback is available on all other transactions made with the card, both online and offline. How to apply for an Amazon Pay ICICI Bank Credit Card? To Apply for the card through the Amazon shopping app, proceed with the following steps: Step 1: Go to the Amazon Pay section of the mobile app. Step 2 : Click on the \"Amazon Pay ICICI Card\" on the top, right below the \"Total Cashback earned\" section. You can also click on the promotional banner in the Amazon Pay section of the app. Step 3: You will be redirected to a page with the card's features. Click on the \"Complete my Application\" button. Step 4: Then, you will be redirected to ICICI Bank's page, where you must enter an OTP sent to the mobile number registered with your Amazon account. Step 5: After entering the OTP, fill in all the required details and upload all the necessary documents to complete the process. Amazon Pay ICICI Bank Credit Card Eligibility Age: 21 to 60 years Occupation: Salaried or Self Employed Income: Applicants must have a stable source of income to be eligible for this credit card. Documents Required Proof of identity: PAN Card, Aadhaar card, Driver’s License, Passport, Voter’s ID, Overseas Citizen of India Card, Person of Indian Origin Card, Job card issued by NREGA, Letters issued by the UIDAI or any other government-approved photo ID proof. Proof of Address: Aadhaar card, Driver’s License, Passport, Utility Bill not more than 3 months old, Ration Card, Property Registration Document, Person of Indian Origin Card, Job card issued by NREGA, Bank Account Statement, or any other government-approved address proof. Proof of Income: Latest one or two salary slips (not more than 3 months old), latest Form 16, and the last 3 months’ bank statement.",
+              "col_12": "Amazon Pay ICICI Bank Credit Card Review If you are a loyal Amazon shopper, the Amazon Pay ICICI Credit Card might be a good option for you. It offers a 5% cashback on Amazon purchases for Prime Members and 3% for Non-Prime members. Additionally, cardholders can earn 2% cashback on purchases from Amazon Pay partner merchants and 1% on all other transactions. Although there are no benefits for travel or entertainment, the card comes with many cashback perks and discounts, and there is no annual or joining fee. If you frequently shop online and expect to benefit from the card's features, then it could be a great choice for you. However, if you prefer cashback on other categories as well, you can check out the following credit cards : 1. SBI Cashback Credit Card 2. Axis Bank Ace Credit Card 3. HDFC Millennia Credit Card Overview Best For Amazon Online Shoppers and Prime Members Joining Fee Nil Renewal Fee Nil Welcome benefits ₹1500 cashback on Amazon Pay Best Feature 5% cash back on purchases from Amazon (for Prime members) Who should get Amazon Pay ICICI Bank Credit Card? The Amazon Pay ICICI Bank Credit Card is a good option for the following people: Frequent Amazon shoppers: If you shop on Amazon frequently, you can earn 5% cashback on all of your purchases with this card. This is a higher cashback rate than what most other credit cards offer on Amazon purchases. People who want a simple and straightforward rewards program: The Amazon Pay ICICI Bank Credit Card offers a simple and straightforward rewards program. You earn 5% cashback on all of your Amazon purchases, and you can redeem your cashback for Amazon Pay balance. Amazon Pay ICICI Bank Cashback Without a doubt, the Amazon Pay ICICI Bank Credit Card is the best-suited and must-have card for Amazon shoppers, mainly if the user is a Prime member. If users adore Amazon, it goes without saying that users have a Prime membership! In any case, Amazon Prime members will appreciate the perks of this card much more. With a few exclusions, Prime members get 5% cash back on all purchases made on Amazon India. With the same exclusions applicable, non-prime customers receive 3% cashback Users should note that this 5% or 3% cashback on Amazon is only valid for Amazon India purchases. The cashback applicable for purchases from any other Amazon country-specific domain would be 1%, the same as for any other online transaction. Payments for books (including physical books, Kindle e-books, and Audible audiobooks), bill payments, mobile and DTH recharges, plane ticket reservations, movie or bus tickets, and loading balance to Amazon Pay Wallet all get a 2% reward. The Amazon payment option will also get 2% cash back on purchases from over 100 partner shops. The user will only get 2% cashback if they utilize the Login with Amazon option on the partner merchant's website; otherwise, the standard reward of 1% will apply. Amazon partner merchants featuring the Login with Amazon option include Swiggy, Yatra, Cafe Coffee Day, Red Bus, and others Except for purchases made at gas stations, 1% cashback is available on all other transactions made with the card, both online and offline. How to apply for an Amazon Pay ICICI Bank Credit Card? To Apply for the card through the Amazon shopping app, proceed with the following steps: Step 1: Go to the Amazon Pay section of the mobile app. Step 2 : Click on the \"Amazon Pay ICICI Card\" on the top, right below the \"Total Cashback earned\" section. You can also click on the promotional banner in the Amazon Pay section of the app. Step 3: You will be redirected to a page with the card's features. Click on the \"Complete my Application\" button. Step 4: Then, you will be redirected to ICICI Bank's page, where you must enter an OTP sent to the mobile number registered with your Amazon account. Step 5: After entering the OTP, fill in all the required details and upload all the necessary documents to complete the process.",
+              "fw_600": "Customer Service",
+              "stars": "(3.5)",
+              "small": "(3.5)",
+              "h3": "How to apply for an Amazon Pay ICICI Bank Credit Card?",
+              "strong": "People who want a simple and straightforward rewards program:",
+              "p": "To Apply for the card through the Amazon shopping app, proceed with the following steps: Step 1: Go to the Amazon Pay section of the mobile app. Step 2 : Click on the \"Amazon Pay ICICI Card\" on the top, right below the \"Total Cashback earned\" section. You can also click on the promotional banner in the Amazon Pay section of the app. Step 3: You will be redirected to a page with the card's features. Click on the \"Complete my Application\" button. Step 4: Then, you will be redirected to ICICI Bank's page, where you must enter an OTP sent to the mobile number registered with your Amazon account. Step 5: After entering the OTP, fill in all the required details and upload all the necessary documents to complete the process.",
+              "a": "HDFC Millennia Credit Card",
+              "a_url": "https://select.finology.in/credit-card/hdfc-bank-millenia-credit-card",
+              "table": "Best For Amazon Online Shoppers and Prime Members Joining Fee Nil Renewal Fee Nil Welcome benefits ₹1500 cashback on Amazon Pay Best Feature 5% cash back on purchases from Amazon (for Prime members)",
+              "tbody": "Best For Amazon Online Shoppers and Prime Members Joining Fee Nil Renewal Fee Nil Welcome benefits ₹1500 cashback on Amazon Pay Best Feature 5% cash back on purchases from Amazon (for Prime members)",
+              "tr": "Best Feature 5% cash back on purchases from Amazon (for Prime members)",
+              "td": "5% cash back on purchases from Amazon (for Prime members)",
+              "ul": "With a few exclusions, Prime members get 5% cash back on all purchases made on Amazon India. With the same exclusions applicable, non-prime customers receive 3% cashback Users should note that this 5% or 3% cashback on Amazon is only valid for Amazon India purchases. The cashback applicable for purchases from any other Amazon country-specific domain would be 1%, the same as for any other online transaction. Payments for books (including physical books, Kindle e-books, and Audible audiobooks), bill payments, mobile and DTH recharges, plane ticket reservations, movie or bus tickets, and loading balance to Amazon Pay Wallet all get a 2% reward. The Amazon payment option will also get 2% cash back on purchases from over 100 partner shops. The user will only get 2% cashback if they utilize the Login with Amazon option on the partner merchant's website; otherwise, the standard reward of 1% will apply. Amazon partner merchants featuring the Login with Amazon option include Swiggy, Yatra, Cafe Coffee Day, Red Bus, and others Except for purchases made at gas stations, 1% cashback is available on all other transactions made with the card, both online and offline.",
+              "li": "Proof of Address: Aadhaar card, Driver’s License, Passport, Utility Bill not more than 3 months old, Ration Card, Property Registration Document, Person of Indian Origin Card, Job card issued by NREGA, Bank Account Statement, or any other government-approved address proof.",
+              "_type": "col_12"
+            },
+            {
+              "card": "ICICI Bank Cards Issued & Spends Keep an eye on the credit card's monthly performance through the number of cards issued and the cumulative transaction value! Bank name: ICICI Bank ICICI Bank Credit Card Customer Care Number: 1800 1020 123 ICICI Bank Card Offers: View Offers Total Cards: 1,82,68,429 View ICICI Bank Cards",
+              "card_body": "ICICI Bank Cards Issued & Spends Keep an eye on the credit card's monthly performance through the number of cards issued and the cumulative transaction value! Bank name: ICICI Bank ICICI Bank Credit Card Customer Care Number: 1800 1020 123 ICICI Bank Card Offers: View Offers Total Cards: 1,82,68,429 View ICICI Bank Cards",
+              "no_gutters": "Bank name: ICICI Bank ICICI Bank Credit Card Customer Care Number: 1800 1020 123 ICICI Bank Card Offers: View Offers Total Cards: 1,82,68,429 View ICICI Bank Cards",
+              "h5": "ICICI Bank Cards Issued & Spends",
+              "sectiondesc": "Keep an eye on the credit card's monthly performance through the number of cards issued and the cumulative transaction value!",
+              "col_md_6": "Bank name: ICICI Bank ICICI Bank Credit Card Customer Care Number: 1800 1020 123 ICICI Bank Card Offers: View Offers Total Cards: 1,82,68,429",
+              "col_12": "ICICI Bank Credit Card Customer Care Number: 1800 1020 123",
+              "small": "ICICI Bank Credit Card Customer Care Number:",
+              "text_black": "1800 1020 123",
+              "a": "View Offers",
+              "a_url": "https://www.icicibank.com/offers/categories/category-listing/credit-card",
+              "btn": "View ICICI Bank Cards",
+              "btn_url": "https://select.finology.in/credit-card-issuer/icici-bank",
+              "_type": "col_12"
+            },
+            {
+              "card": "ICICI Bank Credit Card News 12 Jun 2024, Wednesday 1. ICICI Bank revises credit card charges, introduces key fee eliminations starting July. ICICI Bank, one of India's leading private sector banks, has announced significant changes to its credit card fee structure, bringing cheers to its vast customer base. The revisions, set to be effective from 1 July 2024- No Charge for Charge Slip Requests: The Rs 100 fee for charge slip requests has been eliminated. Removal of Cheque/Cash Pickup Fee: Previously a Rs 100 fee, this charge for cheque or cash pickup service has been scrapped. Dial-a-Draft Service Fee Waived: The bank removes the 3% charge or up to Rs 300 for the Dial-a-Draft service. No Processing Fees for Outstation Cheques: Charges of 1% or up to Rs 100 for processing outstation cheques are discontinued. Free Duplicate Bank Statements: The Rs 100 fee for issuing duplicate bank statements for periods up to three months has been removed. Standard Card Replacement Fee: A new, standardized card replacement fee of Rs 200 is introduced. Changes in Amazon Pay ICICI Credit Card Rewards: Effective from 18 June, rent payments through the card will not earn reward points; however, the 1% discount on fuel surcharge remains unaffected. Specification on Reward Points Accumulation: Reward points will not be earned on EMI transactions and gold purchases. ICICI Bank's updated fee structure and rewards program reflect a shift towards more customer-friendly practices aimed at enhancing the banking experience for its credit card users. 05 Jun 2024, Wednesday 2. Adani Group and ICICI Bank launch a co-branded credit card; Get to know the key features here. ICICI Bank and Adani One have partnered to launch co-branded credit cards, marking Adani Group's entry into the retail financial sector. The cards, available in two variants, Adani One ICICI Bank Signature Credit Card and Adani One ICICI Bank Platinum Credit Card, offer travel benefits and rewards programs and aim to enhance the cardholder's lifestyle. Here are some of the key features: 1. Key benefits of the Adani One ICICI Signature Credit Card: 7% Reward points on the Adani One ecosystem Earn 1.5% as Adani Reward points on other domestic spend categories (excluding fuel and rent payments) Earn 2% as Adani Reward points on the international spend category Earn 0.5% as Adani Reward points on utility and insurance spend Enjoy 2 Meet and Greet services per year (1 on card activation and second on Rs 3 lakh spent) Enjoy 4 premium lounge upgrades every quarter Avail 4 valet parking every year Avail 4 premium car parking every year on card activation Avail 8 porter services every year 2. Key benefits of the Adani One Platinum Credit Card Welcome vouchers worth Rs 5000 on card activation 3% Reward points on the Adani One ecosystem Exclusive benefits of 4 Porter and 2 premium Car parking services per year at Adani-managed airports 8 Domestic lounge access and premium upgrades at Adani-managed airports Buy one ticket and get 25% off up to Rs 100 on the second ticket twice every month through BookMyShow Earn 1% as Adani Reward points on all other domestic spending categories (excluding fuel and rent payments) Earn 1.5% as Adani Reward points on the international spending category Earn 0.5% as Adani Reward points on utility and insurance spend Enjoy 2 complimentary domestic lounge accesses per quarter after card activation Avail 1% fuel surcharge waiver on all fuel transactions of up to Rs 4,000 at any fuel outlet 23 Mar 2024, Saturday 3. Rules for 18 Credit Cards Will Change at ICICI Bank ICICI Bank intends to change the benefits of airport lounge access linked to a few of its credit cards starting on 1 April 2024. \"Starting 1 April 2024, you can enjoy one complimentary airport lounge access by spending Rs. 35,000 in the preceding calendar quarter,\" according to the website of ICICI Bank. Access for the next calendar quarter will be provided in accordance with the amount paid during the preceding quarter. Spending at least Rs. 35,000 in the January, February, and March 2024 quarters, as well as the following quarters, will get you complimentary lounge access for the months of April, May, and June 2024. 22 Apr 2023, Saturday 4. ICICI Suffers a Data Breach Cybernews research team recently uncovered a data breach of over 3.6 million credit card users of ICICI Bank. The data was found misconfigured and publicly accessible on a cloud storage platform named Digital Ocean. ICICI has been constantly denying any claims made in regards to said data breach, but based on reports, customers’ bank account details, credit card numbers, full names, dates of birth, home addresses, phone numbers, and emails have been compromised.",
+              "card_body": "ICICI Bank Credit Card News 12 Jun 2024, Wednesday 1. ICICI Bank revises credit card charges, introduces key fee eliminations starting July. ICICI Bank, one of India's leading private sector banks, has announced significant changes to its credit card fee structure, bringing cheers to its vast customer base. The revisions, set to be effective from 1 July 2024- No Charge for Charge Slip Requests: The Rs 100 fee for charge slip requests has been eliminated. Removal of Cheque/Cash Pickup Fee: Previously a Rs 100 fee, this charge for cheque or cash pickup service has been scrapped. Dial-a-Draft Service Fee Waived: The bank removes the 3% charge or up to Rs 300 for the Dial-a-Draft service. No Processing Fees for Outstation Cheques: Charges of 1% or up to Rs 100 for processing outstation cheques are discontinued. Free Duplicate Bank Statements: The Rs 100 fee for issuing duplicate bank statements for periods up to three months has been removed. Standard Card Replacement Fee: A new, standardized card replacement fee of Rs 200 is introduced. Changes in Amazon Pay ICICI Credit Card Rewards: Effective from 18 June, rent payments through the card will not earn reward points; however, the 1% discount on fuel surcharge remains unaffected. Specification on Reward Points Accumulation: Reward points will not be earned on EMI transactions and gold purchases. ICICI Bank's updated fee structure and rewards program reflect a shift towards more customer-friendly practices aimed at enhancing the banking experience for its credit card users. 05 Jun 2024, Wednesday 2. Adani Group and ICICI Bank launch a co-branded credit card; Get to know the key features here. ICICI Bank and Adani One have partnered to launch co-branded credit cards, marking Adani Group's entry into the retail financial sector. The cards, available in two variants, Adani One ICICI Bank Signature Credit Card and Adani One ICICI Bank Platinum Credit Card, offer travel benefits and rewards programs and aim to enhance the cardholder's lifestyle. Here are some of the key features: 1. Key benefits of the Adani One ICICI Signature Credit Card: 7% Reward points on the Adani One ecosystem Earn 1.5% as Adani Reward points on other domestic spend categories (excluding fuel and rent payments) Earn 2% as Adani Reward points on the international spend category Earn 0.5% as Adani Reward points on utility and insurance spend Enjoy 2 Meet and Greet services per year (1 on card activation and second on Rs 3 lakh spent) Enjoy 4 premium lounge upgrades every quarter Avail 4 valet parking every year Avail 4 premium car parking every year on card activation Avail 8 porter services every year 2. Key benefits of the Adani One Platinum Credit Card Welcome vouchers worth Rs 5000 on card activation 3% Reward points on the Adani One ecosystem Exclusive benefits of 4 Porter and 2 premium Car parking services per year at Adani-managed airports 8 Domestic lounge access and premium upgrades at Adani-managed airports Buy one ticket and get 25% off up to Rs 100 on the second ticket twice every month through BookMyShow Earn 1% as Adani Reward points on all other domestic spending categories (excluding fuel and rent payments) Earn 1.5% as Adani Reward points on the international spending category Earn 0.5% as Adani Reward points on utility and insurance spend Enjoy 2 complimentary domestic lounge accesses per quarter after card activation Avail 1% fuel surcharge waiver on all fuel transactions of up to Rs 4,000 at any fuel outlet 23 Mar 2024, Saturday 3. Rules for 18 Credit Cards Will Change at ICICI Bank ICICI Bank intends to change the benefits of airport lounge access linked to a few of its credit cards starting on 1 April 2024. \"Starting 1 April 2024, you can enjoy one complimentary airport lounge access by spending Rs. 35,000 in the preceding calendar quarter,\" according to the website of ICICI Bank. Access for the next calendar quarter will be provided in accordance with the amount paid during the preceding quarter. Spending at least Rs. 35,000 in the January, February, and March 2024 quarters, as well as the following quarters, will get you complimentary lounge access for the months of April, May, and June 2024. 22 Apr 2023, Saturday 4. ICICI Suffers a Data Breach Cybernews research team recently uncovered a data breach of over 3.6 million credit card users of ICICI Bank. The data was found misconfigured and publicly accessible on a cloud storage platform named Digital Ocean. ICICI has been constantly denying any claims made in regards to said data breach, but based on reports, customers’ bank account details, credit card numbers, full names, dates of birth, home addresses, phone numbers, and emails have been compromised.",
+              "cardheading": "ICICI Bank Credit Card News",
+              "d_flex": "12 Jun 2024, Wednesday 1. ICICI Bank revises credit card charges, introduces key fee eliminations starting July. ICICI Bank, one of India's leading private sector banks, has announced significant changes to its credit card fee structure, bringing cheers to its vast customer base. The revisions, set to be effective from 1 July 2024- No Charge for Charge Slip Requests: The Rs 100 fee for charge slip requests has been eliminated. Removal of Cheque/Cash Pickup Fee: Previously a Rs 100 fee, this charge for cheque or cash pickup service has been scrapped. Dial-a-Draft Service Fee Waived: The bank removes the 3% charge or up to Rs 300 for the Dial-a-Draft service. No Processing Fees for Outstation Cheques: Charges of 1% or up to Rs 100 for processing outstation cheques are discontinued. Free Duplicate Bank Statements: The Rs 100 fee for issuing duplicate bank statements for periods up to three months has been removed. Standard Card Replacement Fee: A new, standardized card replacement fee of Rs 200 is introduced. Changes in Amazon Pay ICICI Credit Card Rewards: Effective from 18 June, rent payments through the card will not earn reward points; however, the 1% discount on fuel surcharge remains unaffected. Specification on Reward Points Accumulation: Reward points will not be earned on EMI transactions and gold purchases. ICICI Bank's updated fee structure and rewards program reflect a shift towards more customer-friendly practices aimed at enhancing the banking experience for its credit card users. 05 Jun 2024, Wednesday 2. Adani Group and ICICI Bank launch a co-branded credit card; Get to know the key features here. ICICI Bank and Adani One have partnered to launch co-branded credit cards, marking Adani Group's entry into the retail financial sector. The cards, available in two variants, Adani One ICICI Bank Signature Credit Card and Adani One ICICI Bank Platinum Credit Card, offer travel benefits and rewards programs and aim to enhance the cardholder's lifestyle. Here are some of the key features: 1. Key benefits of the Adani One ICICI Signature Credit Card: 7% Reward points on the Adani One ecosystem Earn 1.5% as Adani Reward points on other domestic spend categories (excluding fuel and rent payments) Earn 2% as Adani Reward points on the international spend category Earn 0.5% as Adani Reward points on utility and insurance spend Enjoy 2 Meet and Greet services per year (1 on card activation and second on Rs 3 lakh spent) Enjoy 4 premium lounge upgrades every quarter Avail 4 valet parking every year Avail 4 premium car parking every year on card activation Avail 8 porter services every year 2. Key benefits of the Adani One Platinum Credit Card Welcome vouchers worth Rs 5000 on card activation 3% Reward points on the Adani One ecosystem Exclusive benefits of 4 Porter and 2 premium Car parking services per year at Adani-managed airports 8 Domestic lounge access and premium upgrades at Adani-managed airports Buy one ticket and get 25% off up to Rs 100 on the second ticket twice every month through BookMyShow Earn 1% as Adani Reward points on all other domestic spending categories (excluding fuel and rent payments) Earn 1.5% as Adani Reward points on the international spending category Earn 0.5% as Adani Reward points on utility and insurance spend Enjoy 2 complimentary domestic lounge accesses per quarter after card activation Avail 1% fuel surcharge waiver on all fuel transactions of up to Rs 4,000 at any fuel outlet 23 Mar 2024, Saturday 3. Rules for 18 Credit Cards Will Change at ICICI Bank ICICI Bank intends to change the benefits of airport lounge access linked to a few of its credit cards starting on 1 April 2024. \"Starting 1 April 2024, you can enjoy one complimentary airport lounge access by spending Rs. 35,000 in the preceding calendar quarter,\" according to the website of ICICI Bank. Access for the next calendar quarter will be provided in accordance with the amount paid during the preceding quarter. Spending at least Rs. 35,000 in the January, February, and March 2024 quarters, as well as the following quarters, will get you complimentary lounge access for the months of April, May, and June 2024. 22 Apr 2023, Saturday 4. ICICI Suffers a Data Breach Cybernews research team recently uncovered a data breach of over 3.6 million credit card users of ICICI Bank. The data was found misconfigured and publicly accessible on a cloud storage platform named Digital Ocean. ICICI has been constantly denying any claims made in regards to said data breach, but based on reports, customers’ bank account details, credit card numbers, full names, dates of birth, home addresses, phone numbers, and emails have been compromised.",
+              "news": "05 Jun 2024, Wednesday 2. Adani Group and ICICI Bank launch a co-branded credit card; Get to know the key features here. ICICI Bank and Adani One have partnered to launch co-branded credit cards, marking Adani Group's entry into the retail financial sector. The cards, available in two variants, Adani One ICICI Bank Signature Credit Card and Adani One ICICI Bank Platinum Credit Card, offer travel benefits and rewards programs and aim to enhance the cardholder's lifestyle. Here are some of the key features: 1. Key benefits of the Adani One ICICI Signature Credit Card: 7% Reward points on the Adani One ecosystem Earn 1.5% as Adani Reward points on other domestic spend categories (excluding fuel and rent payments) Earn 2% as Adani Reward points on the international spend category Earn 0.5% as Adani Reward points on utility and insurance spend Enjoy 2 Meet and Greet services per year (1 on card activation and second on Rs 3 lakh spent) Enjoy 4 premium lounge upgrades every quarter Avail 4 valet parking every year Avail 4 premium car parking every year on card activation Avail 8 porter services every year 2. Key benefits of the Adani One Platinum Credit Card Welcome vouchers worth Rs 5000 on card activation 3% Reward points on the Adani One ecosystem Exclusive benefits of 4 Porter and 2 premium Car parking services per year at Adani-managed airports 8 Domestic lounge access and premium upgrades at Adani-managed airports Buy one ticket and get 25% off up to Rs 100 on the second ticket twice every month through BookMyShow Earn 1% as Adani Reward points on all other domestic spending categories (excluding fuel and rent payments) Earn 1.5% as Adani Reward points on the international spending category Earn 0.5% as Adani Reward points on utility and insurance spend Enjoy 2 complimentary domestic lounge accesses per quarter after card activation Avail 1% fuel surcharge waiver on all fuel transactions of up to Rs 4,000 at any fuel outlet",
+              "mb05": "12 Jun 2024, Wednesday",
+              "fs_1125": "2. Adani Group and ICICI Bank launch a co-branded credit card; Get to know the key features here.",
+              "fs_09": "ICICI Bank and Adani One have partnered to launch co-branded credit cards, marking Adani Group's entry into the retail financial sector. The cards, available in two variants, Adani One ICICI Bank Signature Credit Card and Adani One ICICI Bank Platinum Credit Card, offer travel benefits and rewards programs and aim to enhance the cardholder's lifestyle. Here are some of the key features: 1. Key benefits of the Adani One ICICI Signature Credit Card: 7% Reward points on the Adani One ecosystem Earn 1.5% as Adani Reward points on other domestic spend categories (excluding fuel and rent payments) Earn 2% as Adani Reward points on the international spend category Earn 0.5% as Adani Reward points on utility and insurance spend Enjoy 2 Meet and Greet services per year (1 on card activation and second on Rs 3 lakh spent) Enjoy 4 premium lounge upgrades every quarter Avail 4 valet parking every year Avail 4 premium car parking every year on card activation Avail 8 porter services every year 2. Key benefits of the Adani One Platinum Credit Card Welcome vouchers worth Rs 5000 on card activation 3% Reward points on the Adani One ecosystem Exclusive benefits of 4 Porter and 2 premium Car parking services per year at Adani-managed airports 8 Domestic lounge access and premium upgrades at Adani-managed airports Buy one ticket and get 25% off up to Rs 100 on the second ticket twice every month through BookMyShow Earn 1% as Adani Reward points on all other domestic spending categories (excluding fuel and rent payments) Earn 1.5% as Adani Reward points on the international spending category Earn 0.5% as Adani Reward points on utility and insurance spend Enjoy 2 complimentary domestic lounge accesses per quarter after card activation Avail 1% fuel surcharge waiver on all fuel transactions of up to Rs 4,000 at any fuel outlet",
+              "p": "ICICI Bank intends to change the benefits of airport lounge access linked to a few of its credit cards starting on 1 April 2024. \"Starting 1 April 2024, you can enjoy one complimentary airport lounge access by spending Rs. 35,000 in the preceding calendar quarter,\" according to the website of ICICI Bank. Access for the next calendar quarter will be provided in accordance with the amount paid during the preceding quarter. Spending at least Rs. 35,000 in the January, February, and March 2024 quarters, as well as the following quarters, will get you complimentary lounge access for the months of April, May, and June 2024.",
+              "ol": "No Charge for Charge Slip Requests: The Rs 100 fee for charge slip requests has been eliminated. Removal of Cheque/Cash Pickup Fee: Previously a Rs 100 fee, this charge for cheque or cash pickup service has been scrapped. Dial-a-Draft Service Fee Waived: The bank removes the 3% charge or up to Rs 300 for the Dial-a-Draft service. No Processing Fees for Outstation Cheques: Charges of 1% or up to Rs 100 for processing outstation cheques are discontinued. Free Duplicate Bank Statements: The Rs 100 fee for issuing duplicate bank statements for periods up to three months has been removed. Standard Card Replacement Fee: A new, standardized card replacement fee of Rs 200 is introduced. Changes in Amazon Pay ICICI Credit Card Rewards: Effective from 18 June, rent payments through the card will not earn reward points; however, the 1% discount on fuel surcharge remains unaffected. Specification on Reward Points Accumulation: Reward points will not be earned on EMI transactions and gold purchases.",
+              "li": "Changes in Amazon Pay ICICI Credit Card Rewards: Effective from 18 June, rent payments through the card will not earn reward points; however, the 1% discount on fuel surcharge remains unaffected.",
+              "strong": "1. Key benefits of the Adani One ICICI Signature Credit Card:",
+              "a": "Amazon Pay ICICI Credit Card",
+              "a_url": "https://select.finology.in/credit-card/icici-bank-amazon-pay-credit-card",
+              "span": "Amazon Pay ICICI Credit Card",
+              "ul": "Welcome vouchers worth Rs 5000 on card activation 3% Reward points on the Adani One ecosystem Exclusive benefits of 4 Porter and 2 premium Car parking services per year at Adani-managed airports 8 Domestic lounge access and premium upgrades at Adani-managed airports Buy one ticket and get 25% off up to Rs 100 on the second ticket twice every month through BookMyShow Earn 1% as Adani Reward points on all other domestic spending categories (excluding fuel and rent payments) Earn 1.5% as Adani Reward points on the international spending category Earn 0.5% as Adani Reward points on utility and insurance spend Enjoy 2 complimentary domestic lounge accesses per quarter after card activation Avail 1% fuel surcharge waiver on all fuel transactions of up to Rs 4,000 at any fuel outlet",
+              "_type": "col_12"
+            },
+            {
+              "card": "Amazon Pay ICICI Bank Customer Reviews Overall Rating 4.8 Based on 4 reviews Rating Summary 5 75% 4 25% 3 0% 2 0% 1 0% Review Analytics Fees 0 votes Interest Rate 0 votes Rewards 0 votes Benefits 0 votes Customer Service 0 votes",
+              "card_body": "Amazon Pay ICICI Bank Customer Reviews Overall Rating 4.8 Based on 4 reviews Rating Summary 5 75% 4 25% 3 0% 2 0% 1 0% Review Analytics Fees 0 votes Interest Rate 0 votes Rewards 0 votes Benefits 0 votes Customer Service 0 votes",
+              "h5": "Amazon Pay ICICI Bank Customer Reviews",
+              "no_gutters": "Overall Rating 4.8 Based on 4 reviews Rating Summary 5 75% 4 25% 3 0% 2 0% 1 0% Review Analytics Fees 0 votes Interest Rate 0 votes Rewards 0 votes Benefits 0 votes Customer Service 0 votes",
+              "col_12": "Overall Rating 4.8 Based on 4 reviews Rating Summary 5 75% 4 25% 3 0% 2 0% 1 0% Review Analytics Fees 0 votes Interest Rate 0 votes Rewards 0 votes Benefits 0 votes Customer Service 0 votes",
+              "mb_4": "Overall Rating 4.8 Based on 4 reviews Rating Summary 5 75% 4 25% 3 0% 2 0% 1 0% Review Analytics Fees 0 votes Interest Rate 0 votes Rewards 0 votes Benefits 0 votes Customer Service 0 votes",
+              "fw_600": "Review Analytics",
+              "fw_700": "4.8",
+              "fs_875": "Based on 4 reviews",
+              "mb_3": "5 75%",
+              "span": "5",
+              "text_primary_50": "75%",
+              "div": "Customer Service 0 votes",
+              "w_100": "Customer Service 0 votes",
+              "fw_500": "Customer Service",
+              "float_right": "0 votes",
+              "_type": "col_12"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fw_600": "Select",
+              "fw_600_url": "https://select.finology.in",
+              "span": "Select",
+              "_type": "item"
+            },
+            {
+              "fw_600": "Credit Cards",
+              "fw_600_url": "https://select.finology.in/credit-card",
+              "span": "Credit Cards",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Amazon Pay ICICI Bank Credit Card",
+      "level": "h1",
+      "content": [
+        {
+          "type": "text",
+          "value": "Imagine a credit card that rewards you every time you pay, a card that sets no limits to your celebration. Well, don't just limit it to your imagination because Amazon Pay ICICI Credit Card lets you earn 5% cashback on Amazon if you are a Prime member, 3% if you're not a Prime member and 1% on international transactions as well. And guess what? This cashback credit card is absolutely free for a lifetime. 🤩 To know more, keep reading below!"
+        }
+      ]
+    },
+    {
+      "heading": "Features and Benefits",
+      "level": "h5",
+      "content": [
+        {
+          "type": "text",
+          "value": "Aspects that make spending using this card lit as the sun!"
+        },
+        {
+          "type": "block_list",
+          "block_type": "mb_3",
+          "items": [
+            {
+              "ml_0": "Welcome Bonus",
+              "_type": "mb_3"
+            },
+            {
+              "ml_0": "Travel",
+              "_type": "mb_3"
+            },
+            {
+              "ml_0": "Fuel",
+              "_type": "mb_3"
+            },
+            {
+              "ml_0": "Rewards",
+              "_type": "mb_3"
+            },
+            {
+              "ml_0": "Shopping",
+              "_type": "mb_3"
+            },
+            {
+              "ml_0": "Cashback",
+              "_type": "mb_3"
+            },
+            {
+              "ml_0": "Dining",
+              "_type": "mb_3"
+            },
+            {
+              "ml_0": "Insurance",
+              "_type": "mb_3"
+            },
+            {
+              "ml_0": "Interest",
+              "_type": "mb_3"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "swiper_slide",
+          "items": [
+            {
+              "col_12": "Welcome Bonus For Prime users , rewards worth ₹2,000. For Non-Prime Users , rewards worth ₹1500 + 3 months Amazon Prime Membership",
+              "mt_1": "Welcome Bonus",
+              "card_scroll": "For Prime users , rewards worth ₹2,000. For Non-Prime Users , rewards worth ₹1500 + 3 months Amazon Prime Membership",
+              "ul": "For Prime users , rewards worth ₹2,000. For Non-Prime Users , rewards worth ₹1500 + 3 months Amazon Prime Membership",
+              "li": "For Non-Prime Users , rewards worth ₹1500 + 3 months Amazon Prime Membership",
+              "strong": "3 months Amazon Prime Membership",
+              "_type": "swiper_slide"
+            },
+            {
+              "col_12": "Fuel Surcharge 1% fuel fee waiver at all Indian gas stations, provided the transaction size does not exceed ₹4,000 . 5% cashback on the user’s first gasoline purchase of the month. A minimum purchase of ₹2,000 is necessary to take advantage of the deal, and the maximum monthly reward is ₹150 .",
+              "mt_1": "Fuel Surcharge",
+              "card_scroll": "1% fuel fee waiver at all Indian gas stations, provided the transaction size does not exceed ₹4,000 . 5% cashback on the user’s first gasoline purchase of the month. A minimum purchase of ₹2,000 is necessary to take advantage of the deal, and the maximum monthly reward is ₹150 .",
+              "p": "5% cashback on the user’s first gasoline purchase of the month. A minimum purchase of ₹2,000 is necessary to take advantage of the deal, and the maximum monthly reward is ₹150 .",
+              "strong": "1% fuel fee waiver",
+              "_type": "swiper_slide"
+            },
+            {
+              "col_12": "Cashback Benefit 5% cashback on transactions made at  Amazon for Prime members. 3% cashback on transactions for Non-Amazon Prime members. 2% cashback on transacting at over 100 Amazon Pay merchant partners on using this card on Amazon Pay. 1% cashback on all other payments.",
+              "mt_1": "Cashback Benefit",
+              "card_scroll": "5% cashback on transactions made at  Amazon for Prime members. 3% cashback on transactions for Non-Amazon Prime members. 2% cashback on transacting at over 100 Amazon Pay merchant partners on using this card on Amazon Pay. 1% cashback on all other payments.",
+              "ul": "5% cashback on transactions made at  Amazon for Prime members. 3% cashback on transactions for Non-Amazon Prime members. 2% cashback on transacting at over 100 Amazon Pay merchant partners on using this card on Amazon Pay. 1% cashback on all other payments.",
+              "li": "2% cashback on transacting at over 100 Amazon Pay merchant partners on using this card on Amazon Pay.",
+              "strong": "Non-Amazon Prime members.",
+              "_type": "swiper_slide"
+            },
+            {
+              "col_12": "Dining Benefit As part of ICICI Bank’s Culinary Treats program , this card saves users at least 15% on bill payments at all partner restaurants.",
+              "mt_1": "Dining Benefit",
+              "card_scroll": "As part of ICICI Bank’s Culinary Treats program , this card saves users at least 15% on bill payments at all partner restaurants.",
+              "p": "As part of ICICI Bank’s Culinary Treats program , this card saves users at least 15% on bill payments at all partner restaurants.",
+              "a": "Culinary Treats program",
+              "a_url": "https://www.icicibank.com/offers/categories/category-listing/dining-offers",
+              "strong": "15% on bill payments",
+              "_type": "swiper_slide"
+            },
+            {
+              "col_12": "Reward Points 1 Reward Point = ₹1 Reward Points transferred as cashback to Amazon Pay balance. No expiry date of Reward Points. No minimum amount is required for reward redemption.",
+              "mt_1": "Reward Points",
+              "card_scroll": "1 Reward Point = ₹1 Reward Points transferred as cashback to Amazon Pay balance. No expiry date of Reward Points. No minimum amount is required for reward redemption.",
+              "ul": "1 Reward Point = ₹1 Reward Points transferred as cashback to Amazon Pay balance. No expiry date of Reward Points. No minimum amount is required for reward redemption.",
+              "li": "Reward Points transferred as cashback to Amazon Pay balance.",
+              "strong": "1 Reward Point = ₹1",
+              "_type": "swiper_slide"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Welcome Bonus",
+      "level": "h5",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "strong": "For Prime users",
+              "_type": "item"
+            },
+            {
+              "strong": "3 months Amazon Prime Membership",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Fuel Surcharge",
+      "level": "h5",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "strong": "1% fuel fee waiver",
+              "_type": "item"
+            },
+            {
+              "strong": "5% cashback",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "1% fuel fee waiver at all Indian gas stations, provided the transaction size does not exceed ₹4,000 ."
+        },
+        {
+          "type": "text",
+          "value": "5% cashback on the user’s first gasoline purchase of the month. A minimum purchase of ₹2,000 is necessary to take advantage of the deal, and the maximum monthly reward is ₹150 ."
+        }
+      ]
+    },
+    {
+      "heading": "Cashback Benefit",
+      "level": "h5",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "strong": "Prime members.",
+              "_type": "item"
+            },
+            {
+              "strong": "Non-Amazon Prime members.",
+              "_type": "item"
+            },
+            {
+              "strong": "100 Amazon Pay",
+              "_type": "item"
+            },
+            {
+              "strong": "other payments.",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Dining Benefit",
+      "level": "h5",
+      "content": [
+        {
+          "type": "text",
+          "value": "As part of ICICI Bank’s Culinary Treats program , this card saves users at least 15% on bill payments at all partner restaurants."
+        }
+      ]
+    },
+    {
+      "heading": "Reward Points",
+      "level": "h5",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "strong": "1 Reward Point = ₹1",
+              "_type": "item"
+            },
+            {
+              "strong": "No expiry date",
+              "_type": "item"
+            },
+            {
+              "strong": "reward redemption.",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Fee and Charges",
+      "level": "h5",
+      "content": [
+        {
+          "type": "text",
+          "value": "Think of these as small investments to keep your credit card running smoothly."
+        },
+        {
+          "type": "block_list",
+          "block_type": "col_12",
+          "items": [
+            {
+              "small": "Joining Fee",
+              "text_black": "Free",
+              "_type": "col_12"
+            },
+            {
+              "small": "Annual Fee",
+              "text_black": "Free",
+              "_type": "col_12"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "text_black": "42%",
+              "_type": "col_12"
+            },
+            {
+              "small": "Add-on Card Fee",
+              "text_black": "Free",
+              "_type": "col_12"
+            },
+            {
+              "small": "Minimum Repayment Amount",
+              "text_black": "5%",
+              "_type": "col_12"
+            },
+            {
+              "small": "Cash Withdrawal Fee",
+              "text_black": "2.50%",
+              "_type": "col_12"
+            },
+            {
+              "small": "Cash Advance Limit",
+              "text_black": "NA",
+              "_type": "col_12"
+            },
+            {
+              "small": "Card Replacement Fee",
+              "text_black": "₹100",
+              "_type": "col_12"
+            },
+            {
+              "small": "Foreign Transaction Fee",
+              "text_black": "3.50%",
+              "_type": "col_12"
+            },
+            {
+              "small": "Over Limit Penalty",
+              "text_black": "2.50%",
+              "_type": "col_12"
+            },
+            {
+              "small": "Fuel Transaction Surcharge",
+              "text_black": "1%",
+              "_type": "col_12"
+            },
+            {
+              "small": "Reward Point Value",
+              "text_black": "₹1",
+              "_type": "col_12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Charges",
+      "level": "h6",
+      "content": [
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        },
+        {
+          "type": "text",
+          "value": "Add-on Card Fee"
+        },
+        {
+          "type": "text",
+          "value": "Minimum Repayment Amount"
+        },
+        {
+          "type": "text",
+          "value": "Cash Withdrawal Fee"
+        },
+        {
+          "type": "text",
+          "value": "Cash Advance Limit"
+        },
+        {
+          "type": "text",
+          "value": "Card Replacement Fee"
+        },
+        {
+          "type": "text",
+          "value": "Foreign Transaction Fee"
+        },
+        {
+          "type": "text",
+          "value": "Over Limit Penalty"
+        },
+        {
+          "type": "text",
+          "value": "Fuel Transaction Surcharge"
+        },
+        {
+          "type": "text",
+          "value": "Reward Point Value"
+        }
+      ]
+    },
+    {
+      "heading": "Late Payment Charges",
+      "level": "h6",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "col_12",
+          "items": [
+            {
+              "small": "Balance below  ₹100",
+              "text_black": "₹ 0",
+              "_type": "col_12"
+            },
+            {
+              "small": "Balance from ₹100 to ₹500",
+              "text_black": "₹ 100",
+              "_type": "col_12"
+            },
+            {
+              "small": "Balance from ₹501 to ₹5000",
+              "text_black": "₹500",
+              "_type": "col_12"
+            },
+            {
+              "small": "Balance from ₹5001 to ₹10000",
+              "text_black": "₹ 750",
+              "_type": "col_12"
+            },
+            {
+              "small": "Balance from ₹10001 to ₹25000",
+              "text_black": "₹ 900",
+              "_type": "col_12"
+            },
+            {
+              "small": "Balance from ₹25001 to ₹50000",
+              "text_black": "₹ 1000",
+              "_type": "col_12"
+            },
+            {
+              "small": "Balance more than ₹50000",
+              "text_black": "₹ 1200",
+              "_type": "col_12"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Balance below  ₹100"
+        },
+        {
+          "type": "text",
+          "value": "Balance from ₹100 to ₹500"
+        },
+        {
+          "type": "text",
+          "value": "Balance from ₹501 to ₹5000"
+        },
+        {
+          "type": "text",
+          "value": "Balance from ₹5001 to ₹10000"
+        },
+        {
+          "type": "text",
+          "value": "Balance from ₹10001 to ₹25000"
+        },
+        {
+          "type": "text",
+          "value": "Balance from ₹25001 to ₹50000"
+        },
+        {
+          "type": "text",
+          "value": "Balance more than ₹50000"
+        },
+        {
+          "type": "block_list",
+          "block_type": "col_12",
+          "items": [
+            {
+              "card": "Pros Aspects that make this credit card amazing. There are no joining or yearly fees. 3% Amazon cashback for all users. 15% savings on bills at over 2,500 partner restaurants. Round-the-clock client service. No cap on the earnings that can be made using this card. Unlimited reward points that can be redeemed for Amazon Pay balance",
+              "card_body": "Pros Aspects that make this credit card amazing. There are no joining or yearly fees. 3% Amazon cashback for all users. 15% savings on bills at over 2,500 partner restaurants. Round-the-clock client service. No cap on the earnings that can be made using this card. Unlimited reward points that can be redeemed for Amazon Pay balance",
+              "mb_2": "Pros",
+              "sectiondesc": "Aspects that make this credit card amazing.",
+              "cardlist": "There are no joining or yearly fees. 3% Amazon cashback for all users. 15% savings on bills at over 2,500 partner restaurants. Round-the-clock client service. No cap on the earnings that can be made using this card. Unlimited reward points that can be redeemed for Amazon Pay balance",
+              "ol": "There are no joining or yearly fees. 3% Amazon cashback for all users. 15% savings on bills at over 2,500 partner restaurants. Round-the-clock client service. No cap on the earnings that can be made using this card. Unlimited reward points that can be redeemed for Amazon Pay balance",
+              "li": "3% Amazon cashback for all users. 15% savings on bills at over 2,500 partner restaurants.",
+              "span": "3% Amazon cashback for all users. 15% savings on bills at over 2,500 partner restaurants.",
+              "_type": "col_12"
+            },
+            {
+              "card": "Cons Aspects this credit card lacks. No travel or domestic lounge access. No insurance benefits. No reward points for no-cost EMI option on Amazon.in. No entertainment benefits. The cashback is credited as Amazon Pay balance, not cash.",
+              "card_body": "Cons Aspects this credit card lacks. No travel or domestic lounge access. No insurance benefits. No reward points for no-cost EMI option on Amazon.in. No entertainment benefits. The cashback is credited as Amazon Pay balance, not cash.",
+              "mb_2": "Cons",
+              "sectiondesc": "Aspects this credit card lacks.",
+              "cardlist": "No travel or domestic lounge access. No insurance benefits. No reward points for no-cost EMI option on Amazon.in. No entertainment benefits. The cashback is credited as Amazon Pay balance, not cash.",
+              "ol": "No travel or domestic lounge access. No insurance benefits. No reward points for no-cost EMI option on Amazon.in. No entertainment benefits. The cashback is credited as Amazon Pay balance, not cash.",
+              "li": "The cashback is credited as Amazon Pay balance, not cash.",
+              "span": "The cashback is credited as Amazon Pay balance, not cash.",
+              "_type": "col_12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pros",
+      "level": "h5",
+      "content": [
+        {
+          "type": "text",
+          "value": "Aspects that make this credit card amazing."
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "span": "There are no joining or yearly fees.",
+              "_type": "item"
+            },
+            {
+              "span": "3% Amazon cashback for all users. 15% savings on bills at over 2,500 partner restaurants.",
+              "_type": "item"
+            },
+            {
+              "span": "Round-the-clock client service.",
+              "_type": "item"
+            },
+            {
+              "span": "No cap on the earnings that can be made using this card.",
+              "_type": "item"
+            },
+            {
+              "span": "Unlimited reward points that can be redeemed for Amazon Pay balance",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cons",
+      "level": "h5",
+      "content": [
+        {
+          "type": "text",
+          "value": "Aspects this credit card lacks."
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "span": "No travel or domestic lounge access.",
+              "_type": "item"
+            },
+            {
+              "span": "No insurance benefits.",
+              "_type": "item"
+            },
+            {
+              "span": "No reward points for no-cost EMI option on Amazon.in.",
+              "_type": "item"
+            },
+            {
+              "span": "No entertainment benefits.",
+              "_type": "item"
+            },
+            {
+              "span": "The cashback is credited as Amazon Pay balance, not cash.",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Amazon Pay ICICI Bank Rating & Reviews",
       "level": "h2",
-      "text": "Amazon Pay ICICI Bank Rating & Reviews"
+      "content": [
+        {
+          "type": "text",
+          "value": "This is the truth, the whole truth, and nothing but the truth; brought to you by the other users."
+        },
+        {
+          "type": "block_list",
+          "block_type": "col_12",
+          "items": [
+            {
+              "fw_600": "Charges",
+              "stars": "(4)",
+              "small": "(4)",
+              "_type": "col_12"
+            },
+            {
+              "fw_600": "Rewards",
+              "stars": "(3.5)",
+              "small": "(3.5)",
+              "_type": "col_12"
+            },
+            {
+              "fw_600": "Customer Service",
+              "stars": "(4)",
+              "small": "(4)",
+              "_type": "col_12"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Charges"
+        },
+        {
+          "type": "text",
+          "value": "Rewards"
+        },
+        {
+          "type": "text",
+          "value": "Customer Service"
+        },
+        {
+          "type": "block_list",
+          "block_type": "col_12",
+          "items": [
+            {
+              "h3": "How to apply for an Amazon Pay ICICI Bank Credit Card?",
+              "strong": "People who want a simple and straightforward rewards program:",
+              "p": "To Apply for the card through the Amazon shopping app, proceed with the following steps: Step 1: Go to the Amazon Pay section of the mobile app. Step 2 : Click on the \"Amazon Pay ICICI Card\" on the top, right below the \"Total Cashback earned\" section. You can also click on the promotional banner in the Amazon Pay section of the app. Step 3: You will be redirected to a page with the card's features. Click on the \"Complete my Application\" button. Step 4: Then, you will be redirected to ICICI Bank's page, where you must enter an OTP sent to the mobile number registered with your Amazon account. Step 5: After entering the OTP, fill in all the required details and upload all the necessary documents to complete the process.",
+              "a": "HDFC Millennia Credit Card",
+              "a_url": "https://select.finology.in/credit-card/hdfc-bank-millenia-credit-card",
+              "table": "Best For Amazon Online Shoppers and Prime Members Joining Fee Nil Renewal Fee Nil Welcome benefits ₹1500 cashback on Amazon Pay Best Feature 5% cash back on purchases from Amazon (for Prime members)",
+              "tbody": "Best For Amazon Online Shoppers and Prime Members Joining Fee Nil Renewal Fee Nil Welcome benefits ₹1500 cashback on Amazon Pay Best Feature 5% cash back on purchases from Amazon (for Prime members)",
+              "tr": "Best Feature 5% cash back on purchases from Amazon (for Prime members)",
+              "td": "5% cash back on purchases from Amazon (for Prime members)",
+              "ul": "With a few exclusions, Prime members get 5% cash back on all purchases made on Amazon India. With the same exclusions applicable, non-prime customers receive 3% cashback Users should note that this 5% or 3% cashback on Amazon is only valid for Amazon India purchases. The cashback applicable for purchases from any other Amazon country-specific domain would be 1%, the same as for any other online transaction. Payments for books (including physical books, Kindle e-books, and Audible audiobooks), bill payments, mobile and DTH recharges, plane ticket reservations, movie or bus tickets, and loading balance to Amazon Pay Wallet all get a 2% reward. The Amazon payment option will also get 2% cash back on purchases from over 100 partner shops. The user will only get 2% cashback if they utilize the Login with Amazon option on the partner merchant's website; otherwise, the standard reward of 1% will apply. Amazon partner merchants featuring the Login with Amazon option include Swiggy, Yatra, Cafe Coffee Day, Red Bus, and others Except for purchases made at gas stations, 1% cashback is available on all other transactions made with the card, both online and offline.",
+              "li": "People who want a simple and straightforward rewards program: The Amazon Pay ICICI Bank Credit Card offers a simple and straightforward rewards program. You earn 5% cashback on all of your Amazon purchases, and you can redeem your cashback for Amazon Pay balance.",
+              "_type": "col_12"
+            },
+            {
+              "h3": "Amazon Pay ICICI Bank Credit Card Eligibility",
+              "strong": "Amazon Pay ICICI Bank Credit Card Eligibility",
+              "ul": "Age: 21 to 60 years Occupation: Salaried or Self Employed Income: Applicants must have a stable source of income to be eligible for this credit card.",
+              "li": "Income: Applicants must have a stable source of income to be eligible for this credit card.",
+              "_type": "col_12"
+            },
+            {
+              "h3": "Documents Required",
+              "strong": "Documents Required",
+              "ul": "Proof of identity: PAN Card, Aadhaar card, Driver’s License, Passport, Voter’s ID, Overseas Citizen of India Card, Person of Indian Origin Card, Job card issued by NREGA, Letters issued by the UIDAI or any other government-approved photo ID proof. Proof of Address: Aadhaar card, Driver’s License, Passport, Utility Bill not more than 3 months old, Ration Card, Property Registration Document, Person of Indian Origin Card, Job card issued by NREGA, Bank Account Statement, or any other government-approved address proof. Proof of Income: Latest one or two salary slips (not more than 3 months old), latest Form 16, and the last 3 months’ bank statement.",
+              "li": "Proof of Address: Aadhaar card, Driver’s License, Passport, Utility Bill not more than 3 months old, Ration Card, Property Registration Document, Person of Indian Origin Card, Job card issued by NREGA, Bank Account Statement, or any other government-approved address proof.",
+              "_type": "col_12"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "a": "credit cards",
+              "a_url": "https://select.finology.in/credit-card",
+              "_type": "item"
+            },
+            {
+              "a": "HDFC Millennia Credit Card",
+              "a_url": "https://select.finology.in/credit-card/hdfc-bank-millenia-credit-card",
+              "_type": "item"
+            },
+            {
+              "strong": "Step 1:",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Amazon Pay ICICI Bank Credit Card Review",
       "level": "h3",
-      "text": "Amazon Pay ICICI Bank Credit Card Review"
+      "content": [
+        {
+          "type": "text",
+          "value": "If you are a loyal Amazon shopper, the Amazon Pay ICICI Credit Card might be a good option for you. It offers a 5% cashback on Amazon purchases for Prime Members and 3% for Non-Prime members. Additionally, cardholders can earn 2% cashback on purchases from Amazon Pay partner merchants and 1% on all other transactions. Although there are no benefits for travel or entertainment, the card comes with many cashback perks and discounts, and there is no annual or joining fee. If you frequently shop online and expect to benefit from the card's features, then it could be a great choice for you."
+        },
+        {
+          "type": "text",
+          "value": "However, if you prefer cashback on other categories as well, you can check out the following credit cards :"
+        },
+        {
+          "type": "text",
+          "value": "1. SBI Cashback Credit Card 2. Axis Bank Ace Credit Card 3. HDFC Millennia Credit Card"
+        }
+      ]
     },
     {
+      "heading": "Overview",
       "level": "h3",
-      "text": "Overview"
+      "content": [
+        {
+          "type": "text",
+          "value": "Best For"
+        },
+        {
+          "type": "text",
+          "value": "Best Feature"
+        },
+        {
+          "type": "text",
+          "value": "5% cash back on purchases from Amazon (for Prime members)"
+        }
+      ]
     },
     {
+      "heading": "Who should get Amazon Pay ICICI Bank Credit Card?",
       "level": "h3",
-      "text": "Who should get Amazon Pay ICICI Bank Credit Card?"
+      "content": [
+        {
+          "type": "text",
+          "value": "The Amazon Pay ICICI Bank Credit Card is a good option for the following people:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "strong": "Frequent Amazon shoppers:",
+              "_type": "item"
+            },
+            {
+              "strong": "People who want a simple and straightforward rewards program:",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Amazon Pay ICICI Bank Cashback",
       "level": "h3",
-      "text": "Amazon Pay ICICI Bank Cashback"
+      "content": [
+        {
+          "type": "text",
+          "value": "Without a doubt, the Amazon Pay ICICI Bank Credit Card is the best-suited and must-have card for Amazon shoppers, mainly if the user is a Prime member. If users adore Amazon, it goes without saying that users have a Prime membership! In any case, Amazon Prime members will appreciate the perks of this card much more."
+        }
+      ]
     },
     {
+      "heading": "How to apply for an Amazon Pay ICICI Bank Credit Card?",
       "level": "h3",
-      "text": "How to apply for an Amazon Pay ICICI Bank Credit Card?"
+      "content": [
+        {
+          "type": "text",
+          "value": "To Apply for the card through the Amazon shopping app, proceed with the following steps: Step 1: Go to the Amazon Pay section of the mobile app. Step 2 : Click on the \"Amazon Pay ICICI Card\" on the top, right below the \"Total Cashback earned\" section. You can also click on the promotional banner in the Amazon Pay section of the app. Step 3: You will be redirected to a page with the card's features. Click on the \"Complete my Application\" button. Step 4: Then, you will be redirected to ICICI Bank's page, where you must enter an OTP sent to the mobile number registered with your Amazon account. Step 5: After entering the OTP, fill in all the required details and upload all the necessary documents to complete the process."
+        }
+      ]
     },
     {
+      "heading": "Amazon Pay ICICI Bank Credit Card Eligibility",
       "level": "h3",
-      "text": "Amazon Pay ICICI Bank Credit Card Eligibility"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "strong": "Age:",
+              "_type": "item"
+            },
+            {
+              "strong": "Occupation:",
+              "_type": "item"
+            },
+            {
+              "strong": "Income:",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Documents Required",
       "level": "h3",
-      "text": "Documents Required"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "strong": "Proof of identity:",
+              "_type": "item"
+            },
+            {
+              "strong": "Proof of Address:",
+              "_type": "item"
+            },
+            {
+              "strong": "Proof of Income:",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "ICICI Bank Cards Issued & Spends",
+      "level": "h5",
+      "content": [
+        {
+          "type": "text",
+          "value": "Keep an eye on the credit card's monthly performance through the number of cards issued and the cumulative transaction value!"
+        },
+        {
+          "type": "block_list",
+          "block_type": "col_12",
+          "items": [
+            {
+              "small": "Bank name:",
+              "text_black": "ICICI Bank",
+              "_type": "col_12"
+            },
+            {
+              "small": "ICICI Bank Credit Card Customer Care Number:",
+              "text_black": "1800 1020 123",
+              "_type": "col_12"
+            },
+            {
+              "small": "ICICI Bank Card Offers:",
+              "text_black": "View Offers",
+              "a": "View Offers",
+              "a_url": "https://www.icicibank.com/offers/categories/category-listing/credit-card",
+              "_type": "col_12"
+            },
+            {
+              "small": "Total Cards:",
+              "text_black": "1,82,68,429",
+              "_type": "col_12"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Bank name:"
+        },
+        {
+          "type": "text",
+          "value": "ICICI Bank Credit Card Customer Care Number:"
+        },
+        {
+          "type": "text",
+          "value": "ICICI Bank Card Offers:"
+        },
+        {
+          "type": "text",
+          "value": "Total Cards:"
+        }
+      ]
+    },
+    {
+      "heading": "ICICI Bank Credit Card News",
+      "level": "h5",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "news",
+          "items": [
+            {
+              "mb05": "12 Jun 2024, Wednesday",
+              "fs_1125": "1. ICICI Bank revises credit card charges, introduces key fee eliminations starting July.",
+              "fs_09": "ICICI Bank, one of India's leading private sector banks, has announced significant changes to its credit card fee structure, bringing cheers to its vast customer base. The revisions, set to be effective from 1 July 2024- No Charge for Charge Slip Requests: The Rs 100 fee for charge slip requests has been eliminated. Removal of Cheque/Cash Pickup Fee: Previously a Rs 100 fee, this charge for cheque or cash pickup service has been scrapped. Dial-a-Draft Service Fee Waived: The bank removes the 3% charge or up to Rs 300 for the Dial-a-Draft service. No Processing Fees for Outstation Cheques: Charges of 1% or up to Rs 100 for processing outstation cheques are discontinued. Free Duplicate Bank Statements: The Rs 100 fee for issuing duplicate bank statements for periods up to three months has been removed. Standard Card Replacement Fee: A new, standardized card replacement fee of Rs 200 is introduced. Changes in Amazon Pay ICICI Credit Card Rewards: Effective from 18 June, rent payments through the card will not earn reward points; however, the 1% discount on fuel surcharge remains unaffected. Specification on Reward Points Accumulation: Reward points will not be earned on EMI transactions and gold purchases. ICICI Bank's updated fee structure and rewards program reflect a shift towards more customer-friendly practices aimed at enhancing the banking experience for its credit card users.",
+              "p": "ICICI Bank, one of India's leading private sector banks, has announced significant changes to its credit card fee structure, bringing cheers to its vast customer base. The revisions, set to be effective from 1 July 2024-",
+              "ol": "No Charge for Charge Slip Requests: The Rs 100 fee for charge slip requests has been eliminated. Removal of Cheque/Cash Pickup Fee: Previously a Rs 100 fee, this charge for cheque or cash pickup service has been scrapped. Dial-a-Draft Service Fee Waived: The bank removes the 3% charge or up to Rs 300 for the Dial-a-Draft service. No Processing Fees for Outstation Cheques: Charges of 1% or up to Rs 100 for processing outstation cheques are discontinued. Free Duplicate Bank Statements: The Rs 100 fee for issuing duplicate bank statements for periods up to three months has been removed. Standard Card Replacement Fee: A new, standardized card replacement fee of Rs 200 is introduced. Changes in Amazon Pay ICICI Credit Card Rewards: Effective from 18 June, rent payments through the card will not earn reward points; however, the 1% discount on fuel surcharge remains unaffected. Specification on Reward Points Accumulation: Reward points will not be earned on EMI transactions and gold purchases.",
+              "li": "Changes in Amazon Pay ICICI Credit Card Rewards: Effective from 18 June, rent payments through the card will not earn reward points; however, the 1% discount on fuel surcharge remains unaffected.",
+              "strong": "Changes in Amazon Pay ICICI Credit Card Rewards:",
+              "a": "Amazon Pay ICICI Credit Card",
+              "a_url": "https://select.finology.in/credit-card/icici-bank-amazon-pay-credit-card",
+              "span": "Amazon Pay ICICI Credit Card",
+              "_type": "news"
+            },
+            {
+              "mb05": "05 Jun 2024, Wednesday",
+              "fs_1125": "2. Adani Group and ICICI Bank launch a co-branded credit card; Get to know the key features here.",
+              "fs_09": "ICICI Bank and Adani One have partnered to launch co-branded credit cards, marking Adani Group's entry into the retail financial sector. The cards, available in two variants, Adani One ICICI Bank Signature Credit Card and Adani One ICICI Bank Platinum Credit Card, offer travel benefits and rewards programs and aim to enhance the cardholder's lifestyle. Here are some of the key features: 1. Key benefits of the Adani One ICICI Signature Credit Card: 7% Reward points on the Adani One ecosystem Earn 1.5% as Adani Reward points on other domestic spend categories (excluding fuel and rent payments) Earn 2% as Adani Reward points on the international spend category Earn 0.5% as Adani Reward points on utility and insurance spend Enjoy 2 Meet and Greet services per year (1 on card activation and second on Rs 3 lakh spent) Enjoy 4 premium lounge upgrades every quarter Avail 4 valet parking every year Avail 4 premium car parking every year on card activation Avail 8 porter services every year 2. Key benefits of the Adani One Platinum Credit Card Welcome vouchers worth Rs 5000 on card activation 3% Reward points on the Adani One ecosystem Exclusive benefits of 4 Porter and 2 premium Car parking services per year at Adani-managed airports 8 Domestic lounge access and premium upgrades at Adani-managed airports Buy one ticket and get 25% off up to Rs 100 on the second ticket twice every month through BookMyShow Earn 1% as Adani Reward points on all other domestic spending categories (excluding fuel and rent payments) Earn 1.5% as Adani Reward points on the international spending category Earn 0.5% as Adani Reward points on utility and insurance spend Enjoy 2 complimentary domestic lounge accesses per quarter after card activation Avail 1% fuel surcharge waiver on all fuel transactions of up to Rs 4,000 at any fuel outlet",
+              "p": "ICICI Bank and Adani One have partnered to launch co-branded credit cards, marking Adani Group's entry into the retail financial sector. The cards, available in two variants, Adani One ICICI Bank Signature Credit Card and Adani One ICICI Bank Platinum Credit Card, offer travel benefits and rewards programs and aim to enhance the cardholder's lifestyle.",
+              "strong": "1. Key benefits of the Adani One ICICI Signature Credit Card:",
+              "ul": "Welcome vouchers worth Rs 5000 on card activation 3% Reward points on the Adani One ecosystem Exclusive benefits of 4 Porter and 2 premium Car parking services per year at Adani-managed airports 8 Domestic lounge access and premium upgrades at Adani-managed airports Buy one ticket and get 25% off up to Rs 100 on the second ticket twice every month through BookMyShow Earn 1% as Adani Reward points on all other domestic spending categories (excluding fuel and rent payments) Earn 1.5% as Adani Reward points on the international spending category Earn 0.5% as Adani Reward points on utility and insurance spend Enjoy 2 complimentary domestic lounge accesses per quarter after card activation Avail 1% fuel surcharge waiver on all fuel transactions of up to Rs 4,000 at any fuel outlet",
+              "li": "Earn 1% as Adani Reward points on all other domestic spending categories (excluding fuel and rent payments)",
+              "_type": "news"
+            },
+            {
+              "mb05": "23 Mar 2024, Saturday",
+              "fs_1125": "3. Rules for 18 Credit Cards Will Change at ICICI Bank",
+              "fs_09": "ICICI Bank intends to change the benefits of airport lounge access linked to a few of its credit cards starting on 1 April 2024. \"Starting 1 April 2024, you can enjoy one complimentary airport lounge access by spending Rs. 35,000 in the preceding calendar quarter,\" according to the website of ICICI Bank. Access for the next calendar quarter will be provided in accordance with the amount paid during the preceding quarter. Spending at least Rs. 35,000 in the January, February, and March 2024 quarters, as well as the following quarters, will get you complimentary lounge access for the months of April, May, and June 2024.",
+              "p": "ICICI Bank intends to change the benefits of airport lounge access linked to a few of its credit cards starting on 1 April 2024. \"Starting 1 April 2024, you can enjoy one complimentary airport lounge access by spending Rs. 35,000 in the preceding calendar quarter,\" according to the website of ICICI Bank. Access for the next calendar quarter will be provided in accordance with the amount paid during the preceding quarter. Spending at least Rs. 35,000 in the January, February, and March 2024 quarters, as well as the following quarters, will get you complimentary lounge access for the months of April, May, and June 2024.",
+              "_type": "news"
+            },
+            {
+              "mb05": "22 Apr 2023, Saturday",
+              "fs_1125": "4. ICICI Suffers a Data Breach",
+              "fs_09": "Cybernews research team recently uncovered a data breach of over 3.6 million credit card users of ICICI Bank. The data was found misconfigured and publicly accessible on a cloud storage platform named Digital Ocean. ICICI has been constantly denying any claims made in regards to said data breach, but based on reports, customers’ bank account details, credit card numbers, full names, dates of birth, home addresses, phone numbers, and emails have been compromised.",
+              "p": "ICICI has been constantly denying any claims made in regards to said data breach, but based on reports, customers’ bank account details, credit card numbers, full names, dates of birth, home addresses, phone numbers, and emails have been compromised.",
+              "_type": "news"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "ICICI Bank, one of India's leading private sector banks, has announced significant changes to its credit card fee structure, bringing cheers to its vast customer base. The revisions, set to be effective from 1 July 2024-"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "strong": "No Charge for Charge Slip Requests:",
+              "_type": "item"
+            },
+            {
+              "strong": "Removal of Cheque/Cash Pickup Fee:",
+              "_type": "item"
+            },
+            {
+              "strong": "Dial-a-Draft Service Fee Waived:",
+              "_type": "item"
+            },
+            {
+              "strong": "No Processing Fees for Outstation Cheques:",
+              "_type": "item"
+            },
+            {
+              "strong": "Free Duplicate Bank Statements:",
+              "_type": "item"
+            },
+            {
+              "strong": "Standard Card Replacement Fee:",
+              "_type": "item"
+            },
+            {
+              "strong": "Changes in Amazon Pay ICICI Credit Card Rewards:",
+              "a": "Amazon Pay ICICI Credit Card",
+              "a_url": "https://select.finology.in/credit-card/icici-bank-amazon-pay-credit-card",
+              "span": "Amazon Pay ICICI Credit Card",
+              "_type": "item"
+            },
+            {
+              "strong": "Specification on Reward Points Accumulation:",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "ICICI Bank's updated fee structure and rewards program reflect a shift towards more customer-friendly practices aimed at enhancing the banking experience for its credit card users."
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "strong": "Adani One ICICI Bank Signature Credit Card",
+              "_type": "item"
+            },
+            {
+              "strong": "Here are some of the key features:",
+              "_type": "item"
+            },
+            {
+              "strong": "1. Key benefits of the Adani One ICICI Signature Credit Card:",
+              "_type": "item"
+            },
+            {
+              "strong": "2. Key benefits of the Adani One Platinum Credit Card",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "ICICI Bank and Adani One have partnered to launch co-branded credit cards, marking Adani Group's entry into the retail financial sector. The cards, available in two variants, Adani One ICICI Bank Signature Credit Card and Adani One ICICI Bank Platinum Credit Card, offer travel benefits and rewards programs and aim to enhance the cardholder's lifestyle."
+        },
+        {
+          "type": "text",
+          "value": "Here are some of the key features:"
+        },
+        {
+          "type": "text",
+          "value": "1. Key benefits of the Adani One ICICI Signature Credit Card:"
+        },
+        {
+          "type": "text",
+          "value": "2. Key benefits of the Adani One Platinum Credit Card"
+        },
+        {
+          "type": "text",
+          "value": "ICICI Bank intends to change the benefits of airport lounge access linked to a few of its credit cards starting on 1 April 2024. \"Starting 1 April 2024, you can enjoy one complimentary airport lounge access by spending Rs. 35,000 in the preceding calendar quarter,\" according to the website of ICICI Bank. Access for the next calendar quarter will be provided in accordance with the amount paid during the preceding quarter. Spending at least Rs. 35,000 in the January, February, and March 2024 quarters, as well as the following quarters, will get you complimentary lounge access for the months of April, May, and June 2024."
+        },
+        {
+          "type": "text",
+          "value": "Cybernews research team recently uncovered a data breach of over 3.6 million credit card users of ICICI Bank. The data was found misconfigured and publicly accessible on a cloud storage platform named Digital Ocean."
+        },
+        {
+          "type": "text",
+          "value": "ICICI has been constantly denying any claims made in regards to said data breach, but based on reports, customers’ bank account details, credit card numbers, full names, dates of birth, home addresses, phone numbers, and emails have been compromised."
+        }
+      ]
+    },
+    {
+      "heading": "Amazon Pay ICICI Bank Customer Reviews",
+      "level": "h5",
+      "content": [
+        {
+          "type": "text",
+          "value": "Overall Rating"
+        },
+        {
+          "type": "text",
+          "value": "Based on 4 reviews"
+        },
+        {
+          "type": "block_list",
+          "block_type": "mb_3",
+          "items": [
+            {
+              "span": "5",
+              "text_primary_50": "75%",
+              "_type": "mb_3"
+            },
+            {
+              "span": "4",
+              "text_primary_50": "25%",
+              "_type": "mb_3"
+            },
+            {
+              "span": "3",
+              "text_primary_50": "0%",
+              "_type": "mb_3"
+            },
+            {
+              "span": "2",
+              "text_primary_50": "0%",
+              "_type": "mb_3"
+            },
+            {
+              "span": "1",
+              "text_primary_50": "0%",
+              "_type": "mb_3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Rating Summary"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "w_100": "Fees 0 votes",
+              "fw_500": "Fees",
+              "float_right": "0 votes",
+              "_type": "item"
+            },
+            {
+              "w_100": "Interest Rate 0 votes",
+              "fw_500": "Interest Rate",
+              "float_right": "0 votes",
+              "_type": "item"
+            },
+            {
+              "w_100": "Rewards 0 votes",
+              "fw_500": "Rewards",
+              "float_right": "0 votes",
+              "_type": "item"
+            },
+            {
+              "w_100": "Benefits 0 votes",
+              "fw_500": "Benefits",
+              "float_right": "0 votes",
+              "_type": "item"
+            },
+            {
+              "w_100": "Customer Service 0 votes",
+              "fw_500": "Customer Service",
+              "float_right": "0 votes",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Review Analytics"
+        },
+        {
+          "type": "text",
+          "value": "Fees 0 votes"
+        },
+        {
+          "type": "text",
+          "value": "Interest Rate 0 votes"
+        },
+        {
+          "type": "text",
+          "value": "Rewards 0 votes"
+        },
+        {
+          "type": "text",
+          "value": "Benefits 0 votes"
+        },
+        {
+          "type": "text",
+          "value": "Customer Service 0 votes"
+        }
+      ]
+    },
+    {
+      "heading": "Similar Credit Cards",
       "level": "h3",
-      "text": "Similar Credit Cards"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "d_flex",
+          "items": [
+            {
+              "m_col_100": "SBI Cashback (4.8) Full Details Cashback Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate - Joining Fee ₹999 Annual Fee ₹999 Annual Percentage Rate 45%",
+              "card": "SBI Cashback (4.8) Full Details Cashback Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate - Joining Fee ₹999 Annual Fee ₹999 Annual Percentage Rate 45%",
+              "card_body": "SBI Cashback (4.8) Full Details Cashback Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate - Joining Fee ₹999 Annual Fee ₹999 Annual Percentage Rate 45%",
+              "no_gutters": "SBI Cashback (4.8) Full Details Cashback Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate - Joining Fee ₹999 Annual Fee ₹999 Annual Percentage Rate 45%",
+              "col_12": "SBI Cashback (4.8) Full Details Cashback Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate - Joining Fee ₹999 Annual Fee ₹999 Annual Percentage Rate 45%",
+              "h4": "SBI Cashback (4.8) Full Details",
+              "text_decoration_none": "SBI Cashback",
+              "text_decoration_none_url": "https://select.finology.in/credit-card/sbi-cashback-credit-card",
+              "stars": "(4.8)",
+              "small": "Annual Percentage Rate",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/credit-card/sbi-cashback-credit-card",
+              "card_benefits": "Cashback Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping",
+              "d_flex": "Welcome Bonus Travel Fuel Rewards Shopping",
+              "brokertype": "Best For : Cashback",
+              "badge": "Best For : Cashback",
+              "d_md_flex": "Welcome Bonus",
+              "cardicon": "Welcome Bonus",
+              "col_6": "Annual Percentage Rate 45%",
+              "span": "Reward Rate",
+              "text_black": "₹999",
+              "_type": "d_flex"
+            },
+            {
+              "m_col_100": "Axis Bank Ace (4.6) Full Details Regular Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate - Joining Fee ₹499 Annual Fee ₹499 Annual Percentage Rate 52.86%",
+              "card": "Axis Bank Ace (4.6) Full Details Regular Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate - Joining Fee ₹499 Annual Fee ₹499 Annual Percentage Rate 52.86%",
+              "card_body": "Axis Bank Ace (4.6) Full Details Regular Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate - Joining Fee ₹499 Annual Fee ₹499 Annual Percentage Rate 52.86%",
+              "no_gutters": "Axis Bank Ace (4.6) Full Details Regular Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate - Joining Fee ₹499 Annual Fee ₹499 Annual Percentage Rate 52.86%",
+              "col_12": "Axis Bank Ace (4.6) Full Details Regular Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate - Joining Fee ₹499 Annual Fee ₹499 Annual Percentage Rate 52.86%",
+              "h4": "Axis Bank Ace (4.6) Full Details",
+              "text_decoration_none": "Axis Bank Ace",
+              "text_decoration_none_url": "https://select.finology.in/credit-card/axis-bank-ace-credit-card",
+              "stars": "(4.6)",
+              "small": "Annual Percentage Rate",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/credit-card/axis-bank-ace-credit-card",
+              "card_benefits": "Regular Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping",
+              "d_flex": "Welcome Bonus Travel Fuel Rewards Shopping",
+              "brokertype": "Best For : Cashback",
+              "badge": "Best For : Cashback",
+              "d_md_flex": "Welcome Bonus",
+              "cardicon": "Welcome Bonus",
+              "col_6": "Annual Percentage Rate 52.86%",
+              "span": "Reward Rate",
+              "text_black": "52.86%",
+              "_type": "d_flex"
+            },
+            {
+              "m_col_100": "HDFC Bank Millennia (4.5) Full Details Regular Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate - Joining Fee ₹1,000 Annual Fee ₹1,000 Annual Percentage Rate 43.2%",
+              "card": "HDFC Bank Millennia (4.5) Full Details Regular Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate - Joining Fee ₹1,000 Annual Fee ₹1,000 Annual Percentage Rate 43.2%",
+              "card_body": "HDFC Bank Millennia (4.5) Full Details Regular Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate - Joining Fee ₹1,000 Annual Fee ₹1,000 Annual Percentage Rate 43.2%",
+              "no_gutters": "HDFC Bank Millennia (4.5) Full Details Regular Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate - Joining Fee ₹1,000 Annual Fee ₹1,000 Annual Percentage Rate 43.2%",
+              "col_12": "HDFC Bank Millennia (4.5) Full Details Regular Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate - Joining Fee ₹1,000 Annual Fee ₹1,000 Annual Percentage Rate 43.2%",
+              "h4": "HDFC Bank Millennia (4.5) Full Details",
+              "text_decoration_none": "HDFC Bank Millennia",
+              "text_decoration_none_url": "https://select.finology.in/credit-card/hdfc-bank-millenia-credit-card",
+              "stars": "(4.5)",
+              "small": "Annual Percentage Rate",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/credit-card/hdfc-bank-millenia-credit-card",
+              "card_benefits": "Regular Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping",
+              "d_flex": "Welcome Bonus Travel Fuel Rewards Shopping",
+              "brokertype": "Best For : Cashback",
+              "badge": "Best For : Cashback",
+              "d_md_flex": "Welcome Bonus",
+              "cardicon": "Welcome Bonus",
+              "col_6": "Annual Percentage Rate 43.2%",
+              "span": "Reward Rate",
+              "text_black": "₹1,000",
+              "_type": "d_flex"
+            },
+            {
+              "m_col_100": "Standard Chartered Smart (4.3) Full Details Cashback Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate - Joining Fee ₹499 Annual Fee ₹499 Annual Percentage Rate 45%",
+              "card": "Standard Chartered Smart (4.3) Full Details Cashback Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate - Joining Fee ₹499 Annual Fee ₹499 Annual Percentage Rate 45%",
+              "card_body": "Standard Chartered Smart (4.3) Full Details Cashback Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate - Joining Fee ₹499 Annual Fee ₹499 Annual Percentage Rate 45%",
+              "no_gutters": "Standard Chartered Smart (4.3) Full Details Cashback Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate - Joining Fee ₹499 Annual Fee ₹499 Annual Percentage Rate 45%",
+              "col_12": "Standard Chartered Smart (4.3) Full Details Cashback Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate - Joining Fee ₹499 Annual Fee ₹499 Annual Percentage Rate 45%",
+              "h4": "Standard Chartered Smart (4.3) Full Details",
+              "text_decoration_none": "Standard Chartered Smart",
+              "text_decoration_none_url": "https://select.finology.in/credit-card/standard-chartered-smart-credit-card",
+              "stars": "(4.3)",
+              "small": "Annual Percentage Rate",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/credit-card/standard-chartered-smart-credit-card",
+              "card_benefits": "Cashback Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping",
+              "d_flex": "Welcome Bonus Travel Fuel Rewards Shopping",
+              "brokertype": "Best For : Cashback",
+              "badge": "Best For : Cashback",
+              "d_md_flex": "Welcome Bonus",
+              "cardicon": "Welcome Bonus",
+              "col_6": "Annual Percentage Rate 45%",
+              "span": "Reward Rate",
+              "text_black": "₹499",
+              "_type": "d_flex"
+            },
+            {
+              "m_col_100": "Myntra Kotak (4.3) Full Details Co-Branded Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate - Joining Fee ₹500 Annual Fee ₹500 Annual Percentage Rate 44.4%",
+              "card": "Myntra Kotak (4.3) Full Details Co-Branded Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate - Joining Fee ₹500 Annual Fee ₹500 Annual Percentage Rate 44.4%",
+              "card_body": "Myntra Kotak (4.3) Full Details Co-Branded Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate - Joining Fee ₹500 Annual Fee ₹500 Annual Percentage Rate 44.4%",
+              "no_gutters": "Myntra Kotak (4.3) Full Details Co-Branded Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate - Joining Fee ₹500 Annual Fee ₹500 Annual Percentage Rate 44.4%",
+              "col_12": "Myntra Kotak (4.3) Full Details Co-Branded Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate - Joining Fee ₹500 Annual Fee ₹500 Annual Percentage Rate 44.4%",
+              "h4": "Myntra Kotak (4.3) Full Details",
+              "text_decoration_none": "Myntra Kotak",
+              "text_decoration_none_url": "https://select.finology.in/credit-card/myntra-kotak-credit-card",
+              "stars": "(4.3)",
+              "small": "Annual Percentage Rate",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/credit-card/myntra-kotak-credit-card",
+              "card_benefits": "Co-Branded Best For : Cashback Welcome Bonus Travel Fuel Rewards Shopping",
+              "d_flex": "Welcome Bonus Travel Fuel Rewards Shopping",
+              "brokertype": "Best For : Cashback",
+              "badge": "Best For : Cashback",
+              "d_md_flex": "Welcome Bonus",
+              "cardicon": "Welcome Bonus",
+              "col_6": "Annual Percentage Rate 44.4%",
+              "span": "Reward Rate",
+              "text_black": "44.4%",
+              "_type": "d_flex"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "SBI Cashback (4.8) Full Details",
       "level": "h4",
-      "text": "🤩 Tell us your Thoughts!"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "brokertype",
+          "items": [
+            {
+              "badge": "Cashback",
+              "_type": "brokertype"
+            },
+            {
+              "badge": "Best For : Cashback",
+              "_type": "brokertype"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Welcome Bonus",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Travel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Fuel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Rewards",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Reward Rate",
+              "span": "Reward Rate",
+              "text_black": "-",
+              "_type": "card"
+            },
+            {
+              "small": "Joining Fee",
+              "span": "Fee",
+              "text_black": "₹999",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Fee",
+              "span": "Fee",
+              "text_black": "₹999",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "span": "Rate",
+              "text_black": "45%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Reward Rate"
+        },
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        }
+      ]
     },
     {
+      "heading": "Axis Bank Ace (4.6) Full Details",
       "level": "h4",
-      "text": "😜 Not Logged in!"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "brokertype",
+          "items": [
+            {
+              "badge": "Regular",
+              "_type": "brokertype"
+            },
+            {
+              "badge": "Best For : Cashback",
+              "_type": "brokertype"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Welcome Bonus",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Travel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Fuel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Rewards",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Reward Rate",
+              "span": "Reward Rate",
+              "text_black": "-",
+              "_type": "card"
+            },
+            {
+              "small": "Joining Fee",
+              "span": "Fee",
+              "text_black": "₹499",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Fee",
+              "span": "Fee",
+              "text_black": "₹499",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "span": "Rate",
+              "text_black": "52.86%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Reward Rate"
+        },
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        }
+      ]
     },
     {
+      "heading": "HDFC Bank Millennia (4.5) Full Details",
       "level": "h4",
-      "text": "SBI Cashback (4.8) Full Details"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "brokertype",
+          "items": [
+            {
+              "badge": "Regular",
+              "_type": "brokertype"
+            },
+            {
+              "badge": "Best For : Cashback",
+              "_type": "brokertype"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Welcome Bonus",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Travel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Fuel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Rewards",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Reward Rate",
+              "span": "Reward Rate",
+              "text_black": "-",
+              "_type": "card"
+            },
+            {
+              "small": "Joining Fee",
+              "span": "Fee",
+              "text_black": "₹1,000",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Fee",
+              "span": "Fee",
+              "text_black": "₹1,000",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "span": "Rate",
+              "text_black": "43.2%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Reward Rate"
+        },
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        }
+      ]
     },
     {
+      "heading": "Standard Chartered Smart (4.3) Full Details",
       "level": "h4",
-      "text": "Axis Bank Ace (4.6) Full Details"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "brokertype",
+          "items": [
+            {
+              "badge": "Cashback",
+              "_type": "brokertype"
+            },
+            {
+              "badge": "Best For : Cashback",
+              "_type": "brokertype"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Welcome Bonus",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Travel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Fuel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Rewards",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Reward Rate",
+              "span": "Reward Rate",
+              "text_black": "-",
+              "_type": "card"
+            },
+            {
+              "small": "Joining Fee",
+              "span": "Fee",
+              "text_black": "₹499",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Fee",
+              "span": "Fee",
+              "text_black": "₹499",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "span": "Rate",
+              "text_black": "45%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Reward Rate"
+        },
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        }
+      ]
     },
     {
+      "heading": "Myntra Kotak (4.3) Full Details",
       "level": "h4",
-      "text": "HDFC Bank Millennia (4.5) Full Details"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "brokertype",
+          "items": [
+            {
+              "badge": "Co-Branded",
+              "_type": "brokertype"
+            },
+            {
+              "badge": "Best For : Cashback",
+              "_type": "brokertype"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Welcome Bonus",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Travel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Fuel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Rewards",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Reward Rate",
+              "span": "Reward Rate",
+              "text_black": "-",
+              "_type": "card"
+            },
+            {
+              "small": "Joining Fee",
+              "span": "Fee",
+              "text_black": "₹500",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Fee",
+              "span": "Fee",
+              "text_black": "₹500",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "span": "Rate",
+              "text_black": "44.4%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Reward Rate"
+        },
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        }
+      ]
     },
     {
-      "level": "h4",
-      "text": "Standard Chartered Smart (4.3) Full Details"
-    },
-    {
-      "level": "h4",
-      "text": "Myntra Kotak (4.3) Full Details"
-    },
-    {
-      "level": "h4",
-      "text": "👍 Great Choice!"
-    },
-    {
+      "heading": "Frequently Asked Questions",
       "level": "h5",
-      "text": "Features and Benefits"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "card_header": "1.  Where can we use Amazon Pay Credit Card?",
+              "mb_0": "1.  Where can we use Amazon Pay Credit Card?",
+              "btn": "1.  Where can we use Amazon Pay Credit Card?",
+              "faq_header": "1.  Where can we use Amazon Pay Credit Card?",
+              "m_fs1": "1.  Where can we use Amazon Pay Credit Card?",
+              "collapse": "The VISA-enabled Amazon Pay ICICI Bank Credit Card is accepted at all ATMs and POS terminals worldwide. This credit card can be used just like any other credit card.",
+              "card_body": "The VISA-enabled Amazon Pay ICICI Bank Credit Card is accepted at all ATMs and POS terminals worldwide. This credit card can be used just like any other credit card.",
+              "faq_body": "The VISA-enabled Amazon Pay ICICI Bank Credit Card is accepted at all ATMs and POS terminals worldwide. This credit card can be used just like any other credit card.",
+              "p": "The VISA-enabled Amazon Pay ICICI Bank Credit Card is accepted at all ATMs and POS terminals worldwide. This credit card can be used just like any other credit card.",
+              "_type": "card"
+            },
+            {
+              "card_header": "2.  How do I pay the outstanding amount on my Amazon Pay ICICI Bank Credit Card?",
+              "mb_0": "2.  How do I pay the outstanding amount on my Amazon Pay ICICI Bank Credit Card?",
+              "btn": "2.  How do I pay the outstanding amount on my Amazon Pay ICICI Bank Credit Card?",
+              "faq_header": "2.  How do I pay the outstanding amount on my Amazon Pay ICICI Bank Credit Card?",
+              "m_fs1": "2.  How do I pay the outstanding amount on my Amazon Pay ICICI Bank Credit Card?",
+              "collapse": "You can pay your Amazon Pay ICICI Bank Credit Card bill using various methods, including the Amazon.in and Amazon app, the ICICI iMobile app, or Net Banking. (a) Amazon.in app: From the Amazon Pay ICICI Credit Card dashboard, you can pay your outstanding bill. You can find it in your app by clicking here. (b) ICICI Bank account: Go to Credit Cards > Amazon Pay > ICICI Bank Credit Card > Pay the ICICI Bank Credit Card bill in your ICICI Banking App or Net-Banking portal.",
+              "card_body": "You can pay your Amazon Pay ICICI Bank Credit Card bill using various methods, including the Amazon.in and Amazon app, the ICICI iMobile app, or Net Banking. (a) Amazon.in app: From the Amazon Pay ICICI Credit Card dashboard, you can pay your outstanding bill. You can find it in your app by clicking here. (b) ICICI Bank account: Go to Credit Cards > Amazon Pay > ICICI Bank Credit Card > Pay the ICICI Bank Credit Card bill in your ICICI Banking App or Net-Banking portal.",
+              "faq_body": "You can pay your Amazon Pay ICICI Bank Credit Card bill using various methods, including the Amazon.in and Amazon app, the ICICI iMobile app, or Net Banking. (a) Amazon.in app: From the Amazon Pay ICICI Credit Card dashboard, you can pay your outstanding bill. You can find it in your app by clicking here. (b) ICICI Bank account: Go to Credit Cards > Amazon Pay > ICICI Bank Credit Card > Pay the ICICI Bank Credit Card bill in your ICICI Banking App or Net-Banking portal.",
+              "p": "You can pay your Amazon Pay ICICI Bank Credit Card bill using various methods, including the Amazon.in and Amazon app, the ICICI iMobile app, or Net Banking. (a) Amazon.in app: From the Amazon Pay ICICI Credit Card dashboard, you can pay your outstanding bill. You can find it in your app by clicking here. (b) ICICI Bank account: Go to Credit Cards > Amazon Pay > ICICI Bank Credit Card > Pay the ICICI Bank Credit Card bill in your ICICI Banking App or Net-Banking portal.",
+              "_type": "card"
+            },
+            {
+              "card_header": "3.  What are the benefits for non-Amazon Prime customers?",
+              "mb_0": "3.  What are the benefits for non-Amazon Prime customers?",
+              "btn": "3.  What are the benefits for non-Amazon Prime customers?",
+              "faq_header": "3.  What are the benefits for non-Amazon Prime customers?",
+              "m_fs1": "3.  What are the benefits for non-Amazon Prime customers?",
+              "collapse": "Non-prime cardholders receive 2% reward points for e-books and 3% reward points on purchases made on Amazon.in and Amazon Pay Gift Cards. Outside of Amazon.in, purchases generate 1% more reward points. Rewards points are awarded for 1% of international purchases.",
+              "card_body": "Non-prime cardholders receive 2% reward points for e-books and 3% reward points on purchases made on Amazon.in and Amazon Pay Gift Cards. Outside of Amazon.in, purchases generate 1% more reward points. Rewards points are awarded for 1% of international purchases.",
+              "faq_body": "Non-prime cardholders receive 2% reward points for e-books and 3% reward points on purchases made on Amazon.in and Amazon Pay Gift Cards. Outside of Amazon.in, purchases generate 1% more reward points. Rewards points are awarded for 1% of international purchases.",
+              "p": "Non-prime cardholders receive 2% reward points for e-books and 3% reward points on purchases made on Amazon.in and Amazon Pay Gift Cards. Outside of Amazon.in, purchases generate 1% more reward points. Rewards points are awarded for 1% of international purchases.",
+              "_type": "card"
+            },
+            {
+              "card_header": "4.  Are there any dining benefits for Amazon Pay ICICI Credit Card?",
+              "mb_0": "4.  Are there any dining benefits for Amazon Pay ICICI Credit Card?",
+              "btn": "4.  Are there any dining benefits for Amazon Pay ICICI Credit Card?",
+              "faq_header": "4.  Are there any dining benefits for Amazon Pay ICICI Credit Card?",
+              "m_fs1": "4.  Are there any dining benefits for Amazon Pay ICICI Credit Card?",
+              "collapse": "You will receive a discount of 15% at any partner restaurants that are part of the Culinary Treats program.",
+              "card_body": "You will receive a discount of 15% at any partner restaurants that are part of the Culinary Treats program.",
+              "faq_body": "You will receive a discount of 15% at any partner restaurants that are part of the Culinary Treats program.",
+              "p": "You will receive a discount of 15% at any partner restaurants that are part of the Culinary Treats program.",
+              "_type": "card"
+            },
+            {
+              "card_header": "5.  What is the customer care number for Amazon Pay ICICI Credit Card?",
+              "mb_0": "5.  What is the customer care number for Amazon Pay ICICI Credit Card?",
+              "btn": "5.  What is the customer care number for Amazon Pay ICICI Credit Card?",
+              "faq_header": "5.  What is the customer care number for Amazon Pay ICICI Credit Card?",
+              "m_fs1": "5.  What is the customer care number for Amazon Pay ICICI Credit Card?",
+              "collapse": "For credit card customer support, call 1800-1080 or send an SMS to 567-6-766 or 921-5676-766, or send a WhatsApp message to 864-0086-400 or 932-495-3010.",
+              "card_body": "For credit card customer support, call 1800-1080 or send an SMS to 567-6-766 or 921-5676-766, or send a WhatsApp message to 864-0086-400 or 932-495-3010.",
+              "faq_body": "For credit card customer support, call 1800-1080 or send an SMS to 567-6-766 or 921-5676-766, or send a WhatsApp message to 864-0086-400 or 932-495-3010.",
+              "p": "For credit card customer support, call 1800-1080 or send an SMS to 567-6-766 or 921-5676-766, or send a WhatsApp message to 864-0086-400 or 932-495-3010.",
+              "_type": "card"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "1.  Where can we use Amazon Pay Credit Card?",
       "level": "h5",
-      "text": "Welcome Bonus"
+      "content": [
+        {
+          "type": "text",
+          "value": "The VISA-enabled Amazon Pay ICICI Bank Credit Card is accepted at all ATMs and POS terminals worldwide. This credit card can be used just like any other credit card."
+        }
+      ]
     },
     {
+      "heading": "2.  How do I pay the outstanding amount on my Amazon Pay ICICI Bank Credit Card?",
       "level": "h5",
-      "text": "Fuel Surcharge"
+      "content": [
+        {
+          "type": "text",
+          "value": "You can pay your Amazon Pay ICICI Bank Credit Card bill using various methods, including the Amazon.in and Amazon app, the ICICI iMobile app, or Net Banking. (a) Amazon.in app: From the Amazon Pay ICICI Credit Card dashboard, you can pay your outstanding bill. You can find it in your app by clicking here. (b) ICICI Bank account: Go to Credit Cards > Amazon Pay > ICICI Bank Credit Card > Pay the ICICI Bank Credit Card bill in your ICICI Banking App or Net-Banking portal."
+        }
+      ]
     },
     {
+      "heading": "3.  What are the benefits for non-Amazon Prime customers?",
       "level": "h5",
-      "text": "Cashback Benefit"
+      "content": [
+        {
+          "type": "text",
+          "value": "Non-prime cardholders receive 2% reward points for e-books and 3% reward points on purchases made on Amazon.in and Amazon Pay Gift Cards. Outside of Amazon.in, purchases generate 1% more reward points. Rewards points are awarded for 1% of international purchases."
+        }
+      ]
     },
     {
+      "heading": "4.  Are there any dining benefits for Amazon Pay ICICI Credit Card?",
       "level": "h5",
-      "text": "Dining Benefit"
+      "content": [
+        {
+          "type": "text",
+          "value": "You will receive a discount of 15% at any partner restaurants that are part of the Culinary Treats program."
+        }
+      ]
     },
     {
+      "heading": "5.  What is the customer care number for Amazon Pay ICICI Credit Card?",
       "level": "h5",
-      "text": "Reward Points"
+      "content": [
+        {
+          "type": "text",
+          "value": "For credit card customer support, call 1800-1080 or send an SMS to 567-6-766 or 921-5676-766, or send a WhatsApp message to 864-0086-400 or 932-495-3010."
+        },
+        {
+          "type": "text",
+          "value": "Select understands market trends and users' temperaments. That's why you can never go wrong with it."
+        },
+        {
+          "type": "block_list",
+          "block_type": "col_6",
+          "items": [
+            {
+              "text_white": "Finology",
+              "d_block": "Finology Subscriptions",
+              "d_block_url": "https://insider.finology.in",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Select",
+              "d_block": "Find My Broker",
+              "d_block_url": "https://select.finology.in/app/account/my-rewards",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Credit Card",
+              "d_block": "Application Status",
+              "d_block_url": "https://select.finology.in/credit-card-application-status",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Help",
+              "d_block": "Stock Market Glossary",
+              "d_block_url": "https://select.finology.in/broker/faq",
+              "_type": "col_6"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Help",
       "level": "h5",
-      "text": "Fee and Charges"
+      "content": [
+        {
+          "type": "text",
+          "value": "Follow us:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "small",
+          "items": [
+            {
+              "strong": "Investment Advisory Disclosure:",
+              "_type": "small"
+            }
+          ]
+        }
+      ]
     },
     {
-      "level": "h5",
-      "text": "Pros"
-    },
-    {
-      "level": "h5",
-      "text": "Cons"
-    },
-    {
-      "level": "h5",
-      "text": "ICICI Bank Cards Issued & Spends"
-    },
-    {
-      "level": "h5",
-      "text": "ICICI Bank Credit Card News"
-    },
-    {
-      "level": "h5",
-      "text": "Amazon Pay ICICI Bank Customer Reviews"
-    },
-    {
-      "level": "h5",
-      "text": "Frequently Asked Questions"
-    },
-    {
-      "level": "h5",
-      "text": "1.  Where can we use Amazon Pay Credit Card?"
-    },
-    {
-      "level": "h5",
-      "text": "2.  How do I pay the outstanding amount on my Amazon Pay ICICI Bank Credit Card?"
-    },
-    {
-      "level": "h5",
-      "text": "3.  What are the benefits for non-Amazon Prime customers?"
-    },
-    {
-      "level": "h5",
-      "text": "4.  Are there any dining benefits for Amazon Pay ICICI Credit Card?"
-    },
-    {
-      "level": "h5",
-      "text": "5.  What is the customer care number for Amazon Pay ICICI Credit Card?"
-    },
-    {
-      "level": "h5",
-      "text": "Finology"
-    },
-    {
-      "level": "h5",
-      "text": "Select"
-    },
-    {
-      "level": "h5",
-      "text": "Credit Card"
-    },
-    {
-      "level": "h5",
-      "text": "Help"
-    },
-    {
+      "heading": "Why Select?",
       "level": "h6",
-      "text": "Charges"
-    },
-    {
-      "level": "h6",
-      "text": "Late Payment Charges"
-    },
-    {
-      "level": "h6",
-      "text": "Why Select?"
-    }
-  ],
-  "paragraphs": [
-    "Imagine a credit card that rewards you every time you pay, a card that sets no limits to your celebration. Well, don't just limit it to your imagination because Amazon Pay ICICI Credit Card lets you earn 5% cashback on Amazon if you are a Prime member, 3% if you're not a Prime member and 1% on international transactions as well. And guess what? This cashback credit card is absolutely free for a lifetime. 🤩 To know more, keep reading below!",
-    "Aspects that make spending using this card lit as the sun!",
-    "1% fuel fee waiver at all Indian gas stations, provided the transaction size does not exceed ₹4,000 .",
-    "5% cashback on the user’s first gasoline purchase of the month. A minimum purchase of ₹2,000 is necessary to take advantage of the deal, and the maximum monthly reward is ₹150 .",
-    "As part of ICICI Bank’s Culinary Treats program , this card saves users at least 15% on bill payments at all partner restaurants.",
-    "Think of these as small investments to keep your credit card running smoothly.",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "Add-on Card Fee",
-    "Minimum Repayment Amount",
-    "Cash Withdrawal Fee",
-    "Cash Advance Limit",
-    "Card Replacement Fee",
-    "Foreign Transaction Fee",
-    "Over Limit Penalty",
-    "Fuel Transaction Surcharge",
-    "Reward Point Value",
-    "Balance below  ₹100",
-    "Balance from ₹100 to ₹500",
-    "Balance from ₹501 to ₹5000",
-    "Balance from ₹5001 to ₹10000",
-    "Balance from ₹10001 to ₹25000",
-    "Balance from ₹25001 to ₹50000",
-    "Balance more than ₹50000",
-    "Aspects that make this credit card amazing.",
-    "Aspects this credit card lacks.",
-    "This is the truth, the whole truth, and nothing but the truth; brought to you by the other users.",
-    "Charges",
-    "Rewards",
-    "Customer Service",
-    "If you are a loyal Amazon shopper, the Amazon Pay ICICI Credit Card might be a good option for you. It offers a 5% cashback on Amazon purchases for Prime Members and 3% for Non-Prime members. Additionally, cardholders can earn 2% cashback on purchases from Amazon Pay partner merchants and 1% on all other transactions. Although there are no benefits for travel or entertainment, the card comes with many cashback perks and discounts, and there is no annual or joining fee. If you frequently shop online and expect to benefit from the card's features, then it could be a great choice for you.",
-    "However, if you prefer cashback on other categories as well, you can check out the following credit cards :",
-    "1. SBI Cashback Credit Card 2. Axis Bank Ace Credit Card 3. HDFC Millennia Credit Card",
-    "Best For",
-    "Best Feature",
-    "5% cash back on purchases from Amazon (for Prime members)",
-    "The Amazon Pay ICICI Bank Credit Card is a good option for the following people:",
-    "Without a doubt, the Amazon Pay ICICI Bank Credit Card is the best-suited and must-have card for Amazon shoppers, mainly if the user is a Prime member. If users adore Amazon, it goes without saying that users have a Prime membership! In any case, Amazon Prime members will appreciate the perks of this card much more.",
-    "To Apply for the card through the Amazon shopping app, proceed with the following steps: Step 1: Go to the Amazon Pay section of the mobile app. Step 2 : Click on the \"Amazon Pay ICICI Card\" on the top, right below the \"Total Cashback earned\" section. You can also click on the promotional banner in the Amazon Pay section of the app. Step 3: You will be redirected to a page with the card's features. Click on the \"Complete my Application\" button. Step 4: Then, you will be redirected to ICICI Bank's page, where you must enter an OTP sent to the mobile number registered with your Amazon account. Step 5: After entering the OTP, fill in all the required details and upload all the necessary documents to complete the process.",
-    "Keep an eye on the credit card's monthly performance through the number of cards issued and the cumulative transaction value!",
-    "Bank name:",
-    "ICICI Bank Credit Card Customer Care Number:",
-    "ICICI Bank Card Offers:",
-    "Total Cards:",
-    "ICICI Bank, one of India's leading private sector banks, has announced significant changes to its credit card fee structure, bringing cheers to its vast customer base. The revisions, set to be effective from 1 July 2024-",
-    "ICICI Bank's updated fee structure and rewards program reflect a shift towards more customer-friendly practices aimed at enhancing the banking experience for its credit card users.",
-    "ICICI Bank and Adani One have partnered to launch co-branded credit cards, marking Adani Group's entry into the retail financial sector. The cards, available in two variants, Adani One ICICI Bank Signature Credit Card and Adani One ICICI Bank Platinum Credit Card, offer travel benefits and rewards programs and aim to enhance the cardholder's lifestyle.",
-    "Here are some of the key features:",
-    "1. Key benefits of the Adani One ICICI Signature Credit Card:",
-    "2. Key benefits of the Adani One Platinum Credit Card",
-    "ICICI Bank intends to change the benefits of airport lounge access linked to a few of its credit cards starting on 1 April 2024. \"Starting 1 April 2024, you can enjoy one complimentary airport lounge access by spending Rs. 35,000 in the preceding calendar quarter,\" according to the website of ICICI Bank. Access for the next calendar quarter will be provided in accordance with the amount paid during the preceding quarter. Spending at least Rs. 35,000 in the January, February, and March 2024 quarters, as well as the following quarters, will get you complimentary lounge access for the months of April, May, and June 2024.",
-    "Cybernews research team recently uncovered a data breach of over 3.6 million credit card users of ICICI Bank. The data was found misconfigured and publicly accessible on a cloud storage platform named Digital Ocean.",
-    "ICICI has been constantly denying any claims made in regards to said data breach, but based on reports, customers’ bank account details, credit card numbers, full names, dates of birth, home addresses, phone numbers, and emails have been compromised.",
-    "Overall Rating",
-    "Based on 4 reviews",
-    "Rating Summary",
-    "Review Analytics",
-    "Fees 0 votes",
-    "Interest Rate 0 votes",
-    "Rewards 0 votes",
-    "Benefits 0 votes",
-    "Customer Service 0 votes",
-    "Click a Star to continue-",
-    "Reward Rate",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "Reward Rate",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "Reward Rate",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "Reward Rate",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "Reward Rate",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "You've just chosen a great card to go #BigOnLife. You've also unlocked great benefits if you apply for a credit card via Finology Select. Login with Finology account to claim these benefits for one month -",
-    "The VISA-enabled Amazon Pay ICICI Bank Credit Card is accepted at all ATMs and POS terminals worldwide. This credit card can be used just like any other credit card.",
-    "You can pay your Amazon Pay ICICI Bank Credit Card bill using various methods, including the Amazon.in and Amazon app, the ICICI iMobile app, or Net Banking. (a) Amazon.in app: From the Amazon Pay ICICI Credit Card dashboard, you can pay your outstanding bill. You can find it in your app by clicking here. (b) ICICI Bank account: Go to Credit Cards > Amazon Pay > ICICI Bank Credit Card > Pay the ICICI Bank Credit Card bill in your ICICI Banking App or Net-Banking portal.",
-    "Non-prime cardholders receive 2% reward points for e-books and 3% reward points on purchases made on Amazon.in and Amazon Pay Gift Cards. Outside of Amazon.in, purchases generate 1% more reward points. Rewards points are awarded for 1% of international purchases.",
-    "You will receive a discount of 15% at any partner restaurants that are part of the Culinary Treats program.",
-    "For credit card customer support, call 1800-1080 or send an SMS to 567-6-766 or 921-5676-766, or send a WhatsApp message to 864-0086-400 or 932-495-3010.",
-    "Select understands market trends and users' temperaments. That's why you can never go wrong with it.",
-    "Follow us:",
-    "Informed decision-making on your part is Select's utmost priority. That's why it works as a one-stop shop with multiple money-saving verticals for you. With credible data, technically advanced tools and independent reviews, Select eases the selection process in your major money matters.",
-    "Investment Advisory Disclosure:",
-    "In terms of the regulatory requirements, you as a user can either avail of our distribution/facilitation services or investment advisory services and not both. The Company shall make all endeavours to ensure segregation of the distribution and advisory activities by not offering both to the same user by placing appropriate post-login disablement/accessibility blocking checks on the website.",
-    "However, as a user, it is your responsibility not to subscribe to / avail of the distribution services of this platform in case any of the following is a user of our group company’s product “Finology Reserve” -",
-    "• You yourself;",
-    "• Your dependent family member (i.e. your spouse, parents or children who invest using your money); or",
-    "• family members on whom you are dependent (i.e. spouse, parents or children whose money you invest)",
-    "At any point in time, if it is found that you have been availing services of “SELECT” and ”RESERVE” or any other advisory product, together in any of the manner specified above, then in that case the company (including its group companies) have the sole right to decide upon stopping any one service immediately.",
-    "Select is a platform of Finology Technologies Private Limited.| © 2026 All Rights Reserved. Disclaimer | Terms | Privacy"
-  ],
-  "links": [
-    {
-      "text": null,
-      "href": "https://select.finology.in/"
-    },
-    {
-      "text": "All Stock Brokers",
-      "href": "https://select.finology.in/broker"
-    },
-    {
-      "text": "Find My Broker",
-      "href": "https://select.finology.in/broker/find"
-    },
-    {
-      "text": "Broker Comparison",
-      "href": "https://select.finology.in/broker/compare"
-    },
-    {
-      "text": "Brokerage Calculators",
-      "href": "https://select.finology.in/broker/calculator"
-    },
-    {
-      "text": "Demat Account",
-      "href": "https://select.finology.in/broker/demat-account-opening"
-    },
-    {
-      "text": "Brokerage Comparison",
-      "href": "https://select.finology.in/broker/brokerage-comparison"
-    },
-    {
-      "text": "Broker Customer Reviews",
-      "href": "https://select.finology.in/broker/broker-customer-reviews"
-    },
-    {
-      "text": "Stock Market Glossary",
-      "href": "https://select.finology.in/broker/glossary"
-    },
-    {
-      "text": "All Credit Cards",
-      "href": "https://select.finology.in/credit-card"
-    },
-    {
-      "text": "Card Genie",
-      "href": "https://select.finology.in/card-genie"
-    },
-    {
-      "text": "Card Issuers",
-      "href": "https://select.finology.in/credit-card-issuer"
-    },
-    {
-      "text": "Card Comparison",
-      "href": "https://select.finology.in/compare-credit-card"
-    },
-    {
-      "text": "Application Status",
-      "href": "https://select.finology.in/credit-card-application-status"
-    },
-    {
-      "text": "Credit Card Calculators",
-      "href": "https://select.finology.in/credit-card/calculators"
-    },
-    {
-      "text": "Credit Card Glossary",
-      "href": "https://select.finology.in/credit-card-glossary"
-    },
-    {
-      "text": "Check Credit Score",
-      "href": "https://select.finology.in/check-credit-score"
-    },
-    {
-      "text": "Discover",
-      "href": "https://select.finology.in/articles"
-    },
-    {
-      "text": "Account",
-      "href": "https://select.finology.in/app/account/my-brokers"
-    },
-    {
-      "text": "Select",
-      "href": "https://select.finology.in"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/credit-card-issuer/icici-bank"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/card-genie/credit-card-by-network/visa"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/credit-card/icici-bank-amazon-pay-credit-card"
-    },
-    {
-      "text": "Check CIBIL Score",
-      "href": "https://select.finology.in/check-credit-score/cibil"
-    },
-    {
-      "text": "Culinary Treats program",
-      "href": "https://www.icicibank.com/offers/categories/category-listing/dining-offers"
-    },
-    {
-      "text": "SBI Cashback Credit Card",
-      "href": "https://select.finology.in/credit-card/sbi-cashback-credit-card"
-    },
-    {
-      "text": "Axis Bank Ace Credit Card",
-      "href": "https://select.finology.in/credit-card/axis-bank-ace-credit-card"
-    },
-    {
-      "text": "HDFC Millennia Credit Card",
-      "href": "https://select.finology.in/credit-card/hdfc-bank-millenia-credit-card"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/credit-card-issuer/icici-bank%20"
-    },
-    {
-      "text": "View Offers",
-      "href": "https://www.icicibank.com/offers/categories/category-listing/credit-card"
-    },
-    {
-      "text": "Login to Finology",
-      "href": "https://www.finology.in/login?ReturnUrl=https://select.finology.in/credit-card/icici-bank-amazon-pay-credit-card"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/credit-card/standard-chartered-smart-credit-card"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/credit-card/myntra-kotak-credit-card"
-    },
-    {
-      "text": "Finology Subscriptions",
-      "href": "https://www.finology.in/subscribe"
-    },
-    {
-      "text": "Recipe",
-      "href": "https://recipe.finology.in"
-    },
-    {
-      "text": "Quest",
-      "href": "https://quest.finology.in"
-    },
-    {
-      "text": "Ticker",
-      "href": "https://ticker.finology.in"
-    },
-    {
-      "text": "Insider",
-      "href": "https://insider.finology.in"
-    },
-    {
-      "text": "My Rewards",
-      "href": "https://select.finology.in/app/account/my-rewards"
-    },
-    {
-      "text": "Methodology",
-      "href": "https://select.finology.in/methodology"
-    },
-    {
-      "text": "FAQs",
-      "href": "https://select.finology.in/broker/faq"
-    },
-    {
-      "text": null,
-      "href": "https://twitter.com/Select_Finology"
-    },
-    {
-      "text": null,
-      "href": "https://facebook.com/myfinology"
-    },
-    {
-      "text": null,
-      "href": "https://www.instagram.com/select_finology/"
-    },
-    {
-      "text": null,
-      "href": "https://youtube.com/pranjalkamra"
-    },
-    {
-      "text": "Disclaimer",
-      "href": "https://select.finology.in/disclaimer"
-    },
-    {
-      "text": "Terms",
-      "href": "https://www.finology.in/terms"
-    },
-    {
-      "text": "Privacy",
-      "href": "https://www.finology.in/privacy"
+      "content": [
+        {
+          "type": "text",
+          "value": "Informed decision-making on your part is Select's utmost priority. That's why it works as a one-stop shop with multiple money-saving verticals for you. With credible data, technically advanced tools and independent reviews, Select eases the selection process in your major money matters."
+        },
+        {
+          "type": "text",
+          "value": "Investment Advisory Disclosure:"
+        },
+        {
+          "type": "text",
+          "value": "In terms of the regulatory requirements, you as a user can either avail of our distribution/facilitation services or investment advisory services and not both. The Company shall make all endeavours to ensure segregation of the distribution and advisory activities by not offering both to the same user by placing appropriate post-login disablement/accessibility blocking checks on the website."
+        },
+        {
+          "type": "text",
+          "value": "However, as a user, it is your responsibility not to subscribe to / avail of the distribution services of this platform in case any of the following is a user of our group company’s product “Finology Reserve” -"
+        },
+        {
+          "type": "text",
+          "value": "• You yourself;"
+        },
+        {
+          "type": "text",
+          "value": "• Your dependent family member (i.e. your spouse, parents or children who invest using your money); or"
+        },
+        {
+          "type": "text",
+          "value": "• family members on whom you are dependent (i.e. spouse, parents or children whose money you invest)"
+        },
+        {
+          "type": "text",
+          "value": "At any point in time, if it is found that you have been availing services of “SELECT” and ”RESERVE” or any other advisory product, together in any of the manner specified above, then in that case the company (including its group companies) have the sole right to decide upon stopping any one service immediately."
+        },
+        {
+          "type": "text",
+          "value": "Select is a platform of Finology Technologies Private Limited.| © 2026 All Rights Reserved. Disclaimer | Terms | Privacy"
+        }
+      ]
     }
   ],
   "images": [
-    {
-      "alt": null,
-      "src": "https://www.facebook.com/tr?id=230598415012625&ev=PageView&noscript=1"
-    },
     {
       "alt": null,
       "src": "https://select.finology.in/images/New-Select-Logo.svg?v=YBEVj54F0AmQi38ASk_Cr9CRQR3-kI-wBq2BgkwUzYI"
@@ -591,157 +2162,6 @@
       ]
     }
   ],
-  "lists": [
-    {
-      "type": "ul",
-      "items": [
-        "Home (current)",
-        "Brokers All Stock Brokers Find My Broker Broker Comparison Brokerage Calculators Demat Account Brokerage Comparison Broker Customer Reviews Stock Market Glossary",
-        "Credit Cards All Credit Cards Card Genie Card Issuers Card Comparison Application Status Credit Card Calculators Credit Card Glossary Check Credit Score",
-        "Discover",
-        "Account"
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Select >",
-        "Credit Cards >",
-        "Amazon Pay ICICI Bank Credit Card"
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "For Prime users , rewards worth ₹2,000.",
-        "For Non-Prime Users , rewards worth ₹1500 + 3 months Amazon Prime Membership"
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "5% cashback on transactions made at  Amazon for Prime members.",
-        "3% cashback on transactions for Non-Amazon Prime members.",
-        "2% cashback on transacting at over 100 Amazon Pay merchant partners on using this card on Amazon Pay.",
-        "1% cashback on all other payments."
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "1 Reward Point = ₹1",
-        "Reward Points transferred as cashback to Amazon Pay balance.",
-        "No expiry date of Reward Points.",
-        "No minimum amount is required for reward redemption."
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "There are no joining or yearly fees.",
-        "3% Amazon cashback for all users. 15% savings on bills at over 2,500 partner restaurants.",
-        "Round-the-clock client service.",
-        "No cap on the earnings that can be made using this card.",
-        "Unlimited reward points that can be redeemed for Amazon Pay balance"
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "No travel or domestic lounge access.",
-        "No insurance benefits.",
-        "No reward points for no-cost EMI option on Amazon.in.",
-        "No entertainment benefits.",
-        "The cashback is credited as Amazon Pay balance, not cash."
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Frequent Amazon shoppers: If you shop on Amazon frequently, you can earn 5% cashback on all of your purchases with this card. This is a higher cashback rate than what most other credit cards offer on Amazon purchases.",
-        "People who want a simple and straightforward rewards program: The Amazon Pay ICICI Bank Credit Card offers a simple and straightforward rewards program. You earn 5% cashback on all of your Amazon purchases, and you can redeem your cashback for Amazon Pay balance."
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "With a few exclusions, Prime members get 5% cash back on all purchases made on Amazon India.",
-        "With the same exclusions applicable, non-prime customers receive 3% cashback",
-        "Users should note that this 5% or 3% cashback on Amazon is only valid for Amazon India purchases. The cashback applicable for purchases from any other Amazon country-specific domain would be 1%, the same as for any other online transaction.",
-        "Payments for books (including physical books, Kindle e-books, and Audible audiobooks), bill payments, mobile and DTH recharges, plane ticket reservations, movie or bus tickets, and loading balance to Amazon Pay Wallet all get a 2% reward.",
-        "The Amazon payment option will also get 2% cash back on purchases from over 100 partner shops. The user will only get 2% cashback if they utilize the Login with Amazon option on the partner merchant's website; otherwise, the standard reward of 1% will apply.",
-        "Amazon partner merchants featuring the Login with Amazon option include Swiggy, Yatra, Cafe Coffee Day, Red Bus, and others",
-        "Except for purchases made at gas stations, 1% cashback is available on all other transactions made with the card, both online and offline."
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Age: 21 to 60 years",
-        "Occupation: Salaried or Self Employed",
-        "Income: Applicants must have a stable source of income to be eligible for this credit card."
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Proof of identity: PAN Card, Aadhaar card, Driver’s License, Passport, Voter’s ID, Overseas Citizen of India Card, Person of Indian Origin Card, Job card issued by NREGA, Letters issued by the UIDAI or any other government-approved photo ID proof.",
-        "Proof of Address: Aadhaar card, Driver’s License, Passport, Utility Bill not more than 3 months old, Ration Card, Property Registration Document, Person of Indian Origin Card, Job card issued by NREGA, Bank Account Statement, or any other government-approved address proof.",
-        "Proof of Income: Latest one or two salary slips (not more than 3 months old), latest Form 16, and the last 3 months’ bank statement."
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "No Charge for Charge Slip Requests: The Rs 100 fee for charge slip requests has been eliminated.",
-        "Removal of Cheque/Cash Pickup Fee: Previously a Rs 100 fee, this charge for cheque or cash pickup service has been scrapped.",
-        "Dial-a-Draft Service Fee Waived: The bank removes the 3% charge or up to Rs 300 for the Dial-a-Draft service.",
-        "No Processing Fees for Outstation Cheques: Charges of 1% or up to Rs 100 for processing outstation cheques are discontinued.",
-        "Free Duplicate Bank Statements: The Rs 100 fee for issuing duplicate bank statements for periods up to three months has been removed.",
-        "Standard Card Replacement Fee: A new, standardized card replacement fee of Rs 200 is introduced.",
-        "Changes in Amazon Pay ICICI Credit Card Rewards: Effective from 18 June, rent payments through the card will not earn reward points; however, the 1% discount on fuel surcharge remains unaffected.",
-        "Specification on Reward Points Accumulation: Reward points will not be earned on EMI transactions and gold purchases."
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "7% Reward points on the Adani One ecosystem",
-        "Earn 1.5% as Adani Reward points on other domestic spend categories (excluding fuel and rent payments)",
-        "Earn 2% as Adani Reward points on the international spend category",
-        "Earn 0.5% as Adani Reward points on utility and insurance spend",
-        "Enjoy 2 Meet and Greet services per year (1 on card activation and second on Rs 3 lakh spent)",
-        "Enjoy 4 premium lounge upgrades every quarter",
-        "Avail 4 valet parking every year",
-        "Avail 4 premium car parking every year on card activation",
-        "Avail 8 porter services every year"
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Welcome vouchers worth Rs 5000 on card activation",
-        "3% Reward points on the Adani One ecosystem",
-        "Exclusive benefits of 4 Porter and 2 premium Car parking services per year at Adani-managed airports",
-        "8 Domestic lounge access and premium upgrades at Adani-managed airports",
-        "Buy one ticket and get 25% off up to Rs 100 on the second ticket twice every month through BookMyShow",
-        "Earn 1% as Adani Reward points on all other domestic spending categories (excluding fuel and rent payments)",
-        "Earn 1.5% as Adani Reward points on the international spending category",
-        "Earn 0.5% as Adani Reward points on utility and insurance spend",
-        "Enjoy 2 complimentary domestic lounge accesses per quarter after card activation",
-        "Avail 1% fuel surcharge waiver on all fuel transactions of up to Rs 4,000 at any fuel outlet"
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "TickerPlus Subscription",
-        "5 courses on Quest"
-      ]
-    }
-  ],
-  "structured_data": [
-    "{\r\n\t\t\t\t\"@context\": \"https://schema.org\",\r\n\t\t\t\t\"@type\": \"WebPage\",\r\n\t\t\t\t\"name\": \"Amazon Pay ICICI Credit Card - Features, Benefits, &amp; Charges\",\r\n\t\t\t\t\"description\": \"A lifetime-free credit card issued by ICICI Bank in association with Amazon Pay (India) Private Limited and Visa. It is designed to reward every purchase in the form of Amazon Pay. Apply now!\",\r\n\t\t\t\t\"url\": \"https://select.finology.in/credit-card/icici-bank-amazon-pay-credit-card\",\r\n\t\t\t\t\"publisher\": {\r\n\t\t\t\t\t\"@type\": \"Organization\",\r\n\t\t\t\t\t\"name\": \"Finology Select\",\r\n\t\t\t\t\t\"url\": \"https://select.finology.in/\",\r\n\t\t\t\t\t\"logo\": {\r\n\t\t\t\t\t\t\"@type\": \"ImageObject\",\r\n\t\t\t\t\t\t\"contentUrl\": \"https://select.finology.in/images/New-Select-Logo.svg\"\r\n\t\t\t\t\t}\r\n\t\t\t\t}\r\n\t\t\t}"
-  ],
-  "canonical_url": "https://select.finology.in/credit-card/icici-bank-amazon-pay-credit-card"
+  "structured_data": [],
+  "canonical_url": null
 }

@@ -1,398 +1,622 @@
 {
   "url": "https://select.finology.in/credit-card-application-status",
-  "title": "Check Credit Card Application Status",
+  "title": null,
   "meta": {
-    "description": "Check the Credit Card Application Status online, with reference to your mobile number, email id and application id.",
-    "keywords": "credit card status, cc status, credit card application status, credit card tracking, credit card status check, track credit card application, credit card application status check, application credit card status, cc application status, check cc status, how to check credit card application status, check credit card application status, track my credit card, how to check credit card status, how to track your credit card, track your credit card, check my credit card status, how to check my credit card status, how to track credit card, my credit card status, how to track my credit card, check the status of my credit card, credit card status track, how can i check my credit card status, how to check the credit card application status, how to check the status of credit card application, how to know credit card application status, track your credit card application status, how to check credit card application",
+    "description": null,
+    "keywords": null,
     "author": null,
     "robots": null,
-    "viewport": "width=device-width, initial-scale=1",
     "og": {},
     "twitter": {}
   },
-  "headings": [
+  "sections": [
     {
+      "heading": "Main",
       "level": "h1",
-      "text": "Credit Card Application Status"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "dropdown",
+          "items": [
+            {
+              "nav_link_dropdown": "Brokers",
+              "dropdown_menu": "All Stock Brokers Find My Broker Broker Comparison Brokerage Calculators Demat Account Brokerage Comparison Broker Customer Reviews Stock Market Glossary",
+              "dropdown_item": "Broker Customer Reviews",
+              "dropdown_item_url": "https://select.finology.in/broker/glossary",
+              "_type": "dropdown"
+            },
+            {
+              "nav_link_dropdown": "Credit Cards",
+              "dropdown_menu": "All Credit Cards Card Genie Card Issuers Card Comparison Application Status Credit Card Calculators Credit Card Glossary Check Credit Score",
+              "dropdown_item": "Credit Card Calculators",
+              "dropdown_item_url": "https://select.finology.in/check-credit-score",
+              "_type": "dropdown"
+            },
+            {
+              "nav_link": "Account",
+              "nav_link_url": "https://select.finology.in/app/account/my-brokers",
+              "_type": "dropdown"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fw_600": "Select",
+              "fw_600_url": "https://select.finology.in",
+              "span": "Select",
+              "_type": "item"
+            },
+            {
+              "span": "Credit Card Application Status",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Steps to track your Credit Card Application",
+      "level": "h3",
+      "content": [
+        {
+          "type": "text",
+          "value": "Just like every step you've taken to easily pick your credit card with Select, this one's also quite simple! Different issuers have their respective ways of checking credit card application status. In most cases, you can do it from the issuer bank's website using your Application Number or mobile number."
+        },
+        {
+          "type": "block_list",
+          "block_type": "col_11",
+          "items": [
+            {
+              "card": "American Express Application Status",
+              "card_body": "American Express Application Status",
+              "d_flex": "American Express Application Status",
+              "w_75": "American Express",
+              "fs_125": "American Express",
+              "btn": "Application Status",
+              "btn_url": "https://select.finology.in/credit-card-application-status/american-express",
+              "_type": "col_11"
+            },
+            {
+              "card": "AU Small Finance Bank Application Status",
+              "card_body": "AU Small Finance Bank Application Status",
+              "d_flex": "AU Small Finance Bank Application Status",
+              "w_75": "AU Small Finance Bank",
+              "fs_125": "AU Small Finance Bank",
+              "btn": "Application Status",
+              "btn_url": "https://select.finology.in/credit-card-application-status/au-small-finance-bank",
+              "_type": "col_11"
+            },
+            {
+              "card": "Axis Bank Application Status",
+              "card_body": "Axis Bank Application Status",
+              "d_flex": "Axis Bank Application Status",
+              "w_75": "Axis Bank",
+              "fs_125": "Axis Bank",
+              "btn": "Application Status",
+              "btn_url": "https://select.finology.in/credit-card-application-status/axis-bank",
+              "_type": "col_11"
+            },
+            {
+              "card": "Citi Bank Application Status",
+              "card_body": "Citi Bank Application Status",
+              "d_flex": "Citi Bank Application Status",
+              "w_75": "Citi Bank",
+              "fs_125": "Citi Bank",
+              "btn": "Application Status",
+              "btn_url": "https://select.finology.in/credit-card-application-status/citi-bank",
+              "_type": "col_11"
+            },
+            {
+              "card": "Federal Bank Application Status",
+              "card_body": "Federal Bank Application Status",
+              "d_flex": "Federal Bank Application Status",
+              "w_75": "Federal Bank",
+              "fs_125": "Federal Bank",
+              "btn": "Application Status",
+              "btn_url": "https://select.finology.in/credit-card-application-status/federal-bank",
+              "_type": "col_11"
+            },
+            {
+              "card": "HDFC Bank Application Status",
+              "card_body": "HDFC Bank Application Status",
+              "d_flex": "HDFC Bank Application Status",
+              "w_75": "HDFC Bank",
+              "fs_125": "HDFC Bank",
+              "btn": "Application Status",
+              "btn_url": "https://select.finology.in/credit-card-application-status/hdfc-bank",
+              "_type": "col_11"
+            },
+            {
+              "card": "HSBC Bank Application Status",
+              "card_body": "HSBC Bank Application Status",
+              "d_flex": "HSBC Bank Application Status",
+              "w_75": "HSBC Bank",
+              "fs_125": "HSBC Bank",
+              "btn": "Application Status",
+              "btn_url": "https://select.finology.in/credit-card-application-status/hsbc-bank",
+              "_type": "col_11"
+            },
+            {
+              "card": "ICICI Bank Application Status",
+              "card_body": "ICICI Bank Application Status",
+              "d_flex": "ICICI Bank Application Status",
+              "w_75": "ICICI Bank",
+              "fs_125": "ICICI Bank",
+              "btn": "Application Status",
+              "btn_url": "https://select.finology.in/credit-card-application-status/icici-bank",
+              "_type": "col_11"
+            },
+            {
+              "card": "IDFC FIRST Bank Application Status",
+              "card_body": "IDFC FIRST Bank Application Status",
+              "d_flex": "IDFC FIRST Bank Application Status",
+              "w_75": "IDFC FIRST Bank",
+              "fs_125": "IDFC FIRST Bank",
+              "btn": "Application Status",
+              "btn_url": "https://select.finology.in/credit-card-application-status/idfc-first-bank",
+              "_type": "col_11"
+            },
+            {
+              "card": "IndusInd Bank Application Status",
+              "card_body": "IndusInd Bank Application Status",
+              "d_flex": "IndusInd Bank Application Status",
+              "w_75": "IndusInd Bank",
+              "fs_125": "IndusInd Bank",
+              "btn": "Application Status",
+              "btn_url": "https://select.finology.in/credit-card-application-status/indusind-bank",
+              "_type": "col_11"
+            },
+            {
+              "card": "Kotak Bank Application Status",
+              "card_body": "Kotak Bank Application Status",
+              "d_flex": "Kotak Bank Application Status",
+              "w_75": "Kotak Bank",
+              "fs_125": "Kotak Bank",
+              "btn": "Application Status",
+              "btn_url": "https://select.finology.in/credit-card-application-status/kotak-bank",
+              "_type": "col_11"
+            },
+            {
+              "card": "RBL Bank Application Status",
+              "card_body": "RBL Bank Application Status",
+              "d_flex": "RBL Bank Application Status",
+              "w_75": "RBL Bank",
+              "fs_125": "RBL Bank",
+              "btn": "Application Status",
+              "btn_url": "https://select.finology.in/credit-card-application-status/rbl-bank",
+              "_type": "col_11"
+            },
+            {
+              "card": "SBI Card Application Status",
+              "card_body": "SBI Card Application Status",
+              "d_flex": "SBI Card Application Status",
+              "w_75": "SBI Card",
+              "fs_125": "SBI Card",
+              "btn": "Application Status",
+              "btn_url": "https://select.finology.in/credit-card-application-status/sbi-bank",
+              "_type": "col_11"
+            },
+            {
+              "card": "Standard Chartered Bank Application Status",
+              "card_body": "Standard Chartered Bank Application Status",
+              "d_flex": "Standard Chartered Bank Application Status",
+              "w_75": "Standard Chartered Bank",
+              "fs_125": "Standard Chartered Bank",
+              "btn": "Application Status",
+              "btn_url": "https://select.finology.in/credit-card-application-status/standard-chartered",
+              "_type": "col_11"
+            },
+            {
+              "card": "YES Bank Application Status",
+              "card_body": "YES Bank Application Status",
+              "d_flex": "YES Bank Application Status",
+              "w_75": "YES Bank",
+              "fs_125": "YES Bank",
+              "btn": "Application Status",
+              "btn_url": "https://select.finology.in/credit-card-application-status/yes-bank",
+              "_type": "col_11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Credit Card Application Status Issuer List",
       "level": "h2",
-      "text": "Done applying? Track where your card's at!"
+      "content": [
+        {
+          "type": "text",
+          "value": "Find your credit card application status by issuers."
+        }
+      ]
     },
     {
-      "level": "h2",
-      "text": "Credit Card Application Status Issuer List"
+      "heading": "YES Bank",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "em": "documentation and verification for credit card",
+              "_type": "item"
+            },
+            {
+              "strong": "Table of Contents:",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "In the financial parameter, applying for a new credit card is similar to working towards a fitness goal."
+        },
+        {
+          "type": "text",
+          "value": "How? You prepare a fitness plan ( application for credit card ), start working out ( documentation and verification for credit card ), and then check in on your progress ( application status )."
+        },
+        {
+          "type": "text",
+          "value": "Whether it's your first credit card or you're simply adding a new one to your wallet, it's essential to stay informed about the “applying to approved” process. Because, we understand that waiting for approval can feel long and stressful."
+        },
+        {
+          "type": "text",
+          "value": "So, here's everything you need to know about how to track your credit card application status."
+        },
+        {
+          "type": "text",
+          "value": "Table of Contents:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "a": "Ways to Check Credit Card Application Status",
+              "a_url": "https://select.finology.in/credit-card-application-status#ways-to-check-credit-card-application-status",
+              "_type": "item"
+            },
+            {
+              "a": "Common Status Terms and Their Meanings",
+              "a_url": "https://select.finology.in/credit-card-application-status#status-terms-and-their-meanings",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Ways to Check Credit Card Application Status",
       "level": "h3",
-      "text": "Steps to track your Credit Card Application"
+      "content": [
+        {
+          "type": "text",
+          "value": "Checking the status of your credit card application is simple and can be done through several methods. Whether you prefer online convenience or an offline presence, here’s how you can track your credit card application status:"
+        }
+      ]
     },
     {
+      "heading": "1. Check Credit Card Application Status Online",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "strong": "Online Portal:",
+              "a": "credit card issuer",
+              "a_url": "https://select.finology.in/credit-card-issuer?utm_source=select&utm_medium=page-content&utm_campaign=internallink&utm_content=credit-card-application-status&utm_term=credit-card-banks",
+              "_type": "item"
+            },
+            {
+              "strong": "Mobile App:",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "2. Check Credit Card Application Status Offline:",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "strong": "Branch Visit:",
+              "_type": "item"
+            },
+            {
+              "strong": "Customer Support:",
+              "_type": "item"
+            },
+            {
+              "strong": "Email/ SMS:",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Haven’t received any updates? You can send an email to the bank mentioning your application details and requesting your credit card status."
+        }
+      ]
+    },
+    {
+      "heading": "Common Status Terms and Their Meanings: Check Your Credit Card Application Status Easily",
       "level": "h3",
-      "text": "Ways to Check Credit Card Application Status"
+      "content": [
+        {
+          "type": "text",
+          "value": "When checking your credit card application status, you might come across certain terms. Here's what they mean:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "strong": "Application Received:",
+              "_type": "item"
+            },
+            {
+              "strong": "In Process/Under Review:",
+              "_type": "item"
+            },
+            {
+              "strong": "Dispatched:",
+              "_type": "item"
+            },
+            {
+              "strong": "Rejected:",
+              "_type": "item"
+            },
+            {
+              "strong": "On Hold:",
+              "_type": "item"
+            },
+            {
+              "strong": "No Records:",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Checking your credit card application status is crucial for staying updated about the progress of your application. It helps you identify any issues or missing information as early as possible so that you can rectify it to ensure a smooth approval process. Checking your application status also gives you peace of mind as you can track when your card will be delivered to your doorstep."
+        },
+        {
+          "type": "text",
+          "value": "Stay proactive and updated throughout the process to avoid any missouts or delays and make the most of your \"new\" credit card benefits."
+        }
+      ]
     },
     {
-      "level": "h3",
-      "text": "Common Status Terms and Their Meanings: Check Your Credit Card Application Status Easily"
-    },
-    {
-      "level": "h4",
-      "text": "American Express"
-    },
-    {
-      "level": "h4",
-      "text": "AU Small Finance Bank"
-    },
-    {
-      "level": "h4",
-      "text": "Axis Bank"
-    },
-    {
-      "level": "h4",
-      "text": "Citi Bank"
-    },
-    {
-      "level": "h4",
-      "text": "Federal Bank"
-    },
-    {
-      "level": "h4",
-      "text": "HDFC Bank"
-    },
-    {
-      "level": "h4",
-      "text": "HSBC Bank"
-    },
-    {
-      "level": "h4",
-      "text": "ICICI Bank"
-    },
-    {
-      "level": "h4",
-      "text": "IDFC FIRST Bank"
-    },
-    {
-      "level": "h4",
-      "text": "IndusInd Bank"
-    },
-    {
-      "level": "h4",
-      "text": "Kotak Bank"
-    },
-    {
-      "level": "h4",
-      "text": "RBL Bank"
-    },
-    {
-      "level": "h4",
-      "text": "SBI Card"
-    },
-    {
-      "level": "h4",
-      "text": "Standard Chartered Bank"
-    },
-    {
-      "level": "h4",
-      "text": "YES Bank"
-    },
-    {
-      "level": "h4",
-      "text": "1. Check Credit Card Application Status Online"
-    },
-    {
-      "level": "h4",
-      "text": "2. Check Credit Card Application Status Offline:"
-    },
-    {
+      "heading": "Frequently Asked Questions",
       "level": "h5",
-      "text": "What do you need for a credit card application status check online?"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "card_header": "1.  How long does it take for a credit card application to be processed?",
+              "mb_0": "1.  How long does it take for a credit card application to be processed?",
+              "btn": "1.  How long does it take for a credit card application to be processed?",
+              "faq_header": "1.  How long does it take for a credit card application to be processed?",
+              "m_fs1": "1.  How long does it take for a credit card application to be processed?",
+              "collapse": "The processing time for a credit card application depends on bank to bank but typically takes anywhere from 7 to 14 business days. However, it may take longer if any documents are missing or if the bank puts the application on hold due to other unspecified reasons.",
+              "card_body": "The processing time for a credit card application depends on bank to bank but typically takes anywhere from 7 to 14 business days. However, it may take longer if any documents are missing or if the bank puts the application on hold due to other unspecified reasons.",
+              "faq_body": "The processing time for a credit card application depends on bank to bank but typically takes anywhere from 7 to 14 business days. However, it may take longer if any documents are missing or if the bank puts the application on hold due to other unspecified reasons.",
+              "p": "The processing time for a credit card application depends on bank to bank but typically takes anywhere from 7 to 14 business days. However, it may take longer if any documents are missing or if the bank puts the application on hold due to other unspecified reasons.",
+              "_type": "card"
+            },
+            {
+              "card_header": "2.  What should I do if my application is rejected?",
+              "mb_0": "2.  What should I do if my application is rejected?",
+              "btn": "2.  What should I do if my application is rejected?",
+              "faq_header": "2.  What should I do if my application is rejected?",
+              "m_fs1": "2.  What should I do if my application is rejected?",
+              "collapse": "Don’t lose heart if your application gets rejected. Check the reasons behind the rejection and apply again after addressing them.",
+              "card_body": "Don’t lose heart if your application gets rejected. Check the reasons behind the rejection and apply again after addressing them.",
+              "faq_body": "Don’t lose heart if your application gets rejected. Check the reasons behind the rejection and apply again after addressing them.",
+              "p": "Don’t lose heart if your application gets rejected. Check the reasons behind the rejection and apply again after addressing them.",
+              "_type": "card"
+            },
+            {
+              "card_header": "3.  Can I reapply for a credit card immediately after rejection?",
+              "mb_0": "3.  Can I reapply for a credit card immediately after rejection?",
+              "btn": "3.  Can I reapply for a credit card immediately after rejection?",
+              "faq_header": "3.  Can I reapply for a credit card immediately after rejection?",
+              "m_fs1": "3.  Can I reapply for a credit card immediately after rejection?",
+              "collapse": "While it's possible to reapply immediately, it may negatively impact your credit score. It's recommended that the reasons for rejection be addressed first. And it’s best to wait at least 90 days before reapplying for a credit card after a rejection.",
+              "card_body": "While it's possible to reapply immediately, it may negatively impact your credit score. It's recommended that the reasons for rejection be addressed first. And it’s best to wait at least 90 days before reapplying for a credit card after a rejection.",
+              "faq_body": "While it's possible to reapply immediately, it may negatively impact your credit score. It's recommended that the reasons for rejection be addressed first. And it’s best to wait at least 90 days before reapplying for a credit card after a rejection.",
+              "p": "While it's possible to reapply immediately, it may negatively impact your credit score. It's recommended that the reasons for rejection be addressed first. And it’s best to wait at least 90 days before reapplying for a credit card after a rejection.",
+              "_type": "card"
+            },
+            {
+              "card_header": "4.  Can I check the status without an application ID?",
+              "mb_0": "4.  Can I check the status without an application ID?",
+              "btn": "4.  Can I check the status without an application ID?",
+              "faq_header": "4.  Can I check the status without an application ID?",
+              "m_fs1": "4.  Can I check the status without an application ID?",
+              "collapse": "Usually, banks require an application ID to track your credit card status. However, you can also check the status using other details like your mobile number or PAN card details. Contact customer support for further assistance.",
+              "card_body": "Usually, banks require an application ID to track your credit card status. However, you can also check the status using other details like your mobile number or PAN card details. Contact customer support for further assistance.",
+              "faq_body": "Usually, banks require an application ID to track your credit card status. However, you can also check the status using other details like your mobile number or PAN card details. Contact customer support for further assistance.",
+              "p": "Usually, banks require an application ID to track your credit card status. However, you can also check the status using other details like your mobile number or PAN card details. Contact customer support for further assistance.",
+              "_type": "card"
+            },
+            {
+              "card_header": "5.  How to know if a credit card is approved?",
+              "mb_0": "5.  How to know if a credit card is approved?",
+              "btn": "5.  How to know if a credit card is approved?",
+              "faq_header": "5.  How to know if a credit card is approved?",
+              "m_fs1": "5.  How to know if a credit card is approved?",
+              "collapse": "Once your application is approved, you will receive a notification either via email, or SMS. After its status changes to “Approved” on your online account or app, your physical card will also be dispatched to your address soon.",
+              "card_body": "Once your application is approved, you will receive a notification either via email, or SMS. After its status changes to “Approved” on your online account or app, your physical card will also be dispatched to your address soon.",
+              "faq_body": "Once your application is approved, you will receive a notification either via email, or SMS. After its status changes to “Approved” on your online account or app, your physical card will also be dispatched to your address soon.",
+              "p": "Once your application is approved, you will receive a notification either via email, or SMS. After its status changes to “Approved” on your online account or app, your physical card will also be dispatched to your address soon.",
+              "_type": "card"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "1.  How long does it take for a credit card application to be processed?",
       "level": "h5",
-      "text": "Frequently Asked Questions"
+      "content": [
+        {
+          "type": "text",
+          "value": "The processing time for a credit card application depends on bank to bank but typically takes anywhere from 7 to 14 business days. However, it may take longer if any documents are missing or if the bank puts the application on hold due to other unspecified reasons."
+        }
+      ]
     },
     {
+      "heading": "2.  What should I do if my application is rejected?",
       "level": "h5",
-      "text": "1.  How long does it take for a credit card application to be processed?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Don’t lose heart if your application gets rejected. Check the reasons behind the rejection and apply again after addressing them."
+        }
+      ]
     },
     {
+      "heading": "3.  Can I reapply for a credit card immediately after rejection?",
       "level": "h5",
-      "text": "2.  What should I do if my application is rejected?"
+      "content": [
+        {
+          "type": "text",
+          "value": "While it's possible to reapply immediately, it may negatively impact your credit score. It's recommended that the reasons for rejection be addressed first. And it’s best to wait at least 90 days before reapplying for a credit card after a rejection."
+        }
+      ]
     },
     {
+      "heading": "4.  Can I check the status without an application ID?",
       "level": "h5",
-      "text": "3.  Can I reapply for a credit card immediately after rejection?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Usually, banks require an application ID to track your credit card status. However, you can also check the status using other details like your mobile number or PAN card details. Contact customer support for further assistance."
+        }
+      ]
     },
     {
+      "heading": "5.  How to know if a credit card is approved?",
       "level": "h5",
-      "text": "4.  Can I check the status without an application ID?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Once your application is approved, you will receive a notification either via email, or SMS. After its status changes to “Approved” on your online account or app, your physical card will also be dispatched to your address soon."
+        },
+        {
+          "type": "text",
+          "value": "Select understands market trends and users' temperaments. That's why you can never go wrong with it."
+        },
+        {
+          "type": "block_list",
+          "block_type": "col_6",
+          "items": [
+            {
+              "text_white": "Finology",
+              "d_block": "Finology Subscriptions",
+              "d_block_url": "https://insider.finology.in",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Select",
+              "d_block": "Find My Broker",
+              "d_block_url": "https://select.finology.in/app/account/my-rewards",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Credit Card",
+              "d_block": "Application Status",
+              "d_block_url": "https://select.finology.in/credit-card-application-status",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Help",
+              "d_block": "Stock Market Glossary",
+              "d_block_url": "https://select.finology.in/broker/faq",
+              "_type": "col_6"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Help",
       "level": "h5",
-      "text": "5.  How to know if a credit card is approved?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Follow us:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "small",
+          "items": [
+            {
+              "strong": "Investment Advisory Disclosure:",
+              "_type": "small"
+            }
+          ]
+        }
+      ]
     },
     {
-      "level": "h5",
-      "text": "Finology"
-    },
-    {
-      "level": "h5",
-      "text": "Select"
-    },
-    {
-      "level": "h5",
-      "text": "Credit Card"
-    },
-    {
-      "level": "h5",
-      "text": "Help"
-    },
-    {
+      "heading": "Why Select?",
       "level": "h6",
-      "text": "Why Select?"
-    }
-  ],
-  "paragraphs": [
-    "Just like every step you've taken to easily pick your credit card with Select, this one's also quite simple! Different issuers have their respective ways of checking credit card application status. In most cases, you can do it from the issuer bank's website using your Application Number or mobile number.",
-    "Find your credit card application status by issuers.",
-    "In the financial parameter, applying for a new credit card is similar to working towards a fitness goal.",
-    "How? You prepare a fitness plan ( application for credit card ), start working out ( documentation and verification for credit card ), and then check in on your progress ( application status ).",
-    "Whether it's your first credit card or you're simply adding a new one to your wallet, it's essential to stay informed about the “applying to approved” process. Because, we understand that waiting for approval can feel long and stressful.",
-    "So, here's everything you need to know about how to track your credit card application status.",
-    "Table of Contents:",
-    "Checking the status of your credit card application is simple and can be done through several methods. Whether you prefer online convenience or an offline presence, here’s how you can track your credit card application status:",
-    "Haven’t received any updates? You can send an email to the bank mentioning your application details and requesting your credit card status.",
-    "When checking your credit card application status, you might come across certain terms. Here's what they mean:",
-    "Checking your credit card application status is crucial for staying updated about the progress of your application. It helps you identify any issues or missing information as early as possible so that you can rectify it to ensure a smooth approval process. Checking your application status also gives you peace of mind as you can track when your card will be delivered to your doorstep.",
-    "Stay proactive and updated throughout the process to avoid any missouts or delays and make the most of your \"new\" credit card benefits.",
-    "The processing time for a credit card application depends on bank to bank but typically takes anywhere from 7 to 14 business days. However, it may take longer if any documents are missing or if the bank puts the application on hold due to other unspecified reasons.",
-    "Don’t lose heart if your application gets rejected. Check the reasons behind the rejection and apply again after addressing them.",
-    "While it's possible to reapply immediately, it may negatively impact your credit score. It's recommended that the reasons for rejection be addressed first. And it’s best to wait at least 90 days before reapplying for a credit card after a rejection.",
-    "Usually, banks require an application ID to track your credit card status. However, you can also check the status using other details like your mobile number or PAN card details. Contact customer support for further assistance.",
-    "Once your application is approved, you will receive a notification either via email, or SMS. After its status changes to “Approved” on your online account or app, your physical card will also be dispatched to your address soon.",
-    "Select understands market trends and users' temperaments. That's why you can never go wrong with it.",
-    "Follow us:",
-    "Informed decision-making on your part is Select's utmost priority. That's why it works as a one-stop shop with multiple money-saving verticals for you. With credible data, technically advanced tools and independent reviews, Select eases the selection process in your major money matters.",
-    "Investment Advisory Disclosure:",
-    "In terms of the regulatory requirements, you as a user can either avail of our distribution/facilitation services or investment advisory services and not both. The Company shall make all endeavours to ensure segregation of the distribution and advisory activities by not offering both to the same user by placing appropriate post-login disablement/accessibility blocking checks on the website.",
-    "However, as a user, it is your responsibility not to subscribe to / avail of the distribution services of this platform in case any of the following is a user of our group company’s product “Finology Reserve” -",
-    "• You yourself;",
-    "• Your dependent family member (i.e. your spouse, parents or children who invest using your money); or",
-    "• family members on whom you are dependent (i.e. spouse, parents or children whose money you invest)",
-    "At any point in time, if it is found that you have been availing services of “SELECT” and ”RESERVE” or any other advisory product, together in any of the manner specified above, then in that case the company (including its group companies) have the sole right to decide upon stopping any one service immediately.",
-    "Select is a platform of Finology Technologies Private Limited.| © 2026 All Rights Reserved. Disclaimer | Terms | Privacy"
-  ],
-  "links": [
-    {
-      "text": null,
-      "href": "https://select.finology.in/"
-    },
-    {
-      "text": "All Stock Brokers",
-      "href": "https://select.finology.in/broker"
-    },
-    {
-      "text": "Find My Broker",
-      "href": "https://select.finology.in/broker/find"
-    },
-    {
-      "text": "Broker Comparison",
-      "href": "https://select.finology.in/broker/compare"
-    },
-    {
-      "text": "Brokerage Calculators",
-      "href": "https://select.finology.in/broker/calculator"
-    },
-    {
-      "text": "Demat Account",
-      "href": "https://select.finology.in/broker/demat-account-opening"
-    },
-    {
-      "text": "Brokerage Comparison",
-      "href": "https://select.finology.in/broker/brokerage-comparison"
-    },
-    {
-      "text": "Broker Customer Reviews",
-      "href": "https://select.finology.in/broker/broker-customer-reviews"
-    },
-    {
-      "text": "Stock Market Glossary",
-      "href": "https://select.finology.in/broker/glossary"
-    },
-    {
-      "text": "All Credit Cards",
-      "href": "https://select.finology.in/credit-card"
-    },
-    {
-      "text": "Card Genie",
-      "href": "https://select.finology.in/card-genie"
-    },
-    {
-      "text": "Card Issuers",
-      "href": "https://select.finology.in/credit-card-issuer"
-    },
-    {
-      "text": "Card Comparison",
-      "href": "https://select.finology.in/compare-credit-card"
-    },
-    {
-      "text": "Application Status",
-      "href": "https://select.finology.in/credit-card-application-status"
-    },
-    {
-      "text": "Credit Card Calculators",
-      "href": "https://select.finology.in/credit-card/calculators"
-    },
-    {
-      "text": "Credit Card Glossary",
-      "href": "https://select.finology.in/credit-card-glossary"
-    },
-    {
-      "text": "Check Credit Score",
-      "href": "https://select.finology.in/check-credit-score"
-    },
-    {
-      "text": "Discover",
-      "href": "https://select.finology.in/articles"
-    },
-    {
-      "text": "Account",
-      "href": "https://select.finology.in/app/account/my-brokers"
-    },
-    {
-      "text": "Select",
-      "href": "https://select.finology.in"
-    },
-    {
-      "text": "Application Status",
-      "href": "https://select.finology.in/credit-card-application-status/american-express"
-    },
-    {
-      "text": "Application Status",
-      "href": "https://select.finology.in/credit-card-application-status/au-small-finance-bank"
-    },
-    {
-      "text": "Application Status",
-      "href": "https://select.finology.in/credit-card-application-status/axis-bank"
-    },
-    {
-      "text": "Application Status",
-      "href": "https://select.finology.in/credit-card-application-status/citi-bank"
-    },
-    {
-      "text": "Application Status",
-      "href": "https://select.finology.in/credit-card-application-status/federal-bank"
-    },
-    {
-      "text": "Application Status",
-      "href": "https://select.finology.in/credit-card-application-status/hdfc-bank"
-    },
-    {
-      "text": "Application Status",
-      "href": "https://select.finology.in/credit-card-application-status/hsbc-bank"
-    },
-    {
-      "text": "Application Status",
-      "href": "https://select.finology.in/credit-card-application-status/icici-bank"
-    },
-    {
-      "text": "Application Status",
-      "href": "https://select.finology.in/credit-card-application-status/idfc-first-bank"
-    },
-    {
-      "text": "Application Status",
-      "href": "https://select.finology.in/credit-card-application-status/indusind-bank"
-    },
-    {
-      "text": "Application Status",
-      "href": "https://select.finology.in/credit-card-application-status/kotak-bank"
-    },
-    {
-      "text": "Application Status",
-      "href": "https://select.finology.in/credit-card-application-status/rbl-bank"
-    },
-    {
-      "text": "Application Status",
-      "href": "https://select.finology.in/credit-card-application-status/sbi-bank"
-    },
-    {
-      "text": "Application Status",
-      "href": "https://select.finology.in/credit-card-application-status/standard-chartered"
-    },
-    {
-      "text": "Application Status",
-      "href": "https://select.finology.in/credit-card-application-status/yes-bank"
-    },
-    {
-      "text": "credit card issuer",
-      "href": "https://select.finology.in/credit-card-issuer?utm_source=select&utm_medium=page-content&utm_campaign=internallink&utm_content=credit-card-application-status&utm_term=credit-card-banks"
-    },
-    {
-      "text": "Finology Subscriptions",
-      "href": "https://www.finology.in/subscribe"
-    },
-    {
-      "text": "Recipe",
-      "href": "https://recipe.finology.in"
-    },
-    {
-      "text": "Quest",
-      "href": "https://quest.finology.in"
-    },
-    {
-      "text": "Ticker",
-      "href": "https://ticker.finology.in"
-    },
-    {
-      "text": "Insider",
-      "href": "https://insider.finology.in"
-    },
-    {
-      "text": "My Rewards",
-      "href": "https://select.finology.in/app/account/my-rewards"
-    },
-    {
-      "text": "Methodology",
-      "href": "https://select.finology.in/methodology"
-    },
-    {
-      "text": "FAQs",
-      "href": "https://select.finology.in/broker/faq"
-    },
-    {
-      "text": null,
-      "href": "https://twitter.com/Select_Finology"
-    },
-    {
-      "text": null,
-      "href": "https://facebook.com/myfinology"
-    },
-    {
-      "text": null,
-      "href": "https://www.instagram.com/select_finology/"
-    },
-    {
-      "text": null,
-      "href": "https://youtube.com/pranjalkamra"
-    },
-    {
-      "text": "Disclaimer",
-      "href": "https://select.finology.in/disclaimer"
-    },
-    {
-      "text": "Terms",
-      "href": "https://www.finology.in/terms"
-    },
-    {
-      "text": "Privacy",
-      "href": "https://www.finology.in/privacy"
+      "content": [
+        {
+          "type": "text",
+          "value": "Informed decision-making on your part is Select's utmost priority. That's why it works as a one-stop shop with multiple money-saving verticals for you. With credible data, technically advanced tools and independent reviews, Select eases the selection process in your major money matters."
+        },
+        {
+          "type": "text",
+          "value": "Investment Advisory Disclosure:"
+        },
+        {
+          "type": "text",
+          "value": "In terms of the regulatory requirements, you as a user can either avail of our distribution/facilitation services or investment advisory services and not both. The Company shall make all endeavours to ensure segregation of the distribution and advisory activities by not offering both to the same user by placing appropriate post-login disablement/accessibility blocking checks on the website."
+        },
+        {
+          "type": "text",
+          "value": "However, as a user, it is your responsibility not to subscribe to / avail of the distribution services of this platform in case any of the following is a user of our group company’s product “Finology Reserve” -"
+        },
+        {
+          "type": "text",
+          "value": "• You yourself;"
+        },
+        {
+          "type": "text",
+          "value": "• Your dependent family member (i.e. your spouse, parents or children who invest using your money); or"
+        },
+        {
+          "type": "text",
+          "value": "• family members on whom you are dependent (i.e. spouse, parents or children whose money you invest)"
+        },
+        {
+          "type": "text",
+          "value": "At any point in time, if it is found that you have been availing services of “SELECT” and ”RESERVE” or any other advisory product, together in any of the manner specified above, then in that case the company (including its group companies) have the sole right to decide upon stopping any one service immediately."
+        },
+        {
+          "type": "text",
+          "value": "Select is a platform of Finology Technologies Private Limited.| © 2026 All Rights Reserved. Disclaimer | Terms | Privacy"
+        }
+      ]
     }
   ],
   "images": [
-    {
-      "alt": null,
-      "src": "https://www.facebook.com/tr?id=230598415012625&ev=PageView&noscript=1"
-    },
     {
       "alt": null,
       "src": "https://select.finology.in/images/New-Select-Logo.svg?v=YBEVj54F0AmQi38ASk_Cr9CRQR3-kI-wBq2BgkwUzYI"
@@ -463,69 +687,6 @@
     }
   ],
   "tables": [],
-  "lists": [
-    {
-      "type": "ul",
-      "items": [
-        "Home (current)",
-        "Brokers All Stock Brokers Find My Broker Broker Comparison Brokerage Calculators Demat Account Brokerage Comparison Broker Customer Reviews Stock Market Glossary",
-        "Credit Cards All Credit Cards Card Genie Card Issuers Card Comparison Application Status Credit Card Calculators Credit Card Glossary Check Credit Score",
-        "Discover",
-        "Account"
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Select >",
-        "Credit Card Application Status"
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Ways to Check Credit Card Application Status",
-        "Common Status Terms and Their Meanings"
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Online Portal: Visit the bank’s (your credit card issuer ) website and enter your application reference number or registered mobile number and probably a security code or OTP for verification",
-        "Mobile App: Most banks offer mobile apps where you can easily track your credit card application status. Just download the respective mobile banking app and enter the necessary details."
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Application reference number of application ID",
-        "Registered mobile number used while applying for the card",
-        "PAN card for identity verification",
-        "Date of birth (if required by the bank)"
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Branch Visit: You can visit the nearest bank branch to get an update on your credit card application status",
-        "Customer Support: Call the bank's customer service number. You may need to provide your application ID to get the latest update.",
-        "Email/ SMS: Some banks send updates directly to your registered email address or mobile number. Just keep an eye on your inbox or SMS notifications for status updates."
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Application Received: This means the bank has received your application and is reviewing your details",
-        "In Process/Under Review: Your application is currently being assessed. This may involve necessary checks and verifying the documents you've submitted.",
-        "Dispatched: Your credit card has been approved and is on its way to your address",
-        "Rejected: Unfortunately, your application has not been approved. This could be due to various reasons like low credit scores or incomplete informatio.n",
-        "On Hold: It means that your credit card application has been placed on hold by the bank, probably because some required documents are missing.",
-        "No Records: This status may appear if you’ve provided incorrect details by any chance, like the wrong mobile number or application reference number"
-      ]
-    }
-  ],
-  "structured_data": [
-    "{\r\n\t\t\t\t\"@context\": \"https://schema.org\",\r\n\t\t\t\t\"@type\": \"WebPage\",\r\n\t\t\t\t\"name\": \"Check Credit Card Application Status\",\r\n\t\t\t\t\"description\": \"Check the Credit Card Application Status online, with reference to your mobile number, email id and application id.\",\r\n\t\t\t\t\"url\": \"https://select.finology.in/credit-card-application-status\",\r\n\t\t\t\t\"publisher\": {\r\n\t\t\t\t\t\"@type\": \"Organization\",\r\n\t\t\t\t\t\"name\": \"Finology Select\",\r\n\t\t\t\t\t\"url\": \"https://select.finology.in/\",\r\n\t\t\t\t\t\"logo\": {\r\n\t\t\t\t\t\t\"@type\": \"ImageObject\",\r\n\t\t\t\t\t\t\"contentUrl\": \"https://select.finology.in/images/New-Select-Logo.svg\"\r\n\t\t\t\t\t}\r\n\t\t\t\t}\r\n\t\t\t}"
-  ],
-  "canonical_url": "https://select.finology.in/credit-card-application-status"
+  "structured_data": [],
+  "canonical_url": null
 }

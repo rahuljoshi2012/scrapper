@@ -1,605 +1,2776 @@
 {
   "url": "https://select.finology.in/credit-card",
-  "title": "50+ Best Credit Cards in India: Compare and Apply Online",
+  "title": null,
   "meta": {
-    "description": "Apply for over 50 top credit cards with instant approval, no paperwork. Compare features, benefits, and offers to find the best fit for your needs.",
-    "keywords": "credit cards, best credit card in india, credit card companies in india, top credit cards in india, best free credit card in india, good credit cards in India, apply credit card online, online credit card application, credit card offers",
+    "description": null,
+    "keywords": null,
     "author": null,
     "robots": null,
-    "viewport": "width=device-width, initial-scale=1",
     "og": {},
     "twitter": {}
   },
-  "headings": [
+  "sections": [
     {
+      "heading": "Main",
       "level": "h1",
-      "text": "Best Credit Cards in India"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "dropdown",
+          "items": [
+            {
+              "nav_link_dropdown": "Brokers",
+              "dropdown_menu": "All Stock Brokers Find My Broker Broker Comparison Brokerage Calculators Demat Account Brokerage Comparison Broker Customer Reviews Stock Market Glossary",
+              "dropdown_item": "Broker Customer Reviews",
+              "dropdown_item_url": "https://select.finology.in/broker/glossary",
+              "_type": "dropdown"
+            },
+            {
+              "nav_link_dropdown": "Credit Cards",
+              "dropdown_menu": "All Credit Cards Card Genie Card Issuers Card Comparison Application Status Credit Card Calculators Credit Card Glossary Check Credit Score",
+              "dropdown_item": "Credit Card Calculators",
+              "dropdown_item_url": "https://select.finology.in/check-credit-score",
+              "_type": "dropdown"
+            },
+            {
+              "nav_link": "Account",
+              "nav_link_url": "https://select.finology.in/app/account/my-brokers",
+              "_type": "dropdown"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fw_600": "Select",
+              "fw_600_url": "https://select.finology.in",
+              "span": "Select",
+              "_type": "item"
+            },
+            {
+              "span": "Credit Cards",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Best Credit Cards in India",
+      "level": "h1",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "col_12": "SBI Cashback (4.8) Full Details Cashback Best For: Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 5% Joining Fee ₹999 Annual Fee ₹999 Annual Percentage Rate 45%",
+              "card": "SBI Cashback (4.8) Full Details Cashback Best For: Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 5% Joining Fee ₹999 Annual Fee ₹999 Annual Percentage Rate 45%",
+              "card_body": "SBI Cashback (4.8) Full Details Cashback Best For: Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 5% Joining Fee ₹999 Annual Fee ₹999 Annual Percentage Rate 45%",
+              "no_gutters": "SBI Cashback (4.8) Full Details Cashback Best For: Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 5% Joining Fee ₹999 Annual Fee ₹999 Annual Percentage Rate 45%",
+              "d_md_flex": "SBI Cashback (4.8) Full Details",
+              "d_flex": "Welcome Bonus Travel Fuel Rewards Shopping",
+              "h4": "SBI Cashback",
+              "text_decoration_none": "SBI Cashback",
+              "text_decoration_none_url": "https://select.finology.in/credit-card/sbi-cashback-credit-card",
+              "stars": "(4.8)",
+              "small": "Annual Percentage Rate",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/credit-card/sbi-cashback-credit-card",
+              "card_benefits": "Cashback Best For: Cashback Welcome Bonus Travel Fuel Rewards Shopping",
+              "brokertype": "Best For: Cashback",
+              "badge": "Best For: Cashback",
+              "cardicon": "Welcome Bonus",
+              "col_6": "Annual Percentage Rate 45%",
+              "text_black": "1% to 5%",
+              "span": "Rate",
+              "_type": "card"
+            },
+            {
+              "col_12": "Tata Neu Infinity HDFC Bank (4.7) Full Details Co-Branded Best For: Reward Points Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 5% Joining Fee ₹ 1,499 Annual Fee ₹ 1,499 Annual Percentage Rate 41.88%",
+              "card": "Tata Neu Infinity HDFC Bank (4.7) Full Details Co-Branded Best For: Reward Points Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 5% Joining Fee ₹ 1,499 Annual Fee ₹ 1,499 Annual Percentage Rate 41.88%",
+              "card_body": "Tata Neu Infinity HDFC Bank (4.7) Full Details Co-Branded Best For: Reward Points Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 5% Joining Fee ₹ 1,499 Annual Fee ₹ 1,499 Annual Percentage Rate 41.88%",
+              "no_gutters": "Tata Neu Infinity HDFC Bank (4.7) Full Details Co-Branded Best For: Reward Points Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 5% Joining Fee ₹ 1,499 Annual Fee ₹ 1,499 Annual Percentage Rate 41.88%",
+              "d_md_flex": "Tata Neu Infinity HDFC Bank (4.7) Full Details",
+              "d_flex": "Welcome Bonus Travel Fuel Rewards Shopping",
+              "h4": "Tata Neu Infinity HDFC Bank",
+              "text_decoration_none": "Tata Neu Infinity HDFC Bank",
+              "text_decoration_none_url": "https://select.finology.in/credit-card/tata-neu-infinity-hdfc-credit-card",
+              "stars": "(4.7)",
+              "small": "Annual Percentage Rate",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/credit-card/tata-neu-infinity-hdfc-credit-card",
+              "card_benefits": "Co-Branded Best For: Reward Points Welcome Bonus Travel Fuel Rewards Shopping",
+              "brokertype": "Best For: Reward Points",
+              "badge": "Best For: Reward Points",
+              "cardicon": "Welcome Bonus",
+              "col_6": "Annual Percentage Rate 41.88%",
+              "text_black": "1% to 5%",
+              "span": "Rate",
+              "_type": "card"
+            },
+            {
+              "col_12": "American Express SmartEarn (4.5) Full Details Premium Best For: Rewards Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 10% Joining Fee ₹495 Annual Fee ₹495 Annual Percentage Rate 42%",
+              "card": "American Express SmartEarn (4.5) Full Details Premium Best For: Rewards Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 10% Joining Fee ₹495 Annual Fee ₹495 Annual Percentage Rate 42%",
+              "card_body": "American Express SmartEarn (4.5) Full Details Premium Best For: Rewards Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 10% Joining Fee ₹495 Annual Fee ₹495 Annual Percentage Rate 42%",
+              "no_gutters": "American Express SmartEarn (4.5) Full Details Premium Best For: Rewards Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 10% Joining Fee ₹495 Annual Fee ₹495 Annual Percentage Rate 42%",
+              "d_md_flex": "American Express SmartEarn (4.5) Full Details",
+              "d_flex": "Welcome Bonus Travel Fuel Rewards Shopping",
+              "h4": "American Express SmartEarn",
+              "text_decoration_none": "American Express SmartEarn",
+              "text_decoration_none_url": "https://select.finology.in/credit-card/american-express-bank-smart-earn-credit-card",
+              "stars": "(4.5)",
+              "small": "Annual Percentage Rate",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/credit-card/american-express-bank-smart-earn-credit-card",
+              "card_benefits": "Premium Best For: Rewards Welcome Bonus Travel Fuel Rewards Shopping",
+              "brokertype": "Best For: Rewards",
+              "badge": "Best For: Rewards",
+              "cardicon": "Welcome Bonus",
+              "col_6": "Annual Percentage Rate 42%",
+              "text_black": "1% to 10%",
+              "span": "Rate",
+              "_type": "card"
+            },
+            {
+              "col_12": "HDFC Diners Club Metal Edition (4.5) Full Details Premium Best For: Reward Points Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 3.3% to 33% Joining Fee ₹10,000 Annual Fee ₹10,000 Annual Percentage Rate 23.88%",
+              "card": "HDFC Diners Club Metal Edition (4.5) Full Details Premium Best For: Reward Points Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 3.3% to 33% Joining Fee ₹10,000 Annual Fee ₹10,000 Annual Percentage Rate 23.88%",
+              "card_body": "HDFC Diners Club Metal Edition (4.5) Full Details Premium Best For: Reward Points Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 3.3% to 33% Joining Fee ₹10,000 Annual Fee ₹10,000 Annual Percentage Rate 23.88%",
+              "no_gutters": "HDFC Diners Club Metal Edition (4.5) Full Details Premium Best For: Reward Points Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 3.3% to 33% Joining Fee ₹10,000 Annual Fee ₹10,000 Annual Percentage Rate 23.88%",
+              "d_md_flex": "HDFC Diners Club Metal Edition (4.5) Full Details",
+              "d_flex": "Welcome Bonus Travel Fuel Rewards Shopping",
+              "h4": "HDFC Diners Club Metal Edition",
+              "text_decoration_none": "HDFC Diners Club Metal Edition",
+              "text_decoration_none_url": "https://select.finology.in/credit-card/hdfc-bank-diners-club-black-metal-edition-credit-card",
+              "stars": "(4.5)",
+              "small": "Annual Percentage Rate",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/credit-card/hdfc-bank-diners-club-black-metal-edition-credit-card",
+              "card_benefits": "Premium Best For: Reward Points Welcome Bonus Travel Fuel Rewards Shopping",
+              "brokertype": "Best For: Reward Points",
+              "badge": "Best For: Reward Points",
+              "cardicon": "Welcome Bonus",
+              "col_6": "Annual Percentage Rate 23.88%",
+              "text_black": "3.3% to 33%",
+              "span": "Rate",
+              "_type": "card"
+            },
+            {
+              "col_12": "Axis Bank MyZone (4.5) Full Details Regular Best For: Lifestyle Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.4% Joining Fee ₹500 Annual Fee ₹500 Annual Percentage Rate 52.86%",
+              "card": "Axis Bank MyZone (4.5) Full Details Regular Best For: Lifestyle Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.4% Joining Fee ₹500 Annual Fee ₹500 Annual Percentage Rate 52.86%",
+              "card_body": "Axis Bank MyZone (4.5) Full Details Regular Best For: Lifestyle Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.4% Joining Fee ₹500 Annual Fee ₹500 Annual Percentage Rate 52.86%",
+              "no_gutters": "Axis Bank MyZone (4.5) Full Details Regular Best For: Lifestyle Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.4% Joining Fee ₹500 Annual Fee ₹500 Annual Percentage Rate 52.86%",
+              "d_md_flex": "Axis Bank MyZone (4.5) Full Details",
+              "d_flex": "Welcome Bonus Travel Fuel Rewards Shopping",
+              "h4": "Axis Bank MyZone",
+              "text_decoration_none": "Axis Bank MyZone",
+              "text_decoration_none_url": "https://select.finology.in/credit-card/axis-bank-myzone-credit-card",
+              "stars": "(4.5)",
+              "small": "Annual Percentage Rate",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/credit-card/axis-bank-myzone-credit-card",
+              "card_benefits": "Regular Best For: Lifestyle Welcome Bonus Travel Fuel Rewards Shopping",
+              "brokertype": "Best For: Lifestyle",
+              "badge": "Best For: Lifestyle",
+              "cardicon": "Welcome Bonus",
+              "col_6": "Annual Percentage Rate 52.86%",
+              "text_black": "52.86%",
+              "span": "Rate",
+              "_type": "card"
+            },
+            {
+              "col_12": "Club Vistara IDFC FIRST Bank (4.8) Full Details Co-Branded Best For: Travel Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.8% to 4% Joining Fee ₹4,999 Annual Fee ₹4,999 Annual Percentage Rate 42%",
+              "card": "Club Vistara IDFC FIRST Bank (4.8) Full Details Co-Branded Best For: Travel Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.8% to 4% Joining Fee ₹4,999 Annual Fee ₹4,999 Annual Percentage Rate 42%",
+              "card_body": "Club Vistara IDFC FIRST Bank (4.8) Full Details Co-Branded Best For: Travel Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.8% to 4% Joining Fee ₹4,999 Annual Fee ₹4,999 Annual Percentage Rate 42%",
+              "no_gutters": "Club Vistara IDFC FIRST Bank (4.8) Full Details Co-Branded Best For: Travel Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.8% to 4% Joining Fee ₹4,999 Annual Fee ₹4,999 Annual Percentage Rate 42%",
+              "d_md_flex": "Club Vistara IDFC FIRST Bank (4.8) Full Details",
+              "d_flex": "Welcome Bonus Travel Fuel Rewards Shopping",
+              "h4": "Club Vistara IDFC FIRST Bank",
+              "text_decoration_none": "Club Vistara IDFC FIRST Bank",
+              "text_decoration_none_url": "https://select.finology.in/credit-card/club-vistara-idfc-first-bank-credit-card",
+              "stars": "(4.8)",
+              "small": "Annual Percentage Rate",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/credit-card/club-vistara-idfc-first-bank-credit-card",
+              "card_benefits": "Co-Branded Best For: Travel Welcome Bonus Travel Fuel Rewards Shopping",
+              "brokertype": "Best For: Travel",
+              "badge": "Best For: Travel",
+              "cardicon": "Welcome Bonus",
+              "col_6": "Annual Percentage Rate 42%",
+              "text_black": "0.8% to 4%",
+              "span": "Rate",
+              "_type": "card"
+            },
+            {
+              "col_12": "IDFC FIRST Bank Select (4.8) Full Details Regular Best For: Lifestyle Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.2% to 1.6% Joining Fee Free Annual Fee Free Annual Percentage Rate 42%",
+              "card": "IDFC FIRST Bank Select (4.8) Full Details Regular Best For: Lifestyle Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.2% to 1.6% Joining Fee Free Annual Fee Free Annual Percentage Rate 42%",
+              "card_body": "IDFC FIRST Bank Select (4.8) Full Details Regular Best For: Lifestyle Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.2% to 1.6% Joining Fee Free Annual Fee Free Annual Percentage Rate 42%",
+              "no_gutters": "IDFC FIRST Bank Select (4.8) Full Details Regular Best For: Lifestyle Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.2% to 1.6% Joining Fee Free Annual Fee Free Annual Percentage Rate 42%",
+              "d_md_flex": "IDFC FIRST Bank Select (4.8) Full Details",
+              "d_flex": "Welcome Bonus Travel Fuel Rewards Shopping",
+              "h4": "IDFC FIRST Bank Select",
+              "text_decoration_none": "IDFC FIRST Bank Select",
+              "text_decoration_none_url": "https://select.finology.in/credit-card/idfc-bank-first-select-credit-card",
+              "stars": "(4.8)",
+              "small": "Annual Percentage Rate",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/credit-card/idfc-bank-first-select-credit-card",
+              "card_benefits": "Regular Best For: Lifestyle Welcome Bonus Travel Fuel Rewards Shopping",
+              "brokertype": "Best For: Lifestyle",
+              "badge": "Best For: Lifestyle",
+              "cardicon": "Welcome Bonus",
+              "col_6": "Annual Percentage Rate 42%",
+              "text_black": "0.2% to 1.6%",
+              "span": "Rate",
+              "_type": "card"
+            },
+            {
+              "col_12": "SBI SimplyCLICK (4.7) Full Details Regular Best For: Rewards Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.25% to 2.5% Joining Fee ₹499 Annual Fee ₹499 Annual Percentage Rate 42%",
+              "card": "SBI SimplyCLICK (4.7) Full Details Regular Best For: Rewards Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.25% to 2.5% Joining Fee ₹499 Annual Fee ₹499 Annual Percentage Rate 42%",
+              "card_body": "SBI SimplyCLICK (4.7) Full Details Regular Best For: Rewards Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.25% to 2.5% Joining Fee ₹499 Annual Fee ₹499 Annual Percentage Rate 42%",
+              "no_gutters": "SBI SimplyCLICK (4.7) Full Details Regular Best For: Rewards Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.25% to 2.5% Joining Fee ₹499 Annual Fee ₹499 Annual Percentage Rate 42%",
+              "d_md_flex": "SBI SimplyCLICK (4.7) Full Details",
+              "d_flex": "Welcome Bonus Travel Fuel Rewards Shopping",
+              "h4": "SBI SimplyCLICK",
+              "text_decoration_none": "SBI SimplyCLICK",
+              "text_decoration_none_url": "https://select.finology.in/credit-card/sbi-simply-click-credit-card",
+              "stars": "(4.7)",
+              "small": "Annual Percentage Rate",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/credit-card/sbi-simply-click-credit-card",
+              "card_benefits": "Regular Best For: Rewards Welcome Bonus Travel Fuel Rewards Shopping",
+              "brokertype": "Best For: Rewards",
+              "badge": "Best For: Rewards",
+              "cardicon": "Welcome Bonus",
+              "col_6": "Annual Percentage Rate 42%",
+              "text_black": "0.25% to 2.5%",
+              "span": "Rate",
+              "_type": "card"
+            },
+            {
+              "col_12": "IDFC FIRST Bank Wow (4.7) Full Details Regular Best For: Students Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.67% Joining Fee Free Annual Fee Free Annual Percentage Rate 42%",
+              "card": "IDFC FIRST Bank Wow (4.7) Full Details Regular Best For: Students Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.67% Joining Fee Free Annual Fee Free Annual Percentage Rate 42%",
+              "card_body": "IDFC FIRST Bank Wow (4.7) Full Details Regular Best For: Students Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.67% Joining Fee Free Annual Fee Free Annual Percentage Rate 42%",
+              "no_gutters": "IDFC FIRST Bank Wow (4.7) Full Details Regular Best For: Students Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.67% Joining Fee Free Annual Fee Free Annual Percentage Rate 42%",
+              "d_md_flex": "IDFC FIRST Bank Wow (4.7) Full Details",
+              "d_flex": "Welcome Bonus Travel Fuel Rewards Shopping",
+              "h4": "IDFC FIRST Bank Wow",
+              "text_decoration_none": "IDFC FIRST Bank Wow",
+              "text_decoration_none_url": "https://select.finology.in/credit-card/idfc-first-bank-wow-credit-card",
+              "stars": "(4.7)",
+              "small": "Annual Percentage Rate",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/credit-card/idfc-first-bank-wow-credit-card",
+              "card_benefits": "Regular Best For: Students Welcome Bonus Travel Fuel Rewards Shopping",
+              "brokertype": "Best For: Students",
+              "badge": "Best For: Students",
+              "cardicon": "Welcome Bonus",
+              "col_6": "Annual Percentage Rate 42%",
+              "text_black": "0.67%",
+              "span": "Rate",
+              "_type": "card"
+            },
+            {
+              "col_12": "Amazon Pay ICICI Bank (4.7) Full Details Co-Branded Best For: Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 5% Joining Fee Free Annual Fee Free Annual Percentage Rate 42%",
+              "card": "Amazon Pay ICICI Bank (4.7) Full Details Co-Branded Best For: Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 5% Joining Fee Free Annual Fee Free Annual Percentage Rate 42%",
+              "card_body": "Amazon Pay ICICI Bank (4.7) Full Details Co-Branded Best For: Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 5% Joining Fee Free Annual Fee Free Annual Percentage Rate 42%",
+              "no_gutters": "Amazon Pay ICICI Bank (4.7) Full Details Co-Branded Best For: Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1% to 5% Joining Fee Free Annual Fee Free Annual Percentage Rate 42%",
+              "d_md_flex": "Amazon Pay ICICI Bank (4.7) Full Details",
+              "d_flex": "Welcome Bonus Travel Fuel Rewards Shopping",
+              "h4": "Amazon Pay ICICI Bank",
+              "text_decoration_none": "Amazon Pay ICICI Bank",
+              "text_decoration_none_url": "https://select.finology.in/credit-card/icici-bank-amazon-pay-credit-card",
+              "stars": "(4.7)",
+              "small": "Annual Percentage Rate",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/credit-card/icici-bank-amazon-pay-credit-card",
+              "card_benefits": "Co-Branded Best For: Cashback Welcome Bonus Travel Fuel Rewards Shopping",
+              "brokertype": "Best For: Cashback",
+              "badge": "Best For: Cashback",
+              "cardicon": "Welcome Bonus",
+              "col_6": "Annual Percentage Rate 42%",
+              "text_black": "1% to 5%",
+              "span": "Rate",
+              "_type": "card"
+            },
+            {
+              "col_12": "HDFC Bank Infinia Metal Edition (4.7) Full Details Premium Best For: Travel Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 3.3% to 33% Joining Fee ₹12,500 Annual Fee ₹12,500 Annual Percentage Rate 23.88%",
+              "card": "HDFC Bank Infinia Metal Edition (4.7) Full Details Premium Best For: Travel Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 3.3% to 33% Joining Fee ₹12,500 Annual Fee ₹12,500 Annual Percentage Rate 23.88%",
+              "card_body": "HDFC Bank Infinia Metal Edition (4.7) Full Details Premium Best For: Travel Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 3.3% to 33% Joining Fee ₹12,500 Annual Fee ₹12,500 Annual Percentage Rate 23.88%",
+              "no_gutters": "HDFC Bank Infinia Metal Edition (4.7) Full Details Premium Best For: Travel Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 3.3% to 33% Joining Fee ₹12,500 Annual Fee ₹12,500 Annual Percentage Rate 23.88%",
+              "d_md_flex": "HDFC Bank Infinia Metal Edition (4.7) Full Details",
+              "d_flex": "Welcome Bonus Travel Fuel Rewards Shopping",
+              "h4": "HDFC Bank Infinia Metal Edition",
+              "text_decoration_none": "HDFC Bank Infinia Metal Edition",
+              "text_decoration_none_url": "https://select.finology.in/credit-card/hdfc-bank-infinia-credit-card",
+              "stars": "(4.7)",
+              "small": "Annual Percentage Rate",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/credit-card/hdfc-bank-infinia-credit-card",
+              "card_benefits": "Premium Best For: Travel Welcome Bonus Travel Fuel Rewards Shopping",
+              "brokertype": "Best For: Travel",
+              "badge": "Best For: Travel",
+              "cardicon": "Welcome Bonus",
+              "col_6": "Annual Percentage Rate 23.88%",
+              "text_black": "3.3% to 33%",
+              "span": "Rate",
+              "_type": "card"
+            },
+            {
+              "col_12": "Axis Bank Reserve (4.7) Full Details Premium Best For: Lifestyle Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1.5% to 3% Joining Fee ₹ 50,000 Annual Fee ₹ 50,000 Annual Percentage Rate 42.58%",
+              "card": "Axis Bank Reserve (4.7) Full Details Premium Best For: Lifestyle Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1.5% to 3% Joining Fee ₹ 50,000 Annual Fee ₹ 50,000 Annual Percentage Rate 42.58%",
+              "card_body": "Axis Bank Reserve (4.7) Full Details Premium Best For: Lifestyle Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1.5% to 3% Joining Fee ₹ 50,000 Annual Fee ₹ 50,000 Annual Percentage Rate 42.58%",
+              "no_gutters": "Axis Bank Reserve (4.7) Full Details Premium Best For: Lifestyle Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1.5% to 3% Joining Fee ₹ 50,000 Annual Fee ₹ 50,000 Annual Percentage Rate 42.58%",
+              "d_md_flex": "Axis Bank Reserve (4.7) Full Details",
+              "d_flex": "Welcome Bonus Travel Fuel Rewards Shopping",
+              "h4": "Axis Bank Reserve",
+              "text_decoration_none": "Axis Bank Reserve",
+              "text_decoration_none_url": "https://select.finology.in/credit-card/axis-bank-reserve-credit-card",
+              "stars": "(4.7)",
+              "small": "Annual Percentage Rate",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/credit-card/axis-bank-reserve-credit-card",
+              "card_benefits": "Premium Best For: Lifestyle Welcome Bonus Travel Fuel Rewards Shopping",
+              "brokertype": "Best For: Lifestyle",
+              "badge": "Best For: Lifestyle",
+              "cardicon": "Welcome Bonus",
+              "col_6": "Annual Percentage Rate 42.58%",
+              "text_black": "1.5% to 3%",
+              "span": "Rate",
+              "_type": "card"
+            },
+            {
+              "col_12": "SBI SimplySAVE (4.6) Full Details Regular Best For: Shopping Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.7% to 1.7% Joining Fee ₹499 Annual Fee ₹499 Annual Percentage Rate 42%",
+              "card": "SBI SimplySAVE (4.6) Full Details Regular Best For: Shopping Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.7% to 1.7% Joining Fee ₹499 Annual Fee ₹499 Annual Percentage Rate 42%",
+              "card_body": "SBI SimplySAVE (4.6) Full Details Regular Best For: Shopping Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.7% to 1.7% Joining Fee ₹499 Annual Fee ₹499 Annual Percentage Rate 42%",
+              "no_gutters": "SBI SimplySAVE (4.6) Full Details Regular Best For: Shopping Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 0.7% to 1.7% Joining Fee ₹499 Annual Fee ₹499 Annual Percentage Rate 42%",
+              "d_md_flex": "SBI SimplySAVE (4.6) Full Details",
+              "d_flex": "Welcome Bonus Travel Fuel Rewards Shopping",
+              "h4": "SBI SimplySAVE",
+              "text_decoration_none": "SBI SimplySAVE",
+              "text_decoration_none_url": "https://select.finology.in/credit-card/sbi-bank-simply-save-credit-card",
+              "stars": "(4.6)",
+              "small": "Annual Percentage Rate",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/credit-card/sbi-bank-simply-save-credit-card",
+              "card_benefits": "Regular Best For: Shopping Welcome Bonus Travel Fuel Rewards Shopping",
+              "brokertype": "Best For: Shopping",
+              "badge": "Best For: Shopping",
+              "cardicon": "Welcome Bonus",
+              "col_6": "Annual Percentage Rate 42%",
+              "text_black": "0.7% to 1.7%",
+              "span": "Rate",
+              "_type": "card"
+            },
+            {
+              "col_12": "Axis Bank Ace (4.6) Full Details Regular Best For: Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 2% to 5% Joining Fee ₹499 Annual Fee ₹499 Annual Percentage Rate 52.86%",
+              "card": "Axis Bank Ace (4.6) Full Details Regular Best For: Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 2% to 5% Joining Fee ₹499 Annual Fee ₹499 Annual Percentage Rate 52.86%",
+              "card_body": "Axis Bank Ace (4.6) Full Details Regular Best For: Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 2% to 5% Joining Fee ₹499 Annual Fee ₹499 Annual Percentage Rate 52.86%",
+              "no_gutters": "Axis Bank Ace (4.6) Full Details Regular Best For: Cashback Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 2% to 5% Joining Fee ₹499 Annual Fee ₹499 Annual Percentage Rate 52.86%",
+              "d_md_flex": "Axis Bank Ace (4.6) Full Details",
+              "d_flex": "Welcome Bonus Travel Fuel Rewards Shopping",
+              "h4": "Axis Bank Ace",
+              "text_decoration_none": "Axis Bank Ace",
+              "text_decoration_none_url": "https://select.finology.in/credit-card/axis-bank-ace-credit-card",
+              "stars": "(4.6)",
+              "small": "Annual Percentage Rate",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/credit-card/axis-bank-ace-credit-card",
+              "card_benefits": "Regular Best For: Cashback Welcome Bonus Travel Fuel Rewards Shopping",
+              "brokertype": "Best For: Cashback",
+              "badge": "Best For: Cashback",
+              "cardicon": "Welcome Bonus",
+              "col_6": "Annual Percentage Rate 52.86%",
+              "text_black": "2% to 5%",
+              "span": "Rate",
+              "_type": "card"
+            },
+            {
+              "col_12": "American Express Platinum (4.6) Full Details Premium Best For: Lifestyle Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1.25% to 2.5% Joining Fee ₹60,000 Annual Fee ₹60,000 Annual Percentage Rate 42%",
+              "card": "American Express Platinum (4.6) Full Details Premium Best For: Lifestyle Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1.25% to 2.5% Joining Fee ₹60,000 Annual Fee ₹60,000 Annual Percentage Rate 42%",
+              "card_body": "American Express Platinum (4.6) Full Details Premium Best For: Lifestyle Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1.25% to 2.5% Joining Fee ₹60,000 Annual Fee ₹60,000 Annual Percentage Rate 42%",
+              "no_gutters": "American Express Platinum (4.6) Full Details Premium Best For: Lifestyle Welcome Bonus Travel Fuel Rewards Shopping Reward Rate 1.25% to 2.5% Joining Fee ₹60,000 Annual Fee ₹60,000 Annual Percentage Rate 42%",
+              "d_md_flex": "American Express Platinum (4.6) Full Details",
+              "d_flex": "Welcome Bonus Travel Fuel Rewards Shopping",
+              "h4": "American Express Platinum",
+              "text_decoration_none": "American Express Platinum",
+              "text_decoration_none_url": "https://select.finology.in/credit-card/american-express-platinum-credit-card",
+              "stars": "(4.6)",
+              "small": "Annual Percentage Rate",
+              "btn": "Full Details",
+              "btn_url": "https://select.finology.in/credit-card/american-express-platinum-credit-card",
+              "card_benefits": "Premium Best For: Lifestyle Welcome Bonus Travel Fuel Rewards Shopping",
+              "brokertype": "Best For: Lifestyle",
+              "badge": "Best For: Lifestyle",
+              "cardicon": "Welcome Bonus",
+              "col_6": "Annual Percentage Rate 42%",
+              "text_black": "1.25% to 2.5%",
+              "span": "Rate",
+              "_type": "card"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SBI Cashback",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "brokertype",
+          "items": [
+            {
+              "badge": "Cashback",
+              "_type": "brokertype"
+            },
+            {
+              "badge": "Best For: Cashback",
+              "_type": "brokertype"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Welcome Bonus",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Travel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Fuel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Rewards",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Reward Rate",
+              "text_black": "1% to 5%",
+              "_type": "card"
+            },
+            {
+              "small": "Joining Fee",
+              "text_black": "₹999",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Fee",
+              "text_black": "₹999",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "span": "Rate",
+              "text_black": "45%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Reward Rate"
+        },
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        }
+      ]
+    },
+    {
+      "heading": "Tata Neu Infinity HDFC Bank",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "brokertype",
+          "items": [
+            {
+              "badge": "Co-Branded",
+              "_type": "brokertype"
+            },
+            {
+              "badge": "Best For: Reward Points",
+              "_type": "brokertype"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Welcome Bonus",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Travel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Fuel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Rewards",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Reward Rate",
+              "text_black": "1% to 5%",
+              "_type": "card"
+            },
+            {
+              "small": "Joining Fee",
+              "text_black": "₹ 1,499",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Fee",
+              "text_black": "₹ 1,499",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "span": "Rate",
+              "text_black": "41.88%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Reward Rate"
+        },
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        }
+      ]
+    },
+    {
+      "heading": "American Express SmartEarn",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "brokertype",
+          "items": [
+            {
+              "badge": "Premium",
+              "_type": "brokertype"
+            },
+            {
+              "badge": "Best For: Rewards",
+              "_type": "brokertype"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Welcome Bonus",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Travel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Fuel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Rewards",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Reward Rate",
+              "text_black": "1% to 10%",
+              "_type": "card"
+            },
+            {
+              "small": "Joining Fee",
+              "text_black": "₹495",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Fee",
+              "text_black": "₹495",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "span": "Rate",
+              "text_black": "42%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Reward Rate"
+        },
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        }
+      ]
+    },
+    {
+      "heading": "HDFC Diners Club Metal Edition",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "brokertype",
+          "items": [
+            {
+              "badge": "Premium",
+              "_type": "brokertype"
+            },
+            {
+              "badge": "Best For: Reward Points",
+              "_type": "brokertype"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Welcome Bonus",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Travel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Fuel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Rewards",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Reward Rate",
+              "text_black": "3.3% to 33%",
+              "_type": "card"
+            },
+            {
+              "small": "Joining Fee",
+              "text_black": "₹10,000",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Fee",
+              "text_black": "₹10,000",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "span": "Rate",
+              "text_black": "23.88%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Reward Rate"
+        },
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        }
+      ]
+    },
+    {
+      "heading": "Axis Bank MyZone",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "brokertype",
+          "items": [
+            {
+              "badge": "Regular",
+              "_type": "brokertype"
+            },
+            {
+              "badge": "Best For: Lifestyle",
+              "_type": "brokertype"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Welcome Bonus",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Travel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Fuel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Rewards",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Reward Rate",
+              "text_black": "0.4%",
+              "_type": "card"
+            },
+            {
+              "small": "Joining Fee",
+              "text_black": "₹500",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Fee",
+              "text_black": "₹500",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "span": "Rate",
+              "text_black": "52.86%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Reward Rate"
+        },
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        }
+      ]
+    },
+    {
+      "heading": "Club Vistara IDFC FIRST Bank",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "brokertype",
+          "items": [
+            {
+              "badge": "Co-Branded",
+              "_type": "brokertype"
+            },
+            {
+              "badge": "Best For: Travel",
+              "_type": "brokertype"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Welcome Bonus",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Travel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Fuel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Rewards",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Reward Rate",
+              "text_black": "0.8% to 4%",
+              "_type": "card"
+            },
+            {
+              "small": "Joining Fee",
+              "text_black": "₹4,999",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Fee",
+              "text_black": "₹4,999",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "span": "Rate",
+              "text_black": "42%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Reward Rate"
+        },
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        }
+      ]
+    },
+    {
+      "heading": "IDFC FIRST Bank Select",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "brokertype",
+          "items": [
+            {
+              "badge": "Regular",
+              "_type": "brokertype"
+            },
+            {
+              "badge": "Best For: Lifestyle",
+              "_type": "brokertype"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Welcome Bonus",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Travel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Fuel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Rewards",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Reward Rate",
+              "text_black": "0.2% to 1.6%",
+              "_type": "card"
+            },
+            {
+              "small": "Joining Fee",
+              "text_black": "Free",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Fee",
+              "text_black": "Free",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "span": "Rate",
+              "text_black": "42%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Reward Rate"
+        },
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        }
+      ]
+    },
+    {
+      "heading": "SBI SimplyCLICK",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "brokertype",
+          "items": [
+            {
+              "badge": "Regular",
+              "_type": "brokertype"
+            },
+            {
+              "badge": "Best For: Rewards",
+              "_type": "brokertype"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Welcome Bonus",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Travel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Fuel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Rewards",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Reward Rate",
+              "text_black": "0.25% to 2.5%",
+              "_type": "card"
+            },
+            {
+              "small": "Joining Fee",
+              "text_black": "₹499",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Fee",
+              "text_black": "₹499",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "span": "Rate",
+              "text_black": "42%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Reward Rate"
+        },
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        }
+      ]
+    },
+    {
+      "heading": "IDFC FIRST Bank Wow",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "brokertype",
+          "items": [
+            {
+              "badge": "Regular",
+              "_type": "brokertype"
+            },
+            {
+              "badge": "Best For: Students",
+              "_type": "brokertype"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Welcome Bonus",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Travel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Fuel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Rewards",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Reward Rate",
+              "text_black": "0.67%",
+              "_type": "card"
+            },
+            {
+              "small": "Joining Fee",
+              "text_black": "Free",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Fee",
+              "text_black": "Free",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "span": "Rate",
+              "text_black": "42%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Reward Rate"
+        },
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        }
+      ]
+    },
+    {
+      "heading": "Amazon Pay ICICI Bank",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "brokertype",
+          "items": [
+            {
+              "badge": "Co-Branded",
+              "_type": "brokertype"
+            },
+            {
+              "badge": "Best For: Cashback",
+              "_type": "brokertype"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Welcome Bonus",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Travel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Fuel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Rewards",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Reward Rate",
+              "text_black": "1% to 5%",
+              "_type": "card"
+            },
+            {
+              "small": "Joining Fee",
+              "text_black": "Free",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Fee",
+              "text_black": "Free",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "span": "Rate",
+              "text_black": "42%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Reward Rate"
+        },
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        }
+      ]
+    },
+    {
+      "heading": "HDFC Bank Infinia Metal Edition",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "brokertype",
+          "items": [
+            {
+              "badge": "Premium",
+              "_type": "brokertype"
+            },
+            {
+              "badge": "Best For: Travel",
+              "_type": "brokertype"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Welcome Bonus",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Travel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Fuel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Rewards",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Reward Rate",
+              "text_black": "3.3% to 33%",
+              "_type": "card"
+            },
+            {
+              "small": "Joining Fee",
+              "text_black": "₹12,500",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Fee",
+              "text_black": "₹12,500",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "span": "Rate",
+              "text_black": "23.88%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Reward Rate"
+        },
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        }
+      ]
+    },
+    {
+      "heading": "Axis Bank Reserve",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "brokertype",
+          "items": [
+            {
+              "badge": "Premium",
+              "_type": "brokertype"
+            },
+            {
+              "badge": "Best For: Lifestyle",
+              "_type": "brokertype"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Welcome Bonus",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Travel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Fuel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Rewards",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Reward Rate",
+              "text_black": "1.5% to 3%",
+              "_type": "card"
+            },
+            {
+              "small": "Joining Fee",
+              "text_black": "₹ 50,000",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Fee",
+              "text_black": "₹ 50,000",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "span": "Rate",
+              "text_black": "42.58%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Reward Rate"
+        },
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        }
+      ]
+    },
+    {
+      "heading": "SBI SimplySAVE",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "brokertype",
+          "items": [
+            {
+              "badge": "Regular",
+              "_type": "brokertype"
+            },
+            {
+              "badge": "Best For: Shopping",
+              "_type": "brokertype"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Welcome Bonus",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Travel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Fuel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Rewards",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Reward Rate",
+              "text_black": "0.7% to 1.7%",
+              "_type": "card"
+            },
+            {
+              "small": "Joining Fee",
+              "text_black": "₹499",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Fee",
+              "text_black": "₹499",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "span": "Rate",
+              "text_black": "42%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Reward Rate"
+        },
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        }
+      ]
+    },
+    {
+      "heading": "Axis Bank Ace",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "brokertype",
+          "items": [
+            {
+              "badge": "Regular",
+              "_type": "brokertype"
+            },
+            {
+              "badge": "Best For: Cashback",
+              "_type": "brokertype"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Welcome Bonus",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Travel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Fuel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Rewards",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Reward Rate",
+              "text_black": "2% to 5%",
+              "_type": "card"
+            },
+            {
+              "small": "Joining Fee",
+              "text_black": "₹499",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Fee",
+              "text_black": "₹499",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "span": "Rate",
+              "text_black": "52.86%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Reward Rate"
+        },
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        }
+      ]
+    },
+    {
+      "heading": "American Express Platinum",
+      "level": "h4",
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "brokertype",
+          "items": [
+            {
+              "badge": "Premium",
+              "_type": "brokertype"
+            },
+            {
+              "badge": "Best For: Lifestyle",
+              "_type": "brokertype"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "d_md_flex",
+          "items": [
+            {
+              "cardicon": "Welcome Bonus",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Travel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Fuel",
+              "_type": "d_md_flex"
+            },
+            {
+              "cardicon": "Rewards",
+              "_type": "d_md_flex"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "small": "Reward Rate",
+              "text_black": "1.25% to 2.5%",
+              "_type": "card"
+            },
+            {
+              "small": "Joining Fee",
+              "text_black": "₹60,000",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Fee",
+              "text_black": "₹60,000",
+              "_type": "card"
+            },
+            {
+              "small": "Annual Percentage Rate",
+              "span": "Rate",
+              "text_black": "42%",
+              "_type": "card"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Reward Rate"
+        },
+        {
+          "type": "text",
+          "value": "Joining Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Fee"
+        },
+        {
+          "type": "text",
+          "value": "Annual Percentage Rate"
+        },
+        {
+          "type": "text",
+          "value": "We're looking for more good cards."
+        },
+        {
+          "type": "text",
+          "value": "No matching records found for the given search criteria."
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "a": "credit card issuer",
+              "a_url": "https://select.finology.in/credit-card-issuer",
+              "_type": "item"
+            },
+            {
+              "strong": "Here are some of the key features of credit cards:",
+              "_type": "item"
+            },
+            {
+              "strong": "A credit card works like a short-term loan system with several key players involved:",
+              "_type": "item"
+            },
+            {
+              "strong": "Here's how the process unfolds:",
+              "_type": "item"
+            },
+            {
+              "strong": "Pros",
+              "_type": "item"
+            },
+            {
+              "strong": "Cons",
+              "_type": "item"
+            },
+            {
+              "strong": "Before you apply:",
+              "_type": "item"
+            },
+            {
+              "strong": "To apply for a credit card, you can follow these general steps:",
+              "_type": "item"
+            },
+            {
+              "strong": "Step 1:",
+              "_type": "item"
+            },
+            {
+              "strong": "Step 2:",
+              "_type": "item"
+            },
+            {
+              "strong": "Step 3:",
+              "_type": "item"
+            },
+            {
+              "strong": "Step 4:",
+              "_type": "item"
+            },
+            {
+              "strong": "Step 5:",
+              "_type": "item"
+            },
+            {
+              "strong": "Step 6:",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What is a Credit Card?",
       "level": "h2",
-      "text": "What is a Credit Card?"
+      "content": [
+        {
+          "type": "text",
+          "value": "A credit card is a payment card issued by a bank or other financial institution that allows you to borrow money to make purchases. You can use a credit card to pay for goods and services at any merchant that accepts them. When you use a credit card, you're essentially taking out a short-term loan from the credit card issuer . You're then responsible for paying back the borrowed money, plus interest and fees, by the due date on your monthly statement."
+        },
+        {
+          "type": "text",
+          "value": "Here are some of the key features of credit cards:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "strong": "Credit limit:",
+              "_type": "item"
+            },
+            {
+              "strong": "Interest rate:",
+              "_type": "item"
+            },
+            {
+              "strong": "Grace period:",
+              "_type": "item"
+            },
+            {
+              "strong": "Rewards:",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Using a credit card can be a convenient way to make purchases, but it's important to use them responsibly. If you don't pay your credit card bill in full each month, you'll start to accrue interest charges, which can quickly add up. It's also important to keep your credit card balance below your credit limit, as this can help you maintain a good credit score."
+        }
+      ]
     },
     {
+      "heading": "How Does a Credit Card Work?",
       "level": "h2",
-      "text": "How Does a Credit Card Work?"
+      "content": [
+        {
+          "type": "text",
+          "value": "A credit card works like a short-term loan system with several key players involved:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "p": "You (the Cardholder): You initiate the process by using your card to make a purchase.",
+              "strong": "You (the Cardholder):",
+              "_type": "item"
+            },
+            {
+              "p": "Merchant: The store or business where you make the purchase.",
+              "strong": "Merchant:",
+              "_type": "item"
+            },
+            {
+              "p": "Card Issuer: The bank or financial institution that issued your credit card and set your credit limit and interest rate.",
+              "strong": "Card Issuer:",
+              "_type": "item"
+            },
+            {
+              "p": "Payment Processor: The company that handles the electronic authorisation and transfer of funds for the transaction.",
+              "strong": "Payment Processor:",
+              "_type": "item"
+            },
+            {
+              "p": "Credit Card Networks: Visa, Mastercard, Rupay, etc., facilitate communication and ensure smooth transactions between all parties. Click on the link to know the list of Credit Card Networks .",
+              "strong": "Credit Card Networks:",
+              "a": "Credit Card Networks",
+              "a_url": "https://select.finology.in/card-genie/credit-card-by-network",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "You (the Cardholder): You initiate the process by using your card to make a purchase."
+        },
+        {
+          "type": "text",
+          "value": "Merchant: The store or business where you make the purchase."
+        },
+        {
+          "type": "text",
+          "value": "Card Issuer: The bank or financial institution that issued your credit card and set your credit limit and interest rate."
+        },
+        {
+          "type": "text",
+          "value": "Payment Processor: The company that handles the electronic authorisation and transfer of funds for the transaction."
+        },
+        {
+          "type": "text",
+          "value": "Credit Card Networks: Visa, Mastercard, Rupay, etc., facilitate communication and ensure smooth transactions between all parties. Click on the link to know the list of Credit Card Networks ."
+        },
+        {
+          "type": "text",
+          "value": "Here's how the process unfolds:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "p": "Purchase: You swipe, insert, or tap your card at the merchant's terminal.",
+              "strong": "Purchase:",
+              "_type": "item"
+            },
+            {
+              "p": "Authorisation: The transaction details are securely sent to the payment processor, who then forwards them to the card network.",
+              "strong": "Authorisation:",
+              "_type": "item"
+            },
+            {
+              "p": "Verification: The network sends the information to the card issuer, verifying your identity and checking if you have enough available credit.",
+              "strong": "Verification:",
+              "_type": "item"
+            },
+            {
+              "p": "Approval: If everything checks out, the issuer sends an approval signal back to the network and merchant.",
+              "strong": "Approval:",
+              "_type": "item"
+            },
+            {
+              "p": "Payment: The payment processor transfers the funds from the issuer to the merchant minus a processing fee.",
+              "strong": "Payment:",
+              "_type": "item"
+            },
+            {
+              "p": "Billing: The issuer records the transaction and sends you a monthly statement summarising your purchases, due date, and minimum payment.",
+              "strong": "Billing:",
+              "_type": "item"
+            },
+            {
+              "p": "Repayment: You are responsible for repaying the borrowed amount, usually with the option to pay in full or make minimum payments.",
+              "strong": "Repayment:",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Purchase: You swipe, insert, or tap your card at the merchant's terminal."
+        },
+        {
+          "type": "text",
+          "value": "Authorisation: The transaction details are securely sent to the payment processor, who then forwards them to the card network."
+        },
+        {
+          "type": "text",
+          "value": "Verification: The network sends the information to the card issuer, verifying your identity and checking if you have enough available credit."
+        },
+        {
+          "type": "text",
+          "value": "Approval: If everything checks out, the issuer sends an approval signal back to the network and merchant."
+        },
+        {
+          "type": "text",
+          "value": "Payment: The payment processor transfers the funds from the issuer to the merchant minus a processing fee."
+        },
+        {
+          "type": "text",
+          "value": "Billing: The issuer records the transaction and sends you a monthly statement summarising your purchases, due date, and minimum payment."
+        },
+        {
+          "type": "text",
+          "value": "Repayment: You are responsible for repaying the borrowed amount, usually with the option to pay in full or make minimum payments."
+        }
+      ]
     },
     {
+      "heading": "Pros and Cons of Using Credit Cards",
       "level": "h3",
-      "text": "Pros and Cons of Using Credit Cards"
+      "content": [
+        {
+          "type": "text",
+          "value": "Credit cards in India offer flexibility and benefits, but they also come with financial responsibility. Understanding both sides helps you use them efficiently. Pros"
+        },
+        {
+          "type": "text",
+          "value": "Safer than cash with fraud protection and chargeback options Cons"
+        },
+        {
+          "type": "text",
+          "value": "Credit cards are powerful tools when used for planned spending and full repayment."
+        }
+      ]
     },
     {
+      "heading": "Credit Card Charges Explained",
       "level": "h3",
-      "text": "Credit Card Charges Explained"
+      "content": [
+        {
+          "type": "text",
+          "value": "Before choosing among the best credit cards in India, it’s important to understand common charges that impact the overall cost."
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "strong": "Annual Fee:",
+              "_type": "item"
+            },
+            {
+              "strong": "Interest Charges:",
+              "_type": "item"
+            },
+            {
+              "strong": "Late Payment Fee:",
+              "_type": "item"
+            },
+            {
+              "strong": "Cash Withdrawal Fee:",
+              "_type": "item"
+            },
+            {
+              "strong": "Foreign Transaction Fee:",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Always compare fees, not just rewards, when evaluating credit cards."
+        }
+      ]
     },
     {
+      "heading": "Things to know before applying for a Credit Card",
       "level": "h3",
-      "text": "Things to know before applying for a Credit Card"
+      "content": [
+        {
+          "type": "text",
+          "value": "Before you apply:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "p": "Understand your creditworthiness: Check your credit score . Having a good credit score (generally above 700) will increase your chances of approval and qualify you for better terms.",
+              "strong": "Understand your creditworthiness:",
+              "a": "Check your credit score",
+              "a_url": "https://select.finology.in/check-credit-score",
+              "_type": "item"
+            },
+            {
+              "p": "Know your needs and goals: Consider what you want to use the card for - rewards, building credit, travel, etc. This will help you choose a card that aligns with your financial goals.",
+              "strong": "Know your needs and goals:",
+              "_type": "item"
+            },
+            {
+              "p": "Research different cards: Compare interest rates, annual fees, rewards programs, and other features. Don't just focus on the welcome bonus ! You can compare your card by clicking on the link.",
+              "strong": "Research different cards:",
+              "a": "compare your card",
+              "a_url": "https://select.finology.in/compare-credit-card",
+              "_type": "item"
+            },
+            {
+              "p": "Be aware of fees: Understand annual fees, balance transfer fees, foreign transaction fees, and other potential charges.",
+              "strong": "Be aware of fees:",
+              "_type": "item"
+            },
+            {
+              "p": "Do the math: Can you afford the monthly payments and potential interest charges? Don't spend more than you can comfortably pay back.",
+              "strong": "Do the math:",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Understand your creditworthiness: Check your credit score . Having a good credit score (generally above 700) will increase your chances of approval and qualify you for better terms."
+        },
+        {
+          "type": "text",
+          "value": "Know your needs and goals: Consider what you want to use the card for - rewards, building credit, travel, etc. This will help you choose a card that aligns with your financial goals."
+        },
+        {
+          "type": "text",
+          "value": "Research different cards: Compare interest rates, annual fees, rewards programs, and other features. Don't just focus on the welcome bonus ! You can compare your card by clicking on the link."
+        },
+        {
+          "type": "text",
+          "value": "Be aware of fees: Understand annual fees, balance transfer fees, foreign transaction fees, and other potential charges."
+        },
+        {
+          "type": "text",
+          "value": "Do the math: Can you afford the monthly payments and potential interest charges? Don't spend more than you can comfortably pay back."
+        }
+      ]
     },
     {
+      "heading": "Eligibility Criteria for Credit Cards in India",
       "level": "h3",
-      "text": "Eligibility Criteria for Credit Cards in India"
+      "content": [
+        {
+          "type": "text",
+          "value": "Eligibility for credit cards in India varies by issuer, but most banks follow common benchmarks."
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "strong": "Age:",
+              "_type": "item"
+            },
+            {
+              "strong": "Income:",
+              "_type": "item"
+            },
+            {
+              "strong": "Credit Score:",
+              "_type": "item"
+            },
+            {
+              "strong": "Employment:",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Higher income and a clean credit history unlock better credit cards and limits."
+        }
+      ]
     },
     {
+      "heading": "Documents Required to Apply for a Credit Card",
       "level": "h3",
-      "text": "Documents Required to Apply for a Credit Card"
+      "content": [
+        {
+          "type": "text",
+          "value": "Most credit card applications require basic KYC and income proof."
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "strong": "Identity Proof:",
+              "_type": "item"
+            },
+            {
+              "strong": "Address Proof:",
+              "_type": "item"
+            },
+            {
+              "strong": "Income Proof:",
+              "_type": "item"
+            },
+            {
+              "strong": "Photograph:",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Complete documentation speeds up approval and reduces rejection risk."
+        }
+      ]
     },
     {
+      "heading": "Types of Credit Cards in India",
       "level": "h3",
-      "text": "Types of Credit Cards in India"
+      "content": [
+        {
+          "type": "text",
+          "value": "In India, there are various types of credit cards available to cater to different needs and preferences. Some of the popular types include:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "p": "Rewards Credit Cards: These cards offer rewards points on every purchase made, which can be redeemed for various benefits such as cashback, discounts, or gifts. Click on the link to know the list of Reward Credit Cards .",
+              "strong": "Rewards Credit Cards:",
+              "a": "Reward Credit Cards",
+              "a_url": "https://select.finology.in/card-genie/credit-card-by-privilege/reward-points",
+              "_type": "item"
+            },
+            {
+              "p": "Travel Credit Cards: These cards are designed for frequent travellers and offer benefits such as air miles, airport lounge access, travel insurance, and hotel discounts. Click on the link to know the list of Travel Credit Cards .",
+              "strong": "Travel Credit Cards:",
+              "a": "Travel Credit Cards",
+              "a_url": "https://select.finology.in/card-genie/credit-card-by-privilege/travel-benefit",
+              "_type": "item"
+            },
+            {
+              "p": "Cashback Credit Cards: These cards provide a percentage of cashback on purchases made, either as a statement credit or cash deposited into the cardholder's account. Click on the link to know the list of Cashback Credit Cards .",
+              "strong": "Cashback Credit Cards:",
+              "a": "Cashback Credit Cards",
+              "a_url": "https://select.finology.in/card-genie/credit-card-by-privilege/cashback-benefit",
+              "_type": "item"
+            },
+            {
+              "p": "Fuel Credit Cards: These cards provide fuel surcharge waivers, rewards, and discounts on fuel purchases at selected petrol stations. Click on the link to know the list of Fuel Credit Cards .",
+              "strong": "Fuel Credit Cards:",
+              "a": "Fuel Credit Cards",
+              "a_url": "https://select.finology.in/card-genie/credit-card-by-privilege/fuel-surcharge",
+              "_type": "item"
+            },
+            {
+              "p": "Lifestyle Credit Cards: These cards are tailored for individuals who enjoy dining, shopping, and entertainment. They offer discounts, privileges, and rewards to partner merchants.",
+              "strong": "Lifestyle Credit Cards:",
+              "_type": "item"
+            },
+            {
+              "p": "Business Credit Cards: These cards are designed for business owners and provide benefits such as business expense tracking, higher credit limits, and special offers related to business expenses. Click on the link to know the list of Business Credit Cards.",
+              "strong": "Business Credit Cards:",
+              "_type": "item"
+            },
+            {
+              "p": "Student Credit Cards: These cards are specially designed for students and offer benefits such as discounts on educational expenses, cashback, and rewards. Click on the link to know the list of Student Credit Cards.",
+              "strong": "Student Credit Cards:",
+              "_type": "item"
+            },
+            {
+              "p": "Secured Credit Cards: These cards require a security deposit and are suitable for individuals with a limited credit history or low credit score. They help build or rebuild credit. Click on the link to know the list of Secured Credit Cards.",
+              "strong": "Secured Credit Cards:",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Rewards Credit Cards: These cards offer rewards points on every purchase made, which can be redeemed for various benefits such as cashback, discounts, or gifts. Click on the link to know the list of Reward Credit Cards ."
+        },
+        {
+          "type": "text",
+          "value": "Travel Credit Cards: These cards are designed for frequent travellers and offer benefits such as air miles, airport lounge access, travel insurance, and hotel discounts. Click on the link to know the list of Travel Credit Cards ."
+        },
+        {
+          "type": "text",
+          "value": "Cashback Credit Cards: These cards provide a percentage of cashback on purchases made, either as a statement credit or cash deposited into the cardholder's account. Click on the link to know the list of Cashback Credit Cards ."
+        },
+        {
+          "type": "text",
+          "value": "Fuel Credit Cards: These cards provide fuel surcharge waivers, rewards, and discounts on fuel purchases at selected petrol stations. Click on the link to know the list of Fuel Credit Cards ."
+        },
+        {
+          "type": "text",
+          "value": "Lifestyle Credit Cards: These cards are tailored for individuals who enjoy dining, shopping, and entertainment. They offer discounts, privileges, and rewards to partner merchants."
+        },
+        {
+          "type": "text",
+          "value": "Business Credit Cards: These cards are designed for business owners and provide benefits such as business expense tracking, higher credit limits, and special offers related to business expenses. Click on the link to know the list of Business Credit Cards."
+        },
+        {
+          "type": "text",
+          "value": "Student Credit Cards: These cards are specially designed for students and offer benefits such as discounts on educational expenses, cashback, and rewards. Click on the link to know the list of Student Credit Cards."
+        },
+        {
+          "type": "text",
+          "value": "Secured Credit Cards: These cards require a security deposit and are suitable for individuals with a limited credit history or low credit score. They help build or rebuild credit. Click on the link to know the list of Secured Credit Cards."
+        },
+        {
+          "type": "text",
+          "value": "It's important to compare the features, benefits, fees, and interest rates of different credit cards before choosing the one that best suits your needs and financial situation. Additionally, eligibility criteria, such as income requirements, may vary for different types of credit cards."
+        }
+      ]
     },
     {
+      "heading": "How to Choose the Right Credit Card",
       "level": "h3",
-      "text": "How to Choose the Right Credit Card"
+      "content": [
+        {
+          "type": "text",
+          "value": "To choose the best credit card, the table below helps you match your spending needs with the right card features."
+        },
+        {
+          "type": "text",
+          "value": "The best credit card is the one that matches your spending pattern, not the highest reward rate."
+        }
+      ]
     },
     {
+      "heading": "How to Apply for a Credit Card?",
       "level": "h3",
-      "text": "How to Apply for a Credit Card?"
+      "content": [
+        {
+          "type": "text",
+          "value": "To apply for a credit card, you can follow these general steps:"
+        },
+        {
+          "type": "text",
+          "value": "Step 1: Credit card issuers typically evaluate your creditworthiness when reviewing your application. It's important to review your credit reports for any errors and understand your credit score."
+        },
+        {
+          "type": "text",
+          "value": "Step 2: Research and compare credit card options to find one that suits your needs and financial situation. Consider factors such as rewards, interest rates, fees, and benefits offered by different credit cards."
+        },
+        {
+          "type": "text",
+          "value": "Step 3: Gather the necessary documents. When applying for a credit card, you may need to provide identification proof, address proof, income proof, and other supporting documents. Requirements vary among different credit card issuers."
+        },
+        {
+          "type": "text",
+          "value": "Step 4: Fill out the application form. You can apply for a credit card online through the issuer's website or in person at a branch. Provide accurate information and ensure you meet the eligibility criteria."
+        },
+        {
+          "type": "text",
+          "value": "Step 5: Submit the application and wait for approval. The credit card issuer will evaluate your application, which may involve checking your credit history and income. They will then determine whether to approve or decline your application."
+        },
+        {
+          "type": "text",
+          "value": "If approved, you will receive your new card by mail within a specified time frame. Activate the card as per the issuer's instructions."
+        },
+        {
+          "type": "text",
+          "value": "Step 6: Start using your credit card responsibly. Make timely payments, stay within your credit limit, and manage your finances wisely to maintain a good credit score."
+        },
+        {
+          "type": "text",
+          "value": "It's important to note that the application process and requirements may vary among credit card issuers."
+        }
+      ]
     },
     {
-      "level": "h4",
-      "text": "SBI Cashback"
-    },
-    {
-      "level": "h4",
-      "text": "Tata Neu Infinity HDFC Bank"
-    },
-    {
-      "level": "h4",
-      "text": "American Express SmartEarn"
-    },
-    {
-      "level": "h4",
-      "text": "HDFC Diners Club Metal Edition"
-    },
-    {
-      "level": "h4",
-      "text": "Axis Bank MyZone"
-    },
-    {
-      "level": "h4",
-      "text": "Club Vistara IDFC FIRST Bank"
-    },
-    {
-      "level": "h4",
-      "text": "IDFC FIRST Bank Select"
-    },
-    {
-      "level": "h4",
-      "text": "SBI SimplyCLICK"
-    },
-    {
-      "level": "h4",
-      "text": "IDFC FIRST Bank Wow"
-    },
-    {
-      "level": "h4",
-      "text": "Amazon Pay ICICI Bank"
-    },
-    {
-      "level": "h4",
-      "text": "HDFC Bank Infinia Metal Edition"
-    },
-    {
-      "level": "h4",
-      "text": "Axis Bank Reserve"
-    },
-    {
-      "level": "h4",
-      "text": "SBI SimplySAVE"
-    },
-    {
-      "level": "h4",
-      "text": "Axis Bank Ace"
-    },
-    {
-      "level": "h4",
-      "text": "American Express Platinum"
-    },
-    {
+      "heading": "Frequently Asked Questions",
       "level": "h5",
-      "text": "Frequently Asked Questions"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "card",
+          "items": [
+            {
+              "card_header": "1.  What is a credit card?",
+              "mb_0": "1.  What is a credit card?",
+              "btn": "1.  What is a credit card?",
+              "faq_header": "1.  What is a credit card?",
+              "m_fs1": "1.  What is a credit card?",
+              "collapse": "A credit card is a plastic card issued by a financial institution that allows you to borrow money to make purchases or pay bills, which you must pay back with interest and fees.",
+              "card_body": "A credit card is a plastic card issued by a financial institution that allows you to borrow money to make purchases or pay bills, which you must pay back with interest and fees.",
+              "faq_body": "A credit card is a plastic card issued by a financial institution that allows you to borrow money to make purchases or pay bills, which you must pay back with interest and fees.",
+              "p": "A credit card is a plastic card issued by a financial institution that allows you to borrow money to make purchases or pay bills, which you must pay back with interest and fees.",
+              "_type": "card"
+            },
+            {
+              "card_header": "2.  What is the use of credit cards?",
+              "mb_0": "2.  What is the use of credit cards?",
+              "btn": "2.  What is the use of credit cards?",
+              "faq_header": "2.  What is the use of credit cards?",
+              "m_fs1": "2.  What is the use of credit cards?",
+              "collapse": "With a credit card, you can make purchases and pay for them later. In that sense, it is similar to a short-term loan. When you use a credit card to make a purchase, you are essentially using the credit card company's money.",
+              "card_body": "With a credit card, you can make purchases and pay for them later. In that sense, it is similar to a short-term loan. When you use a credit card to make a purchase, you are essentially using the credit card company's money.",
+              "faq_body": "With a credit card, you can make purchases and pay for them later. In that sense, it is similar to a short-term loan. When you use a credit card to make a purchase, you are essentially using the credit card company's money.",
+              "p": "With a credit card, you can make purchases and pay for them later. In that sense, it is similar to a short-term loan. When you use a credit card to make a purchase, you are essentially using the credit card company's money.",
+              "_type": "card"
+            },
+            {
+              "card_header": "3.  What are the 3 disadvantages of credit cards?",
+              "mb_0": "3.  What are the 3 disadvantages of credit cards?",
+              "btn": "3.  What are the 3 disadvantages of credit cards?",
+              "faq_header": "3.  What are the 3 disadvantages of credit cards?",
+              "m_fs1": "3.  What are the 3 disadvantages of credit cards?",
+              "collapse": "Credit cards have a few drawbacks, such as high interest rates, cardholder overspending, fraud risk, etc. A credit card may also come with additional costs, such as annual fees, fees for foreign transactions, fees for cash withdrawals, etc.",
+              "card_body": "Credit cards have a few drawbacks, such as high interest rates, cardholder overspending, fraud risk, etc. A credit card may also come with additional costs, such as annual fees, fees for foreign transactions, fees for cash withdrawals, etc.",
+              "faq_body": "Credit cards have a few drawbacks, such as high interest rates, cardholder overspending, fraud risk, etc. A credit card may also come with additional costs, such as annual fees, fees for foreign transactions, fees for cash withdrawals, etc.",
+              "p": "Credit cards have a few drawbacks, such as high interest rates, cardholder overspending, fraud risk, etc. A credit card may also come with additional costs, such as annual fees, fees for foreign transactions, fees for cash withdrawals, etc.",
+              "_type": "card"
+            },
+            {
+              "card_header": "4.  What is credit card limit?",
+              "mb_0": "4.  What is credit card limit?",
+              "btn": "4.  What is credit card limit?",
+              "faq_header": "4.  What is credit card limit?",
+              "m_fs1": "4.  What is credit card limit?",
+              "collapse": "A credit limit is a predetermined purchase limit set by your bank or credit card company on a specific credit card. The credit limit is the total amount you can spend on your credit card. Your credit limit is primarily determined by your income. Your credit score, the card you choose, and the card provider's other internal criteria can all have an impact.",
+              "card_body": "A credit limit is a predetermined purchase limit set by your bank or credit card company on a specific credit card. The credit limit is the total amount you can spend on your credit card. Your credit limit is primarily determined by your income. Your credit score, the card you choose, and the card provider's other internal criteria can all have an impact.",
+              "faq_body": "A credit limit is a predetermined purchase limit set by your bank or credit card company on a specific credit card. The credit limit is the total amount you can spend on your credit card. Your credit limit is primarily determined by your income. Your credit score, the card you choose, and the card provider's other internal criteria can all have an impact.",
+              "p": "A credit limit is a predetermined purchase limit set by your bank or credit card company on a specific credit card. The credit limit is the total amount you can spend on your credit card. Your credit limit is primarily determined by your income. Your credit score, the card you choose, and the card provider's other internal criteria can all have an impact.",
+              "_type": "card"
+            },
+            {
+              "card_header": "5.  What is the minimum payment on a credit card?",
+              "mb_0": "5.  What is the minimum payment on a credit card?",
+              "btn": "5.  What is the minimum payment on a credit card?",
+              "faq_header": "5.  What is the minimum payment on a credit card?",
+              "m_fs1": "5.  What is the minimum payment on a credit card?",
+              "collapse": "The minimum payment is the smallest amount of money you must pay each month to maintain the status of your account. The statement balance is your total account balance for that billing cycle. The current balance is your most recent bill plus any charges.",
+              "card_body": "The minimum payment is the smallest amount of money you must pay each month to maintain the status of your account. The statement balance is your total account balance for that billing cycle. The current balance is your most recent bill plus any charges.",
+              "faq_body": "The minimum payment is the smallest amount of money you must pay each month to maintain the status of your account. The statement balance is your total account balance for that billing cycle. The current balance is your most recent bill plus any charges.",
+              "p": "The minimum payment is the smallest amount of money you must pay each month to maintain the status of your account. The statement balance is your total account balance for that billing cycle. The current balance is your most recent bill plus any charges.",
+              "_type": "card"
+            },
+            {
+              "card_header": "6.  Which credit card is the best for online shopping in India?",
+              "mb_0": "6.  Which credit card is the best for online shopping in India?",
+              "btn": "6.  Which credit card is the best for online shopping in India?",
+              "faq_header": "6.  Which credit card is the best for online shopping in India?",
+              "m_fs1": "6.  Which credit card is the best for online shopping in India?",
+              "collapse": "Several credit cards provide excellent benefits based on various criteria for online shopping. The HDFC Bank Regalia Credit Card, ICICI Bank Amazon Pay Credit Card, and Axis Bank Flipkart Credit Card are among the best options. It's critical to compare each card's features and benefits to determine which one best meets your needs.",
+              "card_body": "Several credit cards provide excellent benefits based on various criteria for online shopping. The HDFC Bank Regalia Credit Card, ICICI Bank Amazon Pay Credit Card, and Axis Bank Flipkart Credit Card are among the best options. It's critical to compare each card's features and benefits to determine which one best meets your needs.",
+              "faq_body": "Several credit cards provide excellent benefits based on various criteria for online shopping. The HDFC Bank Regalia Credit Card, ICICI Bank Amazon Pay Credit Card, and Axis Bank Flipkart Credit Card are among the best options. It's critical to compare each card's features and benefits to determine which one best meets your needs.",
+              "p": "Several credit cards provide excellent benefits based on various criteria for online shopping. The HDFC Bank Regalia Credit Card, ICICI Bank Amazon Pay Credit Card, and Axis Bank Flipkart Credit Card are among the best options. It's critical to compare each card's features and benefits to determine which one best meets your needs.",
+              "_type": "card"
+            },
+            {
+              "card_header": "7.  How does credit card work for EMI?",
+              "mb_0": "7.  How does credit card work for EMI?",
+              "btn": "7.  How does credit card work for EMI?",
+              "faq_header": "7.  How does credit card work for EMI?",
+              "m_fs1": "7.  How does credit card work for EMI?",
+              "collapse": "Credit cards not only provide credit to their users but also allow them to make payments in instalments at their leisure. Credit cards come to the rescue of their users when it comes to making large payments or making payments in an emergency. The EMI is calculated using a variety of factors, including the interest rate charged by the bank, the time period chosen for repayment, the down payment amount, and so on. The user is charged the monthly EMI as part of the monthly credit card bill statement.",
+              "card_body": "Credit cards not only provide credit to their users but also allow them to make payments in instalments at their leisure. Credit cards come to the rescue of their users when it comes to making large payments or making payments in an emergency. The EMI is calculated using a variety of factors, including the interest rate charged by the bank, the time period chosen for repayment, the down payment amount, and so on. The user is charged the monthly EMI as part of the monthly credit card bill statement.",
+              "faq_body": "Credit cards not only provide credit to their users but also allow them to make payments in instalments at their leisure. Credit cards come to the rescue of their users when it comes to making large payments or making payments in an emergency. The EMI is calculated using a variety of factors, including the interest rate charged by the bank, the time period chosen for repayment, the down payment amount, and so on. The user is charged the monthly EMI as part of the monthly credit card bill statement.",
+              "p": "Credit cards not only provide credit to their users but also allow them to make payments in instalments at their leisure. Credit cards come to the rescue of their users when it comes to making large payments or making payments in an emergency. The EMI is calculated using a variety of factors, including the interest rate charged by the bank, the time period chosen for repayment, the down payment amount, and so on. The user is charged the monthly EMI as part of the monthly credit card bill statement.",
+              "_type": "card"
+            },
+            {
+              "card_header": "8.  Is a credit card limit monthly?",
+              "mb_0": "8.  Is a credit card limit monthly?",
+              "btn": "8.  Is a credit card limit monthly?",
+              "faq_header": "8.  Is a credit card limit monthly?",
+              "m_fs1": "8.  Is a credit card limit monthly?",
+              "collapse": "The lender assigns a credit limit to a credit card, which is a type of revolving credit account. This is the maximum amount you can spend on your credit card, but keep in mind that you must still make the required monthly payment. It is critical to stay within this limit to avoid exceeding your credit capacity and falling into debt. Furthermore, paying more than the minimum required amount can help you pay off your balance faster and avoid high-interest rates.",
+              "card_body": "The lender assigns a credit limit to a credit card, which is a type of revolving credit account. This is the maximum amount you can spend on your credit card, but keep in mind that you must still make the required monthly payment. It is critical to stay within this limit to avoid exceeding your credit capacity and falling into debt. Furthermore, paying more than the minimum required amount can help you pay off your balance faster and avoid high-interest rates.",
+              "faq_body": "The lender assigns a credit limit to a credit card, which is a type of revolving credit account. This is the maximum amount you can spend on your credit card, but keep in mind that you must still make the required monthly payment. It is critical to stay within this limit to avoid exceeding your credit capacity and falling into debt. Furthermore, paying more than the minimum required amount can help you pay off your balance faster and avoid high-interest rates.",
+              "p": "The lender assigns a credit limit to a credit card, which is a type of revolving credit account. This is the maximum amount you can spend on your credit card, but keep in mind that you must still make the required monthly payment. It is critical to stay within this limit to avoid exceeding your credit capacity and falling into debt. Furthermore, paying more than the minimum required amount can help you pay off your balance faster and avoid high-interest rates.",
+              "_type": "card"
+            },
+            {
+              "card_header": "9.  Can i transfer money from credit card to bank account?",
+              "mb_0": "9.  Can i transfer money from credit card to bank account?",
+              "btn": "9.  Can i transfer money from credit card to bank account?",
+              "faq_header": "9.  Can i transfer money from credit card to bank account?",
+              "m_fs1": "9.  Can i transfer money from credit card to bank account?",
+              "collapse": "You can transfer money directly from your credit card to your bank account using a variety of methods. You can call, use a variety of net banking options, money transfer apps, or even an e-wallet linked to your bank account. Some of these methods may charge transaction fees or limit the amount you can transfer at any given time. Before deciding which option to use, reviewing the terms and fees for each one is critical.",
+              "card_body": "You can transfer money directly from your credit card to your bank account using a variety of methods. You can call, use a variety of net banking options, money transfer apps, or even an e-wallet linked to your bank account. Some of these methods may charge transaction fees or limit the amount you can transfer at any given time. Before deciding which option to use, reviewing the terms and fees for each one is critical.",
+              "faq_body": "You can transfer money directly from your credit card to your bank account using a variety of methods. You can call, use a variety of net banking options, money transfer apps, or even an e-wallet linked to your bank account. Some of these methods may charge transaction fees or limit the amount you can transfer at any given time. Before deciding which option to use, reviewing the terms and fees for each one is critical.",
+              "p": "You can transfer money directly from your credit card to your bank account using a variety of methods. You can call, use a variety of net banking options, money transfer apps, or even an e-wallet linked to your bank account. Some of these methods may charge transaction fees or limit the amount you can transfer at any given time. Before deciding which option to use, reviewing the terms and fees for each one is critical.",
+              "_type": "card"
+            },
+            {
+              "card_header": "10.  Which credit card in India has rewards program?",
+              "mb_0": "10.  Which credit card in India has rewards program?",
+              "btn": "10.  Which credit card in India has rewards program?",
+              "faq_header": "10.  Which credit card in India has rewards program?",
+              "m_fs1": "10.  Which credit card in India has rewards program?",
+              "collapse": "Most credit cards in India come with a reward programme that allows you to earn reward points for your transactions, which can then be redeemed for a variety of benefits and rewards. In India, some of the most popular credit cards with reward programmes are the HDFC Bank Regalia Credit Card and the SBI Card Elite Many credit cards are available, including the ICICI Bank Coral Credit Card, the Axis Bank Vistara Signature Credit Card, and the Citi PremierMiles Credit Card. It's important to note that the rewards programmes and benefits offered by each credit card may differ, so compare the features and benefits of each card before deciding on the one that best meets your needs.",
+              "card_body": "Most credit cards in India come with a reward programme that allows you to earn reward points for your transactions, which can then be redeemed for a variety of benefits and rewards. In India, some of the most popular credit cards with reward programmes are the HDFC Bank Regalia Credit Card and the SBI Card Elite Many credit cards are available, including the ICICI Bank Coral Credit Card, the Axis Bank Vistara Signature Credit Card, and the Citi PremierMiles Credit Card. It's important to note that the rewards programmes and benefits offered by each credit card may differ, so compare the features and benefits of each card before deciding on the one that best meets your needs.",
+              "faq_body": "Most credit cards in India come with a reward programme that allows you to earn reward points for your transactions, which can then be redeemed for a variety of benefits and rewards. In India, some of the most popular credit cards with reward programmes are the HDFC Bank Regalia Credit Card and the SBI Card Elite Many credit cards are available, including the ICICI Bank Coral Credit Card, the Axis Bank Vistara Signature Credit Card, and the Citi PremierMiles Credit Card. It's important to note that the rewards programmes and benefits offered by each credit card may differ, so compare the features and benefits of each card before deciding on the one that best meets your needs.",
+              "p": "Most credit cards in India come with a reward programme that allows you to earn reward points for your transactions, which can then be redeemed for a variety of benefits and rewards. In India, some of the most popular credit cards with reward programmes are the HDFC Bank Regalia Credit Card and the SBI Card Elite Many credit cards are available, including the ICICI Bank Coral Credit Card, the Axis Bank Vistara Signature Credit Card, and the Citi PremierMiles Credit Card. It's important to note that the rewards programmes and benefits offered by each credit card may differ, so compare the features and benefits of each card before deciding on the one that best meets your needs.",
+              "_type": "card"
+            },
+            {
+              "card_header": "11.  Which credit card in India offers the best travel benefits?",
+              "mb_0": "11.  Which credit card in India offers the best travel benefits?",
+              "btn": "11.  Which credit card in India offers the best travel benefits?",
+              "faq_header": "11.  Which credit card in India offers the best travel benefits?",
+              "m_fs1": "11.  Which credit card in India offers the best travel benefits?",
+              "collapse": "The majority of credit cards in India offer excellent travel benefits. Travel credit cards offer a variety of benefits that cardholders can take advantage of while on vacation. Travel credit cards cater to frequent travellers' needs with various features and benefits ranging from welcome gifts to complimentary airport lounge access and fee waivers. AXIS Bank Miles & More, InterMiles, HDFC Bank Diners Club Credit Card, Axis Bank World Credit Card, Air India Titanium Smart Traveller Credit Card, HDFC Regalia Credit Card, SBI Signature Card, and many more are available. Still, it is recommended that you read the terms and conditions before applying.",
+              "card_body": "The majority of credit cards in India offer excellent travel benefits. Travel credit cards offer a variety of benefits that cardholders can take advantage of while on vacation. Travel credit cards cater to frequent travellers' needs with various features and benefits ranging from welcome gifts to complimentary airport lounge access and fee waivers. AXIS Bank Miles & More, InterMiles, HDFC Bank Diners Club Credit Card, Axis Bank World Credit Card, Air India Titanium Smart Traveller Credit Card, HDFC Regalia Credit Card, SBI Signature Card, and many more are available. Still, it is recommended that you read the terms and conditions before applying.",
+              "faq_body": "The majority of credit cards in India offer excellent travel benefits. Travel credit cards offer a variety of benefits that cardholders can take advantage of while on vacation. Travel credit cards cater to frequent travellers' needs with various features and benefits ranging from welcome gifts to complimentary airport lounge access and fee waivers. AXIS Bank Miles & More, InterMiles, HDFC Bank Diners Club Credit Card, Axis Bank World Credit Card, Air India Titanium Smart Traveller Credit Card, HDFC Regalia Credit Card, SBI Signature Card, and many more are available. Still, it is recommended that you read the terms and conditions before applying.",
+              "p": "The majority of credit cards in India offer excellent travel benefits. Travel credit cards offer a variety of benefits that cardholders can take advantage of while on vacation. Travel credit cards cater to frequent travellers' needs with various features and benefits ranging from welcome gifts to complimentary airport lounge access and fee waivers. AXIS Bank Miles & More, InterMiles, HDFC Bank Diners Club Credit Card, Axis Bank World Credit Card, Air India Titanium Smart Traveller Credit Card, HDFC Regalia Credit Card, SBI Signature Card, and many more are available. Still, it is recommended that you read the terms and conditions before applying.",
+              "_type": "card"
+            },
+            {
+              "card_header": "12.  Which is the best credit card for entertainment benefits?",
+              "mb_0": "12.  Which is the best credit card for entertainment benefits?",
+              "btn": "12.  Which is the best credit card for entertainment benefits?",
+              "faq_header": "12.  Which is the best credit card for entertainment benefits?",
+              "m_fs1": "12.  Which is the best credit card for entertainment benefits?",
+              "collapse": "In India, there are several credit cards that offer excellent entertainment benefits, including The Axis Bank Credit Card from My Zone. The Axis Bank My Zone Credit Card is ideal for those who frequently go to the movies or shop. The SBI ELITE Card. PRIME SBI Card. Credit Card Kotak PVR Gold. Credit Card from Axis Bank. It should be noted that the benefits and rewards offered by each credit card may differ, so comparing the features is essential.",
+              "card_body": "In India, there are several credit cards that offer excellent entertainment benefits, including The Axis Bank Credit Card from My Zone. The Axis Bank My Zone Credit Card is ideal for those who frequently go to the movies or shop. The SBI ELITE Card. PRIME SBI Card. Credit Card Kotak PVR Gold. Credit Card from Axis Bank. It should be noted that the benefits and rewards offered by each credit card may differ, so comparing the features is essential.",
+              "faq_body": "In India, there are several credit cards that offer excellent entertainment benefits, including The Axis Bank Credit Card from My Zone. The Axis Bank My Zone Credit Card is ideal for those who frequently go to the movies or shop. The SBI ELITE Card. PRIME SBI Card. Credit Card Kotak PVR Gold. Credit Card from Axis Bank. It should be noted that the benefits and rewards offered by each credit card may differ, so comparing the features is essential.",
+              "p": "In India, there are several credit cards that offer excellent entertainment benefits, including The Axis Bank Credit Card from My Zone. The Axis Bank My Zone Credit Card is ideal for those who frequently go to the movies or shop. The SBI ELITE Card. PRIME SBI Card. Credit Card Kotak PVR Gold. Credit Card from Axis Bank. It should be noted that the benefits and rewards offered by each credit card may differ, so comparing the features is essential.",
+              "_type": "card"
+            },
+            {
+              "card_header": "13.  What are the best credit cards for a wide range of dining benefits?",
+              "mb_0": "13.  What are the best credit cards for a wide range of dining benefits?",
+              "btn": "13.  What are the best credit cards for a wide range of dining benefits?",
+              "faq_header": "13.  What are the best credit cards for a wide range of dining benefits?",
+              "m_fs1": "13.  What are the best credit cards for a wide range of dining benefits?",
+              "collapse": "Credit cards in India include the HDFC Bank Regalia Credit Card, JetPrivilege, HDFC Bank Diners Club Credit Card, HDFC Bank Platinum Times Credit Card, HDFC Bank Titanium Times Credit Card, Snapdeal, and the HDFC Bank Credit Card. It should be noted that the benefits and rewards offered by each credit card may differ, so it is critical to compare the features.",
+              "card_body": "Credit cards in India include the HDFC Bank Regalia Credit Card, JetPrivilege, HDFC Bank Diners Club Credit Card, HDFC Bank Platinum Times Credit Card, HDFC Bank Titanium Times Credit Card, Snapdeal, and the HDFC Bank Credit Card. It should be noted that the benefits and rewards offered by each credit card may differ, so it is critical to compare the features.",
+              "faq_body": "Credit cards in India include the HDFC Bank Regalia Credit Card, JetPrivilege, HDFC Bank Diners Club Credit Card, HDFC Bank Platinum Times Credit Card, HDFC Bank Titanium Times Credit Card, Snapdeal, and the HDFC Bank Credit Card. It should be noted that the benefits and rewards offered by each credit card may differ, so it is critical to compare the features.",
+              "p": "Credit cards in India include the HDFC Bank Regalia Credit Card, JetPrivilege, HDFC Bank Diners Club Credit Card, HDFC Bank Platinum Times Credit Card, HDFC Bank Titanium Times Credit Card, Snapdeal, and the HDFC Bank Credit Card. It should be noted that the benefits and rewards offered by each credit card may differ, so it is critical to compare the features.",
+              "_type": "card"
+            },
+            {
+              "card_header": "14.  Is credit score important when applying for a credit card?",
+              "mb_0": "14.  Is credit score important when applying for a credit card?",
+              "btn": "14.  Is credit score important when applying for a credit card?",
+              "faq_header": "14.  Is credit score important when applying for a credit card?",
+              "m_fs1": "14.  Is credit score important when applying for a credit card?",
+              "collapse": "The CIBIL score is one of the eligibility requirements for getting your credit card approved. It is thus preferable to maintain a minimum CIBIL score of 750 in order to receive better credit card offers and faster approval.",
+              "card_body": "The CIBIL score is one of the eligibility requirements for getting your credit card approved. It is thus preferable to maintain a minimum CIBIL score of 750 in order to receive better credit card offers and faster approval.",
+              "faq_body": "The CIBIL score is one of the eligibility requirements for getting your credit card approved. It is thus preferable to maintain a minimum CIBIL score of 750 in order to receive better credit card offers and faster approval.",
+              "p": "The CIBIL score is one of the eligibility requirements for getting your credit card approved. It is thus preferable to maintain a minimum CIBIL score of 750 in order to receive better credit card offers and faster approval.",
+              "_type": "card"
+            },
+            {
+              "card_header": "15.  How many credit cards should I have?",
+              "mb_0": "15.  How many credit cards should I have?",
+              "btn": "15.  How many credit cards should I have?",
+              "faq_header": "15.  How many credit cards should I have?",
+              "m_fs1": "15.  How many credit cards should I have?",
+              "collapse": "If your goal is to obtain or maintain a good credit score, two to three credit card accounts, in addition to other types of credit, are generally recommended. This combination could be advantageous to your credit mix. On your credit report, lenders and creditors prefer a diverse range of credit types. This means that having a mix of installment and revolving accounts can help you build credit. Keep in mind, however, that opening too many accounts at once may be viewed negatively by lenders.",
+              "card_body": "If your goal is to obtain or maintain a good credit score, two to three credit card accounts, in addition to other types of credit, are generally recommended. This combination could be advantageous to your credit mix. On your credit report, lenders and creditors prefer a diverse range of credit types. This means that having a mix of installment and revolving accounts can help you build credit. Keep in mind, however, that opening too many accounts at once may be viewed negatively by lenders.",
+              "faq_body": "If your goal is to obtain or maintain a good credit score, two to three credit card accounts, in addition to other types of credit, are generally recommended. This combination could be advantageous to your credit mix. On your credit report, lenders and creditors prefer a diverse range of credit types. This means that having a mix of installment and revolving accounts can help you build credit. Keep in mind, however, that opening too many accounts at once may be viewed negatively by lenders.",
+              "p": "If your goal is to obtain or maintain a good credit score, two to three credit card accounts, in addition to other types of credit, are generally recommended. This combination could be advantageous to your credit mix. On your credit report, lenders and creditors prefer a diverse range of credit types. This means that having a mix of installment and revolving accounts can help you build credit. Keep in mind, however, that opening too many accounts at once may be viewed negatively by lenders.",
+              "_type": "card"
+            },
+            {
+              "card_header": "16.  How do multiple credit cards affect your credit score?",
+              "mb_0": "16.  How do multiple credit cards affect your credit score?",
+              "btn": "16.  How do multiple credit cards affect your credit score?",
+              "faq_header": "16.  How do multiple credit cards affect your credit score?",
+              "m_fs1": "16.  How do multiple credit cards affect your credit score?",
+              "collapse": "Your financial behaviour, or how prudently you use your credit cards, will significantly impact how having multiple credit cards affects your credit report and credit score. No matter how many credit cards you have, you must always pay your bills on time and keep your credit card balances low.",
+              "card_body": "Your financial behaviour, or how prudently you use your credit cards, will significantly impact how having multiple credit cards affects your credit report and credit score. No matter how many credit cards you have, you must always pay your bills on time and keep your credit card balances low.",
+              "faq_body": "Your financial behaviour, or how prudently you use your credit cards, will significantly impact how having multiple credit cards affects your credit report and credit score. No matter how many credit cards you have, you must always pay your bills on time and keep your credit card balances low.",
+              "p": "Your financial behaviour, or how prudently you use your credit cards, will significantly impact how having multiple credit cards affects your credit report and credit score. No matter how many credit cards you have, you must always pay your bills on time and keep your credit card balances low.",
+              "_type": "card"
+            },
+            {
+              "card_header": "17.  What should I do if I lose my credit card?",
+              "mb_0": "17.  What should I do if I lose my credit card?",
+              "btn": "17.  What should I do if I lose my credit card?",
+              "faq_header": "17.  What should I do if I lose my credit card?",
+              "m_fs1": "17.  What should I do if I lose my credit card?",
+              "collapse": "Block your card by telling the bank: Call your bank as soon as you become aware that your credit card has been lost or stolen to notify them of the incident. Register a FIR: Once you've notified the bank that your credit card has been lost, it is always a smart idea to go to the local police station and file a FIR for the loss of your credit card. Only reapply if you still require the credit card: Check to see if you still need a credit card before reapplying.",
+              "card_body": "Block your card by telling the bank: Call your bank as soon as you become aware that your credit card has been lost or stolen to notify them of the incident. Register a FIR: Once you've notified the bank that your credit card has been lost, it is always a smart idea to go to the local police station and file a FIR for the loss of your credit card. Only reapply if you still require the credit card: Check to see if you still need a credit card before reapplying.",
+              "faq_body": "Block your card by telling the bank: Call your bank as soon as you become aware that your credit card has been lost or stolen to notify them of the incident. Register a FIR: Once you've notified the bank that your credit card has been lost, it is always a smart idea to go to the local police station and file a FIR for the loss of your credit card. Only reapply if you still require the credit card: Check to see if you still need a credit card before reapplying.",
+              "p": "Block your card by telling the bank: Call your bank as soon as you become aware that your credit card has been lost or stolen to notify them of the incident. Register a FIR: Once you've notified the bank that your credit card has been lost, it is always a smart idea to go to the local police station and file a FIR for the loss of your credit card. Only reapply if you still require the credit card: Check to see if you still need a credit card before reapplying.",
+              "_type": "card"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "1.  What is a credit card?",
       "level": "h5",
-      "text": "1.  What is a credit card?"
+      "content": [
+        {
+          "type": "text",
+          "value": "A credit card is a plastic card issued by a financial institution that allows you to borrow money to make purchases or pay bills, which you must pay back with interest and fees."
+        }
+      ]
     },
     {
+      "heading": "2.  What is the use of credit cards?",
       "level": "h5",
-      "text": "2.  What is the use of credit cards?"
+      "content": [
+        {
+          "type": "text",
+          "value": "With a credit card, you can make purchases and pay for them later. In that sense, it is similar to a short-term loan. When you use a credit card to make a purchase, you are essentially using the credit card company's money."
+        }
+      ]
     },
     {
+      "heading": "3.  What are the 3 disadvantages of credit cards?",
       "level": "h5",
-      "text": "3.  What are the 3 disadvantages of credit cards?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Credit cards have a few drawbacks, such as high interest rates, cardholder overspending, fraud risk, etc. A credit card may also come with additional costs, such as annual fees, fees for foreign transactions, fees for cash withdrawals, etc."
+        }
+      ]
     },
     {
+      "heading": "4.  What is credit card limit?",
       "level": "h5",
-      "text": "4.  What is credit card limit?"
+      "content": [
+        {
+          "type": "text",
+          "value": "A credit limit is a predetermined purchase limit set by your bank or credit card company on a specific credit card. The credit limit is the total amount you can spend on your credit card. Your credit limit is primarily determined by your income. Your credit score, the card you choose, and the card provider's other internal criteria can all have an impact."
+        }
+      ]
     },
     {
+      "heading": "5.  What is the minimum payment on a credit card?",
       "level": "h5",
-      "text": "5.  What is the minimum payment on a credit card?"
+      "content": [
+        {
+          "type": "text",
+          "value": "The minimum payment is the smallest amount of money you must pay each month to maintain the status of your account. The statement balance is your total account balance for that billing cycle. The current balance is your most recent bill plus any charges."
+        }
+      ]
     },
     {
+      "heading": "6.  Which credit card is the best for online shopping in India?",
       "level": "h5",
-      "text": "6.  Which credit card is the best for online shopping in India?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Several credit cards provide excellent benefits based on various criteria for online shopping. The HDFC Bank Regalia Credit Card, ICICI Bank Amazon Pay Credit Card, and Axis Bank Flipkart Credit Card are among the best options. It's critical to compare each card's features and benefits to determine which one best meets your needs."
+        }
+      ]
     },
     {
+      "heading": "7.  How does credit card work for EMI?",
       "level": "h5",
-      "text": "7.  How does credit card work for EMI?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Credit cards not only provide credit to their users but also allow them to make payments in instalments at their leisure. Credit cards come to the rescue of their users when it comes to making large payments or making payments in an emergency. The EMI is calculated using a variety of factors, including the interest rate charged by the bank, the time period chosen for repayment, the down payment amount, and so on. The user is charged the monthly EMI as part of the monthly credit card bill statement."
+        }
+      ]
     },
     {
+      "heading": "8.  Is a credit card limit monthly?",
       "level": "h5",
-      "text": "8.  Is a credit card limit monthly?"
+      "content": [
+        {
+          "type": "text",
+          "value": "The lender assigns a credit limit to a credit card, which is a type of revolving credit account. This is the maximum amount you can spend on your credit card, but keep in mind that you must still make the required monthly payment. It is critical to stay within this limit to avoid exceeding your credit capacity and falling into debt. Furthermore, paying more than the minimum required amount can help you pay off your balance faster and avoid high-interest rates."
+        }
+      ]
     },
     {
+      "heading": "9.  Can i transfer money from credit card to bank account?",
       "level": "h5",
-      "text": "9.  Can i transfer money from credit card to bank account?"
+      "content": [
+        {
+          "type": "text",
+          "value": "You can transfer money directly from your credit card to your bank account using a variety of methods. You can call, use a variety of net banking options, money transfer apps, or even an e-wallet linked to your bank account. Some of these methods may charge transaction fees or limit the amount you can transfer at any given time. Before deciding which option to use, reviewing the terms and fees for each one is critical."
+        }
+      ]
     },
     {
+      "heading": "10.  Which credit card in India has rewards program?",
       "level": "h5",
-      "text": "10.  Which credit card in India has rewards program?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Most credit cards in India come with a reward programme that allows you to earn reward points for your transactions, which can then be redeemed for a variety of benefits and rewards. In India, some of the most popular credit cards with reward programmes are the HDFC Bank Regalia Credit Card and the SBI Card Elite Many credit cards are available, including the ICICI Bank Coral Credit Card, the Axis Bank Vistara Signature Credit Card, and the Citi PremierMiles Credit Card. It's important to note that the rewards programmes and benefits offered by each credit card may differ, so compare the features and benefits of each card before deciding on the one that best meets your needs."
+        }
+      ]
     },
     {
+      "heading": "11.  Which credit card in India offers the best travel benefits?",
       "level": "h5",
-      "text": "11.  Which credit card in India offers the best travel benefits?"
+      "content": [
+        {
+          "type": "text",
+          "value": "The majority of credit cards in India offer excellent travel benefits. Travel credit cards offer a variety of benefits that cardholders can take advantage of while on vacation. Travel credit cards cater to frequent travellers' needs with various features and benefits ranging from welcome gifts to complimentary airport lounge access and fee waivers. AXIS Bank Miles & More, InterMiles, HDFC Bank Diners Club Credit Card, Axis Bank World Credit Card, Air India Titanium Smart Traveller Credit Card, HDFC Regalia Credit Card, SBI Signature Card, and many more are available. Still, it is recommended that you read the terms and conditions before applying."
+        }
+      ]
     },
     {
+      "heading": "12.  Which is the best credit card for entertainment benefits?",
       "level": "h5",
-      "text": "12.  Which is the best credit card for entertainment benefits?"
+      "content": [
+        {
+          "type": "text",
+          "value": "In India, there are several credit cards that offer excellent entertainment benefits, including The Axis Bank Credit Card from My Zone. The Axis Bank My Zone Credit Card is ideal for those who frequently go to the movies or shop. The SBI ELITE Card. PRIME SBI Card. Credit Card Kotak PVR Gold. Credit Card from Axis Bank. It should be noted that the benefits and rewards offered by each credit card may differ, so comparing the features is essential."
+        }
+      ]
     },
     {
+      "heading": "13.  What are the best credit cards for a wide range of dining benefits?",
       "level": "h5",
-      "text": "13.  What are the best credit cards for a wide range of dining benefits?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Credit cards in India include the HDFC Bank Regalia Credit Card, JetPrivilege, HDFC Bank Diners Club Credit Card, HDFC Bank Platinum Times Credit Card, HDFC Bank Titanium Times Credit Card, Snapdeal, and the HDFC Bank Credit Card. It should be noted that the benefits and rewards offered by each credit card may differ, so it is critical to compare the features."
+        }
+      ]
     },
     {
+      "heading": "14.  Is credit score important when applying for a credit card?",
       "level": "h5",
-      "text": "14.  Is credit score important when applying for a credit card?"
+      "content": [
+        {
+          "type": "text",
+          "value": "The CIBIL score is one of the eligibility requirements for getting your credit card approved. It is thus preferable to maintain a minimum CIBIL score of 750 in order to receive better credit card offers and faster approval."
+        }
+      ]
     },
     {
+      "heading": "15.  How many credit cards should I have?",
       "level": "h5",
-      "text": "15.  How many credit cards should I have?"
+      "content": [
+        {
+          "type": "text",
+          "value": "If your goal is to obtain or maintain a good credit score, two to three credit card accounts, in addition to other types of credit, are generally recommended. This combination could be advantageous to your credit mix. On your credit report, lenders and creditors prefer a diverse range of credit types. This means that having a mix of installment and revolving accounts can help you build credit. Keep in mind, however, that opening too many accounts at once may be viewed negatively by lenders."
+        }
+      ]
     },
     {
+      "heading": "16.  How do multiple credit cards affect your credit score?",
       "level": "h5",
-      "text": "16.  How do multiple credit cards affect your credit score?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Your financial behaviour, or how prudently you use your credit cards, will significantly impact how having multiple credit cards affects your credit report and credit score. No matter how many credit cards you have, you must always pay your bills on time and keep your credit card balances low."
+        }
+      ]
     },
     {
+      "heading": "17.  What should I do if I lose my credit card?",
       "level": "h5",
-      "text": "17.  What should I do if I lose my credit card?"
+      "content": [
+        {
+          "type": "text",
+          "value": "Block your card by telling the bank: Call your bank as soon as you become aware that your credit card has been lost or stolen to notify them of the incident. Register a FIR: Once you've notified the bank that your credit card has been lost, it is always a smart idea to go to the local police station and file a FIR for the loss of your credit card. Only reapply if you still require the credit card: Check to see if you still need a credit card before reapplying."
+        },
+        {
+          "type": "text",
+          "value": "Select understands market trends and users' temperaments. That's why you can never go wrong with it."
+        },
+        {
+          "type": "block_list",
+          "block_type": "col_6",
+          "items": [
+            {
+              "text_white": "Finology",
+              "d_block": "Finology Subscriptions",
+              "d_block_url": "https://insider.finology.in",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Select",
+              "d_block": "Find My Broker",
+              "d_block_url": "https://select.finology.in/app/account/my-rewards",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Credit Card",
+              "d_block": "Application Status",
+              "d_block_url": "https://select.finology.in/credit-card-application-status",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Help",
+              "d_block": "Stock Market Glossary",
+              "d_block_url": "https://select.finology.in/broker/faq",
+              "_type": "col_6"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Help",
       "level": "h5",
-      "text": "Finology"
+      "content": [
+        {
+          "type": "text",
+          "value": "Follow us:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "small",
+          "items": [
+            {
+              "strong": "Investment Advisory Disclosure:",
+              "_type": "small"
+            }
+          ]
+        }
+      ]
     },
     {
-      "level": "h5",
-      "text": "Select"
-    },
-    {
-      "level": "h5",
-      "text": "Credit Card"
-    },
-    {
-      "level": "h5",
-      "text": "Help"
-    },
-    {
+      "heading": "Why Select?",
       "level": "h6",
-      "text": "Sort By"
-    },
-    {
-      "level": "h6",
-      "text": "Filter By Privileges"
-    },
-    {
-      "level": "h6",
-      "text": "Filter By Income"
-    },
-    {
-      "level": "h6",
-      "text": "Filter By Employment"
-    },
-    {
-      "level": "h6",
-      "text": "Why Select?"
-    }
-  ],
-  "paragraphs": [
-    "Reward Rate",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "Reward Rate",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "Reward Rate",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "Reward Rate",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "Reward Rate",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "Reward Rate",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "Reward Rate",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "Reward Rate",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "Reward Rate",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "Reward Rate",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "Reward Rate",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "Reward Rate",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "Reward Rate",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "Reward Rate",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "Reward Rate",
-    "Joining Fee",
-    "Annual Fee",
-    "Annual Percentage Rate",
-    "We're looking for more good cards.",
-    "No matching records found for the given search criteria.",
-    "A credit card is a payment card issued by a bank or other financial institution that allows you to borrow money to make purchases. You can use a credit card to pay for goods and services at any merchant that accepts them. When you use a credit card, you're essentially taking out a short-term loan from the credit card issuer . You're then responsible for paying back the borrowed money, plus interest and fees, by the due date on your monthly statement.",
-    "Here are some of the key features of credit cards:",
-    "Using a credit card can be a convenient way to make purchases, but it's important to use them responsibly. If you don't pay your credit card bill in full each month, you'll start to accrue interest charges, which can quickly add up. It's also important to keep your credit card balance below your credit limit, as this can help you maintain a good credit score.",
-    "A credit card works like a short-term loan system with several key players involved:",
-    "You (the Cardholder): You initiate the process by using your card to make a purchase.",
-    "Merchant: The store or business where you make the purchase.",
-    "Card Issuer: The bank or financial institution that issued your credit card and set your credit limit and interest rate.",
-    "Payment Processor: The company that handles the electronic authorisation and transfer of funds for the transaction.",
-    "Credit Card Networks: Visa, Mastercard, Rupay, etc., facilitate communication and ensure smooth transactions between all parties. Click on the link to know the list of Credit Card Networks .",
-    "Here's how the process unfolds:",
-    "Purchase: You swipe, insert, or tap your card at the merchant's terminal.",
-    "Authorisation: The transaction details are securely sent to the payment processor, who then forwards them to the card network.",
-    "Verification: The network sends the information to the card issuer, verifying your identity and checking if you have enough available credit.",
-    "Approval: If everything checks out, the issuer sends an approval signal back to the network and merchant.",
-    "Payment: The payment processor transfers the funds from the issuer to the merchant minus a processing fee.",
-    "Billing: The issuer records the transaction and sends you a monthly statement summarising your purchases, due date, and minimum payment.",
-    "Repayment: You are responsible for repaying the borrowed amount, usually with the option to pay in full or make minimum payments.",
-    "Credit cards in India offer flexibility and benefits, but they also come with financial responsibility. Understanding both sides helps you use them efficiently. Pros",
-    "Safer than cash with fraud protection and chargeback options Cons",
-    "Credit cards are powerful tools when used for planned spending and full repayment.",
-    "Before choosing among the best credit cards in India, it’s important to understand common charges that impact the overall cost.",
-    "Always compare fees, not just rewards, when evaluating credit cards.",
-    "Before you apply:",
-    "Understand your creditworthiness: Check your credit score . Having a good credit score (generally above 700) will increase your chances of approval and qualify you for better terms.",
-    "Know your needs and goals: Consider what you want to use the card for - rewards, building credit, travel, etc. This will help you choose a card that aligns with your financial goals.",
-    "Research different cards: Compare interest rates, annual fees, rewards programs, and other features. Don't just focus on the welcome bonus ! You can compare your card by clicking on the link.",
-    "Be aware of fees: Understand annual fees, balance transfer fees, foreign transaction fees, and other potential charges.",
-    "Do the math: Can you afford the monthly payments and potential interest charges? Don't spend more than you can comfortably pay back.",
-    "Eligibility for credit cards in India varies by issuer, but most banks follow common benchmarks.",
-    "Higher income and a clean credit history unlock better credit cards and limits.",
-    "Most credit card applications require basic KYC and income proof.",
-    "Complete documentation speeds up approval and reduces rejection risk.",
-    "In India, there are various types of credit cards available to cater to different needs and preferences. Some of the popular types include:",
-    "Rewards Credit Cards: These cards offer rewards points on every purchase made, which can be redeemed for various benefits such as cashback, discounts, or gifts. Click on the link to know the list of Reward Credit Cards .",
-    "Travel Credit Cards: These cards are designed for frequent travellers and offer benefits such as air miles, airport lounge access, travel insurance, and hotel discounts. Click on the link to know the list of Travel Credit Cards .",
-    "Cashback Credit Cards: These cards provide a percentage of cashback on purchases made, either as a statement credit or cash deposited into the cardholder's account. Click on the link to know the list of Cashback Credit Cards .",
-    "Fuel Credit Cards: These cards provide fuel surcharge waivers, rewards, and discounts on fuel purchases at selected petrol stations. Click on the link to know the list of Fuel Credit Cards .",
-    "Lifestyle Credit Cards: These cards are tailored for individuals who enjoy dining, shopping, and entertainment. They offer discounts, privileges, and rewards to partner merchants.",
-    "Business Credit Cards: These cards are designed for business owners and provide benefits such as business expense tracking, higher credit limits, and special offers related to business expenses. Click on the link to know the list of Business Credit Cards.",
-    "Student Credit Cards: These cards are specially designed for students and offer benefits such as discounts on educational expenses, cashback, and rewards. Click on the link to know the list of Student Credit Cards.",
-    "Secured Credit Cards: These cards require a security deposit and are suitable for individuals with a limited credit history or low credit score. They help build or rebuild credit. Click on the link to know the list of Secured Credit Cards.",
-    "It's important to compare the features, benefits, fees, and interest rates of different credit cards before choosing the one that best suits your needs and financial situation. Additionally, eligibility criteria, such as income requirements, may vary for different types of credit cards.",
-    "To choose the best credit card, the table below helps you match your spending needs with the right card features.",
-    "The best credit card is the one that matches your spending pattern, not the highest reward rate.",
-    "To apply for a credit card, you can follow these general steps:",
-    "Step 1: Credit card issuers typically evaluate your creditworthiness when reviewing your application. It's important to review your credit reports for any errors and understand your credit score.",
-    "Step 2: Research and compare credit card options to find one that suits your needs and financial situation. Consider factors such as rewards, interest rates, fees, and benefits offered by different credit cards.",
-    "Step 3: Gather the necessary documents. When applying for a credit card, you may need to provide identification proof, address proof, income proof, and other supporting documents. Requirements vary among different credit card issuers.",
-    "Step 4: Fill out the application form. You can apply for a credit card online through the issuer's website or in person at a branch. Provide accurate information and ensure you meet the eligibility criteria.",
-    "Step 5: Submit the application and wait for approval. The credit card issuer will evaluate your application, which may involve checking your credit history and income. They will then determine whether to approve or decline your application.",
-    "If approved, you will receive your new card by mail within a specified time frame. Activate the card as per the issuer's instructions.",
-    "Step 6: Start using your credit card responsibly. Make timely payments, stay within your credit limit, and manage your finances wisely to maintain a good credit score.",
-    "It's important to note that the application process and requirements may vary among credit card issuers.",
-    "A credit card is a plastic card issued by a financial institution that allows you to borrow money to make purchases or pay bills, which you must pay back with interest and fees.",
-    "With a credit card, you can make purchases and pay for them later. In that sense, it is similar to a short-term loan. When you use a credit card to make a purchase, you are essentially using the credit card company's money.",
-    "Credit cards have a few drawbacks, such as high interest rates, cardholder overspending, fraud risk, etc. A credit card may also come with additional costs, such as annual fees, fees for foreign transactions, fees for cash withdrawals, etc.",
-    "A credit limit is a predetermined purchase limit set by your bank or credit card company on a specific credit card. The credit limit is the total amount you can spend on your credit card. Your credit limit is primarily determined by your income. Your credit score, the card you choose, and the card provider's other internal criteria can all have an impact.",
-    "The minimum payment is the smallest amount of money you must pay each month to maintain the status of your account. The statement balance is your total account balance for that billing cycle. The current balance is your most recent bill plus any charges.",
-    "Several credit cards provide excellent benefits based on various criteria for online shopping. The HDFC Bank Regalia Credit Card, ICICI Bank Amazon Pay Credit Card, and Axis Bank Flipkart Credit Card are among the best options. It's critical to compare each card's features and benefits to determine which one best meets your needs.",
-    "Credit cards not only provide credit to their users but also allow them to make payments in instalments at their leisure. Credit cards come to the rescue of their users when it comes to making large payments or making payments in an emergency. The EMI is calculated using a variety of factors, including the interest rate charged by the bank, the time period chosen for repayment, the down payment amount, and so on. The user is charged the monthly EMI as part of the monthly credit card bill statement.",
-    "The lender assigns a credit limit to a credit card, which is a type of revolving credit account. This is the maximum amount you can spend on your credit card, but keep in mind that you must still make the required monthly payment. It is critical to stay within this limit to avoid exceeding your credit capacity and falling into debt. Furthermore, paying more than the minimum required amount can help you pay off your balance faster and avoid high-interest rates.",
-    "You can transfer money directly from your credit card to your bank account using a variety of methods. You can call, use a variety of net banking options, money transfer apps, or even an e-wallet linked to your bank account. Some of these methods may charge transaction fees or limit the amount you can transfer at any given time. Before deciding which option to use, reviewing the terms and fees for each one is critical.",
-    "Most credit cards in India come with a reward programme that allows you to earn reward points for your transactions, which can then be redeemed for a variety of benefits and rewards. In India, some of the most popular credit cards with reward programmes are the HDFC Bank Regalia Credit Card and the SBI Card Elite Many credit cards are available, including the ICICI Bank Coral Credit Card, the Axis Bank Vistara Signature Credit Card, and the Citi PremierMiles Credit Card. It's important to note that the rewards programmes and benefits offered by each credit card may differ, so compare the features and benefits of each card before deciding on the one that best meets your needs.",
-    "The majority of credit cards in India offer excellent travel benefits. Travel credit cards offer a variety of benefits that cardholders can take advantage of while on vacation. Travel credit cards cater to frequent travellers' needs with various features and benefits ranging from welcome gifts to complimentary airport lounge access and fee waivers. AXIS Bank Miles & More, InterMiles, HDFC Bank Diners Club Credit Card, Axis Bank World Credit Card, Air India Titanium Smart Traveller Credit Card, HDFC Regalia Credit Card, SBI Signature Card, and many more are available. Still, it is recommended that you read the terms and conditions before applying.",
-    "In India, there are several credit cards that offer excellent entertainment benefits, including The Axis Bank Credit Card from My Zone. The Axis Bank My Zone Credit Card is ideal for those who frequently go to the movies or shop. The SBI ELITE Card. PRIME SBI Card. Credit Card Kotak PVR Gold. Credit Card from Axis Bank. It should be noted that the benefits and rewards offered by each credit card may differ, so comparing the features is essential.",
-    "Credit cards in India include the HDFC Bank Regalia Credit Card, JetPrivilege, HDFC Bank Diners Club Credit Card, HDFC Bank Platinum Times Credit Card, HDFC Bank Titanium Times Credit Card, Snapdeal, and the HDFC Bank Credit Card. It should be noted that the benefits and rewards offered by each credit card may differ, so it is critical to compare the features.",
-    "The CIBIL score is one of the eligibility requirements for getting your credit card approved. It is thus preferable to maintain a minimum CIBIL score of 750 in order to receive better credit card offers and faster approval.",
-    "If your goal is to obtain or maintain a good credit score, two to three credit card accounts, in addition to other types of credit, are generally recommended. This combination could be advantageous to your credit mix. On your credit report, lenders and creditors prefer a diverse range of credit types. This means that having a mix of installment and revolving accounts can help you build credit. Keep in mind, however, that opening too many accounts at once may be viewed negatively by lenders.",
-    "Your financial behaviour, or how prudently you use your credit cards, will significantly impact how having multiple credit cards affects your credit report and credit score. No matter how many credit cards you have, you must always pay your bills on time and keep your credit card balances low.",
-    "Block your card by telling the bank: Call your bank as soon as you become aware that your credit card has been lost or stolen to notify them of the incident. Register a FIR: Once you've notified the bank that your credit card has been lost, it is always a smart idea to go to the local police station and file a FIR for the loss of your credit card. Only reapply if you still require the credit card: Check to see if you still need a credit card before reapplying.",
-    "Select understands market trends and users' temperaments. That's why you can never go wrong with it.",
-    "Follow us:",
-    "Informed decision-making on your part is Select's utmost priority. That's why it works as a one-stop shop with multiple money-saving verticals for you. With credible data, technically advanced tools and independent reviews, Select eases the selection process in your major money matters.",
-    "Investment Advisory Disclosure:",
-    "In terms of the regulatory requirements, you as a user can either avail of our distribution/facilitation services or investment advisory services and not both. The Company shall make all endeavours to ensure segregation of the distribution and advisory activities by not offering both to the same user by placing appropriate post-login disablement/accessibility blocking checks on the website.",
-    "However, as a user, it is your responsibility not to subscribe to / avail of the distribution services of this platform in case any of the following is a user of our group company’s product “Finology Reserve” -",
-    "• You yourself;",
-    "• Your dependent family member (i.e. your spouse, parents or children who invest using your money); or",
-    "• family members on whom you are dependent (i.e. spouse, parents or children whose money you invest)",
-    "At any point in time, if it is found that you have been availing services of “SELECT” and ”RESERVE” or any other advisory product, together in any of the manner specified above, then in that case the company (including its group companies) have the sole right to decide upon stopping any one service immediately.",
-    "Select is a platform of Finology Technologies Private Limited.| © 2026 All Rights Reserved. Disclaimer | Terms | Privacy"
-  ],
-  "links": [
-    {
-      "text": null,
-      "href": "https://select.finology.in/"
-    },
-    {
-      "text": "All Stock Brokers",
-      "href": "https://select.finology.in/broker"
-    },
-    {
-      "text": "Find My Broker",
-      "href": "https://select.finology.in/broker/find"
-    },
-    {
-      "text": "Broker Comparison",
-      "href": "https://select.finology.in/broker/compare"
-    },
-    {
-      "text": "Brokerage Calculators",
-      "href": "https://select.finology.in/broker/calculator"
-    },
-    {
-      "text": "Demat Account",
-      "href": "https://select.finology.in/broker/demat-account-opening"
-    },
-    {
-      "text": "Brokerage Comparison",
-      "href": "https://select.finology.in/broker/brokerage-comparison"
-    },
-    {
-      "text": "Broker Customer Reviews",
-      "href": "https://select.finology.in/broker/broker-customer-reviews"
-    },
-    {
-      "text": "Stock Market Glossary",
-      "href": "https://select.finology.in/broker/glossary"
-    },
-    {
-      "text": "All Credit Cards",
-      "href": "https://select.finology.in/credit-card"
-    },
-    {
-      "text": "Card Genie",
-      "href": "https://select.finology.in/card-genie"
-    },
-    {
-      "text": "Card Issuers",
-      "href": "https://select.finology.in/credit-card-issuer"
-    },
-    {
-      "text": "Card Comparison",
-      "href": "https://select.finology.in/compare-credit-card"
-    },
-    {
-      "text": "Application Status",
-      "href": "https://select.finology.in/credit-card-application-status"
-    },
-    {
-      "text": "Credit Card Calculators",
-      "href": "https://select.finology.in/credit-card/calculators"
-    },
-    {
-      "text": "Credit Card Glossary",
-      "href": "https://select.finology.in/credit-card-glossary"
-    },
-    {
-      "text": "Check Credit Score",
-      "href": "https://select.finology.in/check-credit-score"
-    },
-    {
-      "text": "Discover",
-      "href": "https://select.finology.in/articles"
-    },
-    {
-      "text": "Account",
-      "href": "https://select.finology.in/app/account/my-brokers"
-    },
-    {
-      "text": "Select",
-      "href": "https://select.finology.in"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/credit-card/sbi-cashback-credit-card"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/credit-card/tata-neu-infinity-hdfc-credit-card"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/credit-card/american-express-bank-smart-earn-credit-card"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/credit-card/hdfc-bank-diners-club-black-metal-edition-credit-card"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/credit-card/axis-bank-myzone-credit-card"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/credit-card/club-vistara-idfc-first-bank-credit-card"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/credit-card/idfc-bank-first-select-credit-card"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/credit-card/sbi-simply-click-credit-card"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/credit-card/idfc-first-bank-wow-credit-card"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/credit-card/icici-bank-amazon-pay-credit-card"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/credit-card/hdfc-bank-infinia-credit-card"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/credit-card/axis-bank-reserve-credit-card"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/credit-card/sbi-bank-simply-save-credit-card"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/credit-card/axis-bank-ace-credit-card"
-    },
-    {
-      "text": null,
-      "href": "https://select.finology.in/credit-card/american-express-platinum-credit-card"
-    },
-    {
-      "text": "Credit Card Networks",
-      "href": "https://select.finology.in/card-genie/credit-card-by-network"
-    },
-    {
-      "text": "welcome bonus",
-      "href": "https://select.finology.in/card-genie/credit-card-by-privilege/welcome-bonus"
-    },
-    {
-      "text": "Reward Credit Cards",
-      "href": "https://select.finology.in/card-genie/credit-card-by-privilege/reward-points"
-    },
-    {
-      "text": "Travel Credit Cards",
-      "href": "https://select.finology.in/card-genie/credit-card-by-privilege/travel-benefit"
-    },
-    {
-      "text": "Cashback Credit Cards",
-      "href": "https://select.finology.in/card-genie/credit-card-by-privilege/cashback-benefit"
-    },
-    {
-      "text": "Fuel Credit Cards",
-      "href": "https://select.finology.in/card-genie/credit-card-by-privilege/fuel-surcharge"
-    },
-    {
-      "text": "Finology Subscriptions",
-      "href": "https://www.finology.in/subscribe"
-    },
-    {
-      "text": "Recipe",
-      "href": "https://recipe.finology.in"
-    },
-    {
-      "text": "Quest",
-      "href": "https://quest.finology.in"
-    },
-    {
-      "text": "Ticker",
-      "href": "https://ticker.finology.in"
-    },
-    {
-      "text": "Insider",
-      "href": "https://insider.finology.in"
-    },
-    {
-      "text": "My Rewards",
-      "href": "https://select.finology.in/app/account/my-rewards"
-    },
-    {
-      "text": "Methodology",
-      "href": "https://select.finology.in/methodology"
-    },
-    {
-      "text": "FAQs",
-      "href": "https://select.finology.in/broker/faq"
-    },
-    {
-      "text": null,
-      "href": "https://twitter.com/Select_Finology"
-    },
-    {
-      "text": null,
-      "href": "https://facebook.com/myfinology"
-    },
-    {
-      "text": null,
-      "href": "https://www.instagram.com/select_finology/"
-    },
-    {
-      "text": null,
-      "href": "https://youtube.com/pranjalkamra"
-    },
-    {
-      "text": "Disclaimer",
-      "href": "https://select.finology.in/disclaimer"
-    },
-    {
-      "text": "Terms",
-      "href": "https://www.finology.in/terms"
-    },
-    {
-      "text": "Privacy",
-      "href": "https://www.finology.in/privacy"
+      "content": [
+        {
+          "type": "text",
+          "value": "Informed decision-making on your part is Select's utmost priority. That's why it works as a one-stop shop with multiple money-saving verticals for you. With credible data, technically advanced tools and independent reviews, Select eases the selection process in your major money matters."
+        },
+        {
+          "type": "text",
+          "value": "Investment Advisory Disclosure:"
+        },
+        {
+          "type": "text",
+          "value": "In terms of the regulatory requirements, you as a user can either avail of our distribution/facilitation services or investment advisory services and not both. The Company shall make all endeavours to ensure segregation of the distribution and advisory activities by not offering both to the same user by placing appropriate post-login disablement/accessibility blocking checks on the website."
+        },
+        {
+          "type": "text",
+          "value": "However, as a user, it is your responsibility not to subscribe to / avail of the distribution services of this platform in case any of the following is a user of our group company’s product “Finology Reserve” -"
+        },
+        {
+          "type": "text",
+          "value": "• You yourself;"
+        },
+        {
+          "type": "text",
+          "value": "• Your dependent family member (i.e. your spouse, parents or children who invest using your money); or"
+        },
+        {
+          "type": "text",
+          "value": "• family members on whom you are dependent (i.e. spouse, parents or children whose money you invest)"
+        },
+        {
+          "type": "text",
+          "value": "At any point in time, if it is found that you have been availing services of “SELECT” and ”RESERVE” or any other advisory product, together in any of the manner specified above, then in that case the company (including its group companies) have the sole right to decide upon stopping any one service immediately."
+        },
+        {
+          "type": "text",
+          "value": "Select is a platform of Finology Technologies Private Limited.| © 2026 All Rights Reserved. Disclaimer | Terms | Privacy"
+        }
+      ]
     }
   ],
   "images": [
-    {
-      "alt": null,
-      "src": "https://www.facebook.com/tr?id=230598415012625&ev=PageView&noscript=1"
-    },
     {
       "alt": null,
       "src": "https://select.finology.in/images/New-Select-Logo.svg?v=YBEVj54F0AmQi38ASk_Cr9CRQR3-kI-wBq2BgkwUzYI"
@@ -678,149 +2849,29 @@
         "Example"
       ],
       "rows": [
-        [
-          "Daily spending",
-          "Cashback, low fees",
-          "1–5% cashback cards"
-        ],
-        [
-          "Travel",
-          "Air miles, lounge access",
-          "Travel-focused cards"
-        ],
-        [
-          "First-time user",
-          "Low limit, no annual fee",
-          "Entry-level cards"
-        ],
-        [
-          "Credit building",
-          "Secured cards",
-          "FD-backed cards"
-        ]
+        {
+          "Your Need": "Daily spending",
+          "What to Look For": "Cashback, low fees",
+          "Example": "1–5% cashback cards"
+        },
+        {
+          "Your Need": "Travel",
+          "What to Look For": "Air miles, lounge access",
+          "Example": "Travel-focused cards"
+        },
+        {
+          "Your Need": "First-time user",
+          "What to Look For": "Low limit, no annual fee",
+          "Example": "Entry-level cards"
+        },
+        {
+          "Your Need": "Credit building",
+          "What to Look For": "Secured cards",
+          "Example": "FD-backed cards"
+        }
       ]
     }
   ],
-  "lists": [
-    {
-      "type": "ul",
-      "items": [
-        "Home (current)",
-        "Brokers All Stock Brokers Find My Broker Broker Comparison Brokerage Calculators Demat Account Brokerage Comparison Broker Customer Reviews Stock Market Glossary",
-        "Credit Cards All Credit Cards Card Genie Card Issuers Card Comparison Application Status Credit Card Calculators Credit Card Glossary Check Credit Score",
-        "Discover",
-        "Account"
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Select >",
-        "Credit Cards"
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Credit limit: This is the maximum amount of money that you can borrow on your credit card. The credit limit is set by the credit card issuer based on your creditworthiness.",
-        "Interest rate: This is the annual percentage rate (APR) that you'll be charged on the outstanding balance on your credit card. The interest rate is typically expressed in a range such as 40% to 45%.",
-        "Grace period: This is the period of time that you have to pay your credit card bill in full before interest charges start to accrue.",
-        "Rewards: Credit cards offer rewards, such as cashback, travel points, or airline miles, for using the card."
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "You (the Cardholder): You initiate the process by using your card to make a purchase.",
-        "Merchant: The store or business where you make the purchase.",
-        "Card Issuer: The bank or financial institution that issued your credit card and set your credit limit and interest rate.",
-        "Payment Processor: The company that handles the electronic authorisation and transfer of funds for the transaction.",
-        "Credit Card Networks: Visa, Mastercard, Rupay, etc., facilitate communication and ensure smooth transactions between all parties. Click on the link to know the list of Credit Card Networks ."
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Purchase: You swipe, insert, or tap your card at the merchant's terminal.",
-        "Authorisation: The transaction details are securely sent to the payment processor, who then forwards them to the card network.",
-        "Verification: The network sends the information to the card issuer, verifying your identity and checking if you have enough available credit.",
-        "Approval: If everything checks out, the issuer sends an approval signal back to the network and merchant.",
-        "Payment: The payment processor transfers the funds from the issuer to the merchant minus a processing fee.",
-        "Billing: The issuer records the transaction and sends you a monthly statement summarising your purchases, due date, and minimum payment.",
-        "Repayment: You are responsible for repaying the borrowed amount, usually with the option to pay in full or make minimum payments."
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Interest-free period of up to 45–50 days if paid in full",
-        "Rewards like cashback (1–5%), points, or air miles",
-        "Helps build a credit score with timely repayments"
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "High interest rates, often 35–45% annually, if balances are unpaid",
-        "Overspending risk due to easy credit access",
-        "Multiple charges, such as late fees and GST",
-        "Credit score damage if payments are delayed"
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Annual Fee: Rs 0 to Rs 5,000+, often waived on spending milestones",
-        "Interest Charges: Applied daily on unpaid balances after the due date",
-        "Late Payment Fee: Usually Rs 500–Rs 1,300, depending on the outstanding amount",
-        "Cash Withdrawal Fee: 2.5%–3% of the amount withdrawn, plus interest from day one",
-        "Foreign Transaction Fee: Typically 2%–3.5% of transaction value"
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Understand your creditworthiness: Check your credit score . Having a good credit score (generally above 700) will increase your chances of approval and qualify you for better terms.",
-        "Know your needs and goals: Consider what you want to use the card for - rewards, building credit, travel, etc. This will help you choose a card that aligns with your financial goals.",
-        "Research different cards: Compare interest rates, annual fees, rewards programs, and other features. Don't just focus on the welcome bonus ! You can compare your card by clicking on the link.",
-        "Be aware of fees: Understand annual fees, balance transfer fees, foreign transaction fees, and other potential charges.",
-        "Do the math: Can you afford the monthly payments and potential interest charges? Don't spend more than you can comfortably pay back."
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Age: Usually between 18 and 65 years",
-        "Income: Minimum Rs 15,000–Rs 25,000 monthly for entry-level cards",
-        "Credit Score: 700+ improves approval chances",
-        "Employment: Salaried or self-employed with stable income"
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Identity Proof: PAN card (mandatory)",
-        "Address Proof: Aadhaar, passport, or utility bill",
-        "Income Proof: Salary slips, Form 16, or ITR",
-        "Photograph: Recent passport-size photo"
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Rewards Credit Cards: These cards offer rewards points on every purchase made, which can be redeemed for various benefits such as cashback, discounts, or gifts. Click on the link to know the list of Reward Credit Cards .",
-        "Travel Credit Cards: These cards are designed for frequent travellers and offer benefits such as air miles, airport lounge access, travel insurance, and hotel discounts. Click on the link to know the list of Travel Credit Cards .",
-        "Cashback Credit Cards: These cards provide a percentage of cashback on purchases made, either as a statement credit or cash deposited into the cardholder's account. Click on the link to know the list of Cashback Credit Cards .",
-        "Fuel Credit Cards: These cards provide fuel surcharge waivers, rewards, and discounts on fuel purchases at selected petrol stations. Click on the link to know the list of Fuel Credit Cards .",
-        "Lifestyle Credit Cards: These cards are tailored for individuals who enjoy dining, shopping, and entertainment. They offer discounts, privileges, and rewards to partner merchants.",
-        "Business Credit Cards: These cards are designed for business owners and provide benefits such as business expense tracking, higher credit limits, and special offers related to business expenses. Click on the link to know the list of Business Credit Cards.",
-        "Student Credit Cards: These cards are specially designed for students and offer benefits such as discounts on educational expenses, cashback, and rewards. Click on the link to know the list of Student Credit Cards.",
-        "Secured Credit Cards: These cards require a security deposit and are suitable for individuals with a limited credit history or low credit score. They help build or rebuild credit. Click on the link to know the list of Secured Credit Cards."
-      ]
-    }
-  ],
-  "structured_data": [
-    "{\r\n\t\t\t\t\"@context\": \"https://schema.org\",\r\n\t\t\t\t\"@type\": \"WebPage\",\r\n\t\t\t\t\"name\": \"50&#x2B; Best Credit Cards in India: Compare and Apply Online\",\r\n\t\t\t\t\"description\": \"Apply for over 50 top credit cards with instant approval, no paperwork. Compare features, benefits, and offers to find the best fit for your needs.\",\r\n\t\t\t\t\"url\": \"https://select.finology.in/credit-card\",\r\n\t\t\t\t\"publisher\": {\r\n\t\t\t\t\t\"@type\": \"Organization\",\r\n\t\t\t\t\t\"name\": \"Finology Select\",\r\n\t\t\t\t\t\"url\": \"https://select.finology.in/\",\r\n\t\t\t\t\t\"logo\": {\r\n\t\t\t\t\t\t\"@type\": \"ImageObject\",\r\n\t\t\t\t\t\t\"contentUrl\": \"https://select.finology.in/images/New-Select-Logo.svg\"\r\n\t\t\t\t\t}\r\n\t\t\t\t}\r\n\t\t\t}"
-  ],
-  "canonical_url": "https://select.finology.in/credit-card"
+  "structured_data": [],
+  "canonical_url": null
 }

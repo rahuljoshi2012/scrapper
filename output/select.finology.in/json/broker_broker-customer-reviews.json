@@ -1,419 +1,426 @@
 {
   "url": "https://select.finology.in/broker/broker-customer-reviews",
-  "title": "Unbiased Customer Reviews on Top Stockbrokers",
+  "title": null,
   "meta": {
-    "description": "Explore unbiased stockbroker reviews from customers to compare fees, services, and features. Discover top brokers as rated by real investors today.",
-    "keywords": "stock brokers review, brokers reviews, broker ratings, brokerage reviews, brokerage account reviews, stock broker reviews, stock broker ratings, broker review website, online stock broker reviews, best broker review, best online broker reviews, brokerage account ratings, investment broker ratings, markets broker review, Which broker is best for stocks, Is it worth using a stock broker, Which broker is safest in India, Is money safe with stock broker, Best stock broker review",
+    "description": null,
+    "keywords": null,
     "author": null,
     "robots": null,
-    "viewport": "width=device-width, initial-scale=1",
     "og": {},
     "twitter": {}
   },
-  "headings": [
+  "sections": [
     {
+      "heading": "Main",
       "level": "h1",
-      "text": "Broker Customer Reviews & Ratings"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "nav_link": "Home (current)",
+              "nav_link_url": "https://select.finology.in/",
+              "sr_only": "(current)",
+              "_type": "item"
+            },
+            {
+              "nav_link": "Discover",
+              "nav_link_url": "https://select.finology.in/articles",
+              "_type": "item"
+            },
+            {
+              "nav_link": "Account",
+              "nav_link_url": "https://select.finology.in/app/account/my-brokers",
+              "_type": "item"
+            }
+          ]
+        },
+        {
+          "type": "block_list",
+          "block_type": "item",
+          "items": [
+            {
+              "fw_600": "Select",
+              "fw_600_url": "https://select.finology.in",
+              "span": "Select",
+              "_type": "item"
+            },
+            {
+              "fw_600": "Stock Brokers",
+              "fw_600_url": "https://select.finology.in/broker",
+              "span": "Stock Brokers",
+              "_type": "item"
+            },
+            {
+              "span": "Broker Customer Reviews",
+              "_type": "item"
+            }
+          ]
+        }
+      ]
     },
     {
-      "level": "h2",
-      "text": "🤔 Know how users really feel about their broker"
-    },
-    {
-      "level": "h2",
-      "text": "Brokers Reviews"
-    },
-    {
+      "heading": "Real Reviews From Real Customers",
       "level": "h3",
-      "text": "Real Reviews From Real Customers"
+      "content": [
+        {
+          "type": "text",
+          "value": "Make sure you know everything about your broker. Including how users feel about it. Check out all the reviews users have about a particular broker."
+        }
+      ]
     },
     {
-      "level": "h4",
-      "text": "Groww"
-    },
-    {
-      "level": "h4",
-      "text": "Zerodha"
-    },
-    {
-      "level": "h4",
-      "text": "Angel One"
-    },
-    {
-      "level": "h4",
-      "text": "Upstox"
-    },
-    {
-      "level": "h4",
-      "text": "ICICI Direct"
-    },
-    {
-      "level": "h4",
-      "text": "HDFC Securities"
-    },
-    {
-      "level": "h4",
-      "text": "Kotak Securities"
-    },
-    {
-      "level": "h4",
-      "text": "Motilal Oswal"
-    },
-    {
-      "level": "h4",
-      "text": "Paytm Money"
-    },
-    {
-      "level": "h4",
-      "text": "Mirae Asset Sharekhan"
-    },
-    {
-      "level": "h4",
-      "text": "5paisa"
-    },
-    {
-      "level": "h4",
-      "text": "IIFL"
-    },
-    {
-      "level": "h4",
-      "text": "Axis Direct"
-    },
-    {
-      "level": "h4",
-      "text": "Dhan"
-    },
-    {
-      "level": "h4",
-      "text": "Choice"
-    },
-    {
-      "level": "h4",
-      "text": "Nuvama"
-    },
-    {
-      "level": "h4",
-      "text": "FYERS"
-    },
-    {
-      "level": "h4",
-      "text": "m.Stock"
-    },
-    {
-      "level": "h4",
-      "text": "Alice Blue"
-    },
-    {
-      "level": "h4",
-      "text": "Anand Rathi"
-    },
-    {
-      "level": "h4",
-      "text": "Shoonya"
-    },
-    {
-      "level": "h4",
-      "text": "Samco"
-    },
-    {
-      "level": "h4",
-      "text": "Bajaj Broking"
-    },
-    {
-      "level": "h4",
-      "text": "TradeSmart Online"
-    },
-    {
-      "level": "h4",
-      "text": "Stoxkart"
-    },
-    {
-      "level": "h5",
-      "text": "Finology"
-    },
-    {
-      "level": "h5",
-      "text": "Select"
-    },
-    {
-      "level": "h5",
-      "text": "Credit Card"
-    },
-    {
-      "level": "h5",
-      "text": "Help"
-    },
-    {
+      "heading": "WHAT ALL IS THERE",
       "level": "h6",
-      "text": "WHAT ALL IS THERE"
+      "content": [
+        {
+          "type": "block_list",
+          "block_type": "col_12",
+          "items": [
+            {
+              "card": "Groww Customer Reviews",
+              "card_body": "Groww Customer Reviews",
+              "d_flex": "Groww Customer Reviews",
+              "fs_125": "Groww",
+              "btn": "Customer Reviews",
+              "btn_url": "https://select.finology.in/broker/groww/reviews",
+              "_type": "col_12"
+            },
+            {
+              "card": "Zerodha Customer Reviews",
+              "card_body": "Zerodha Customer Reviews",
+              "d_flex": "Zerodha Customer Reviews",
+              "fs_125": "Zerodha",
+              "btn": "Customer Reviews",
+              "btn_url": "https://select.finology.in/broker/zerodha/reviews",
+              "_type": "col_12"
+            },
+            {
+              "card": "Angel One Customer Reviews",
+              "card_body": "Angel One Customer Reviews",
+              "d_flex": "Angel One Customer Reviews",
+              "fs_125": "Angel One",
+              "btn": "Customer Reviews",
+              "btn_url": "https://select.finology.in/broker/angel-one/reviews",
+              "_type": "col_12"
+            },
+            {
+              "card": "Upstox Customer Reviews",
+              "card_body": "Upstox Customer Reviews",
+              "d_flex": "Upstox Customer Reviews",
+              "fs_125": "Upstox",
+              "btn": "Customer Reviews",
+              "btn_url": "https://select.finology.in/broker/upstox/reviews",
+              "_type": "col_12"
+            },
+            {
+              "card": "ICICI Direct Customer Reviews",
+              "card_body": "ICICI Direct Customer Reviews",
+              "d_flex": "ICICI Direct Customer Reviews",
+              "fs_125": "ICICI Direct",
+              "btn": "Customer Reviews",
+              "btn_url": "https://select.finology.in/broker/icici-direct/reviews",
+              "_type": "col_12"
+            },
+            {
+              "card": "HDFC Securities Customer Reviews",
+              "card_body": "HDFC Securities Customer Reviews",
+              "d_flex": "HDFC Securities Customer Reviews",
+              "fs_125": "HDFC Securities",
+              "btn": "Customer Reviews",
+              "btn_url": "https://select.finology.in/broker/hdfc-securities/reviews",
+              "_type": "col_12"
+            },
+            {
+              "card": "Kotak Securities Customer Reviews",
+              "card_body": "Kotak Securities Customer Reviews",
+              "d_flex": "Kotak Securities Customer Reviews",
+              "fs_125": "Kotak Securities",
+              "btn": "Customer Reviews",
+              "btn_url": "https://select.finology.in/broker/kotak-securities/reviews",
+              "_type": "col_12"
+            },
+            {
+              "card": "Motilal Oswal Customer Reviews",
+              "card_body": "Motilal Oswal Customer Reviews",
+              "d_flex": "Motilal Oswal Customer Reviews",
+              "fs_125": "Motilal Oswal",
+              "btn": "Customer Reviews",
+              "btn_url": "https://select.finology.in/broker/motilal-oswal/reviews",
+              "_type": "col_12"
+            },
+            {
+              "card": "Paytm Money Customer Reviews",
+              "card_body": "Paytm Money Customer Reviews",
+              "d_flex": "Paytm Money Customer Reviews",
+              "fs_125": "Paytm Money",
+              "btn": "Customer Reviews",
+              "btn_url": "https://select.finology.in/broker/paytm-money/reviews",
+              "_type": "col_12"
+            },
+            {
+              "card": "Mirae Asset Sharekhan Customer Reviews",
+              "card_body": "Mirae Asset Sharekhan Customer Reviews",
+              "d_flex": "Mirae Asset Sharekhan Customer Reviews",
+              "fs_125": "Mirae Asset Sharekhan",
+              "btn": "Customer Reviews",
+              "btn_url": "https://select.finology.in/broker/mirae-asset-sharekhan/reviews",
+              "_type": "col_12"
+            },
+            {
+              "card": "5paisa Customer Reviews",
+              "card_body": "5paisa Customer Reviews",
+              "d_flex": "5paisa Customer Reviews",
+              "fs_125": "5paisa",
+              "btn": "Customer Reviews",
+              "btn_url": "https://select.finology.in/broker/5paisa/reviews",
+              "_type": "col_12"
+            },
+            {
+              "card": "IIFL Customer Reviews",
+              "card_body": "IIFL Customer Reviews",
+              "d_flex": "IIFL Customer Reviews",
+              "fs_125": "IIFL",
+              "btn": "Customer Reviews",
+              "btn_url": "https://select.finology.in/broker/iifl/reviews",
+              "_type": "col_12"
+            },
+            {
+              "card": "Axis Direct Customer Reviews",
+              "card_body": "Axis Direct Customer Reviews",
+              "d_flex": "Axis Direct Customer Reviews",
+              "fs_125": "Axis Direct",
+              "btn": "Customer Reviews",
+              "btn_url": "https://select.finology.in/broker/axis-direct/reviews",
+              "_type": "col_12"
+            },
+            {
+              "card": "Dhan Customer Reviews",
+              "card_body": "Dhan Customer Reviews",
+              "d_flex": "Dhan Customer Reviews",
+              "fs_125": "Dhan",
+              "btn": "Customer Reviews",
+              "btn_url": "https://select.finology.in/broker/dhan/reviews",
+              "_type": "col_12"
+            },
+            {
+              "card": "Choice Customer Reviews",
+              "card_body": "Choice Customer Reviews",
+              "d_flex": "Choice Customer Reviews",
+              "fs_125": "Choice",
+              "btn": "Customer Reviews",
+              "btn_url": "https://select.finology.in/broker/choice/reviews",
+              "_type": "col_12"
+            },
+            {
+              "card": "Nuvama Customer Reviews",
+              "card_body": "Nuvama Customer Reviews",
+              "d_flex": "Nuvama Customer Reviews",
+              "fs_125": "Nuvama",
+              "btn": "Customer Reviews",
+              "btn_url": "https://select.finology.in/broker/nuvama/reviews",
+              "_type": "col_12"
+            },
+            {
+              "card": "FYERS Customer Reviews",
+              "card_body": "FYERS Customer Reviews",
+              "d_flex": "FYERS Customer Reviews",
+              "fs_125": "FYERS",
+              "btn": "Customer Reviews",
+              "btn_url": "https://select.finology.in/broker/fyers/reviews",
+              "_type": "col_12"
+            },
+            {
+              "card": "m.Stock Customer Reviews",
+              "card_body": "m.Stock Customer Reviews",
+              "d_flex": "m.Stock Customer Reviews",
+              "fs_125": "m.Stock",
+              "btn": "Customer Reviews",
+              "btn_url": "https://select.finology.in/broker/mstock/reviews",
+              "_type": "col_12"
+            },
+            {
+              "card": "Alice Blue Customer Reviews",
+              "card_body": "Alice Blue Customer Reviews",
+              "d_flex": "Alice Blue Customer Reviews",
+              "fs_125": "Alice Blue",
+              "btn": "Customer Reviews",
+              "btn_url": "https://select.finology.in/broker/alice-blue/reviews",
+              "_type": "col_12"
+            },
+            {
+              "card": "Anand Rathi Customer Reviews",
+              "card_body": "Anand Rathi Customer Reviews",
+              "d_flex": "Anand Rathi Customer Reviews",
+              "fs_125": "Anand Rathi",
+              "btn": "Customer Reviews",
+              "btn_url": "https://select.finology.in/broker/anand-rathi/reviews",
+              "_type": "col_12"
+            },
+            {
+              "card": "Shoonya Customer Reviews",
+              "card_body": "Shoonya Customer Reviews",
+              "d_flex": "Shoonya Customer Reviews",
+              "fs_125": "Shoonya",
+              "btn": "Customer Reviews",
+              "btn_url": "https://select.finology.in/broker/shoonya/reviews",
+              "_type": "col_12"
+            },
+            {
+              "card": "Samco Customer Reviews",
+              "card_body": "Samco Customer Reviews",
+              "d_flex": "Samco Customer Reviews",
+              "fs_125": "Samco",
+              "btn": "Customer Reviews",
+              "btn_url": "https://select.finology.in/broker/samco/reviews",
+              "_type": "col_12"
+            },
+            {
+              "card": "Bajaj Broking Customer Reviews",
+              "card_body": "Bajaj Broking Customer Reviews",
+              "d_flex": "Bajaj Broking Customer Reviews",
+              "fs_125": "Bajaj Broking",
+              "btn": "Customer Reviews",
+              "btn_url": "https://select.finology.in/broker/bajaj-broking/reviews",
+              "_type": "col_12"
+            },
+            {
+              "card": "TradeSmart Online Customer Reviews",
+              "card_body": "TradeSmart Online Customer Reviews",
+              "d_flex": "TradeSmart Online Customer Reviews",
+              "fs_125": "TradeSmart Online",
+              "btn": "Customer Reviews",
+              "btn_url": "https://select.finology.in/broker/tradesmart-online/reviews",
+              "_type": "col_12"
+            },
+            {
+              "card": "Stoxkart Customer Reviews",
+              "card_body": "Stoxkart Customer Reviews",
+              "d_flex": "Stoxkart Customer Reviews",
+              "fs_125": "Stoxkart",
+              "btn": "Customer Reviews",
+              "btn_url": "https://select.finology.in/broker/stoxkart/reviews",
+              "_type": "col_12"
+            }
+          ]
+        }
+      ]
     },
     {
+      "heading": "Brokers Reviews",
+      "level": "h2",
+      "content": [
+        {
+          "type": "text",
+          "value": "Think finding the best broker is difficult? Well, it doesn't have to be. Our collection of customer reviews makes it easy. So go ahead and choose a broker!"
+        }
+      ]
+    },
+    {
+      "heading": "Stoxkart",
+      "level": "h4",
+      "content": [
+        {
+          "type": "text",
+          "value": "Select understands market trends and users' temperaments. That's why you can never go wrong with it."
+        },
+        {
+          "type": "block_list",
+          "block_type": "col_6",
+          "items": [
+            {
+              "text_white": "Finology",
+              "d_block": "Finology Subscriptions",
+              "d_block_url": "https://insider.finology.in",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Select",
+              "d_block": "Find My Broker",
+              "d_block_url": "https://select.finology.in/app/account/my-rewards",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Credit Card",
+              "d_block": "Application Status",
+              "d_block_url": "https://select.finology.in/credit-card-application-status",
+              "_type": "col_6"
+            },
+            {
+              "text_white": "Help",
+              "d_block": "Stock Market Glossary",
+              "d_block_url": "https://select.finology.in/broker/faq",
+              "_type": "col_6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Help",
+      "level": "h5",
+      "content": [
+        {
+          "type": "text",
+          "value": "Follow us:"
+        },
+        {
+          "type": "block_list",
+          "block_type": "small",
+          "items": [
+            {
+              "strong": "Investment Advisory Disclosure:",
+              "_type": "small"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why Select?",
       "level": "h6",
-      "text": "Why Select?"
-    }
-  ],
-  "paragraphs": [
-    "Make sure you know everything about your broker. Including how users feel about it. Check out all the reviews users have about a particular broker.",
-    "Think finding the best broker is difficult? Well, it doesn't have to be. Our collection of customer reviews makes it easy. So go ahead and choose a broker!",
-    "Select understands market trends and users' temperaments. That's why you can never go wrong with it.",
-    "Follow us:",
-    "Informed decision-making on your part is Select's utmost priority. That's why it works as a one-stop shop with multiple money-saving verticals for you. With credible data, technically advanced tools and independent reviews, Select eases the selection process in your major money matters.",
-    "Investment Advisory Disclosure:",
-    "In terms of the regulatory requirements, you as a user can either avail of our distribution/facilitation services or investment advisory services and not both. The Company shall make all endeavours to ensure segregation of the distribution and advisory activities by not offering both to the same user by placing appropriate post-login disablement/accessibility blocking checks on the website.",
-    "However, as a user, it is your responsibility not to subscribe to / avail of the distribution services of this platform in case any of the following is a user of our group company’s product “Finology Reserve” -",
-    "• You yourself;",
-    "• Your dependent family member (i.e. your spouse, parents or children who invest using your money); or",
-    "• family members on whom you are dependent (i.e. spouse, parents or children whose money you invest)",
-    "At any point in time, if it is found that you have been availing services of “SELECT” and ”RESERVE” or any other advisory product, together in any of the manner specified above, then in that case the company (including its group companies) have the sole right to decide upon stopping any one service immediately.",
-    "Select is a platform of Finology Technologies Private Limited. | © 2026 All Rights Reserved. Disclaimer | Terms | Privacy"
-  ],
-  "links": [
-    {
-      "text": null,
-      "href": "https://select.finology.in/"
-    },
-    {
-      "text": "All Stock Brokers",
-      "href": "https://select.finology.in/broker"
-    },
-    {
-      "text": "Find My Broker",
-      "href": "https://select.finology.in/broker/find"
-    },
-    {
-      "text": "Broker Comparison",
-      "href": "https://select.finology.in/broker/compare"
-    },
-    {
-      "text": "Brokerage Calculators",
-      "href": "https://select.finology.in/broker/calculator"
-    },
-    {
-      "text": "Demat Account",
-      "href": "https://select.finology.in/broker/demat-account-opening"
-    },
-    {
-      "text": "Brokerage Comparison",
-      "href": "https://select.finology.in/broker/brokerage-comparison"
-    },
-    {
-      "text": "Broker Customer Reviews",
-      "href": "https://select.finology.in/broker/broker-customer-reviews"
-    },
-    {
-      "text": "Stock Market Glossary",
-      "href": "https://select.finology.in/broker/glossary"
-    },
-    {
-      "text": "All Credit Cards",
-      "href": "https://select.finology.in/credit-card"
-    },
-    {
-      "text": "Card Genie",
-      "href": "https://select.finology.in/card-genie"
-    },
-    {
-      "text": "Card Issuers",
-      "href": "https://select.finology.in/credit-card-issuer"
-    },
-    {
-      "text": "Card Comparison",
-      "href": "https://select.finology.in/compare-credit-card"
-    },
-    {
-      "text": "Application Status",
-      "href": "https://select.finology.in/credit-card-application-status"
-    },
-    {
-      "text": "Credit Card Calculators",
-      "href": "https://select.finology.in/credit-card/calculators"
-    },
-    {
-      "text": "Credit Card Glossary",
-      "href": "https://select.finology.in/credit-card-glossary"
-    },
-    {
-      "text": "Check Credit Score",
-      "href": "https://select.finology.in/check-credit-score"
-    },
-    {
-      "text": "Discover",
-      "href": "https://select.finology.in/articles"
-    },
-    {
-      "text": "Account",
-      "href": "https://select.finology.in/app/account/my-brokers"
-    },
-    {
-      "text": "Select",
-      "href": "https://select.finology.in"
-    },
-    {
-      "text": "Customer Reviews",
-      "href": "https://select.finology.in/broker/groww/reviews"
-    },
-    {
-      "text": "Customer Reviews",
-      "href": "https://select.finology.in/broker/zerodha/reviews"
-    },
-    {
-      "text": "Customer Reviews",
-      "href": "https://select.finology.in/broker/angel-one/reviews"
-    },
-    {
-      "text": "Customer Reviews",
-      "href": "https://select.finology.in/broker/upstox/reviews"
-    },
-    {
-      "text": "Customer Reviews",
-      "href": "https://select.finology.in/broker/icici-direct/reviews"
-    },
-    {
-      "text": "Customer Reviews",
-      "href": "https://select.finology.in/broker/hdfc-securities/reviews"
-    },
-    {
-      "text": "Customer Reviews",
-      "href": "https://select.finology.in/broker/kotak-securities/reviews"
-    },
-    {
-      "text": "Customer Reviews",
-      "href": "https://select.finology.in/broker/motilal-oswal/reviews"
-    },
-    {
-      "text": "Customer Reviews",
-      "href": "https://select.finology.in/broker/paytm-money/reviews"
-    },
-    {
-      "text": "Customer Reviews",
-      "href": "https://select.finology.in/broker/mirae-asset-sharekhan/reviews"
-    },
-    {
-      "text": "Customer Reviews",
-      "href": "https://select.finology.in/broker/5paisa/reviews"
-    },
-    {
-      "text": "Customer Reviews",
-      "href": "https://select.finology.in/broker/iifl/reviews"
-    },
-    {
-      "text": "Customer Reviews",
-      "href": "https://select.finology.in/broker/axis-direct/reviews"
-    },
-    {
-      "text": "Customer Reviews",
-      "href": "https://select.finology.in/broker/dhan/reviews"
-    },
-    {
-      "text": "Customer Reviews",
-      "href": "https://select.finology.in/broker/choice/reviews"
-    },
-    {
-      "text": "Customer Reviews",
-      "href": "https://select.finology.in/broker/nuvama/reviews"
-    },
-    {
-      "text": "Customer Reviews",
-      "href": "https://select.finology.in/broker/fyers/reviews"
-    },
-    {
-      "text": "Customer Reviews",
-      "href": "https://select.finology.in/broker/mstock/reviews"
-    },
-    {
-      "text": "Customer Reviews",
-      "href": "https://select.finology.in/broker/alice-blue/reviews"
-    },
-    {
-      "text": "Customer Reviews",
-      "href": "https://select.finology.in/broker/anand-rathi/reviews"
-    },
-    {
-      "text": "Customer Reviews",
-      "href": "https://select.finology.in/broker/shoonya/reviews"
-    },
-    {
-      "text": "Customer Reviews",
-      "href": "https://select.finology.in/broker/samco/reviews"
-    },
-    {
-      "text": "Customer Reviews",
-      "href": "https://select.finology.in/broker/bajaj-broking/reviews"
-    },
-    {
-      "text": "Customer Reviews",
-      "href": "https://select.finology.in/broker/tradesmart-online/reviews"
-    },
-    {
-      "text": "Customer Reviews",
-      "href": "https://select.finology.in/broker/stoxkart/reviews"
-    },
-    {
-      "text": "Finology Subscriptions",
-      "href": "https://www.finology.in/subscribe"
-    },
-    {
-      "text": "Recipe",
-      "href": "https://recipe.finology.in"
-    },
-    {
-      "text": "Quest",
-      "href": "https://quest.finology.in"
-    },
-    {
-      "text": "Ticker",
-      "href": "https://ticker.finology.in"
-    },
-    {
-      "text": "Insider",
-      "href": "https://insider.finology.in"
-    },
-    {
-      "text": "My Rewards",
-      "href": "https://select.finology.in/app/account/my-rewards"
-    },
-    {
-      "text": "Methodology",
-      "href": "https://select.finology.in/methodology"
-    },
-    {
-      "text": "FAQs",
-      "href": "https://select.finology.in/broker/faq"
-    },
-    {
-      "text": null,
-      "href": "https://twitter.com/Select_Finology"
-    },
-    {
-      "text": null,
-      "href": "https://facebook.com/myfinology"
-    },
-    {
-      "text": null,
-      "href": "https://www.instagram.com/select_finology/"
-    },
-    {
-      "text": null,
-      "href": "https://youtube.com/pranjalkamra"
-    },
-    {
-      "text": "Disclaimer",
-      "href": "https://select.finology.in/disclaimer"
-    },
-    {
-      "text": "Terms",
-      "href": "https://www.finology.in/terms"
-    },
-    {
-      "text": "Privacy",
-      "href": "https://www.finology.in/privacy"
+      "content": [
+        {
+          "type": "text",
+          "value": "Informed decision-making on your part is Select's utmost priority. That's why it works as a one-stop shop with multiple money-saving verticals for you. With credible data, technically advanced tools and independent reviews, Select eases the selection process in your major money matters."
+        },
+        {
+          "type": "text",
+          "value": "Investment Advisory Disclosure:"
+        },
+        {
+          "type": "text",
+          "value": "In terms of the regulatory requirements, you as a user can either avail of our distribution/facilitation services or investment advisory services and not both. The Company shall make all endeavours to ensure segregation of the distribution and advisory activities by not offering both to the same user by placing appropriate post-login disablement/accessibility blocking checks on the website."
+        },
+        {
+          "type": "text",
+          "value": "However, as a user, it is your responsibility not to subscribe to / avail of the distribution services of this platform in case any of the following is a user of our group company’s product “Finology Reserve” -"
+        },
+        {
+          "type": "text",
+          "value": "• You yourself;"
+        },
+        {
+          "type": "text",
+          "value": "• Your dependent family member (i.e. your spouse, parents or children who invest using your money); or"
+        },
+        {
+          "type": "text",
+          "value": "• family members on whom you are dependent (i.e. spouse, parents or children whose money you invest)"
+        },
+        {
+          "type": "text",
+          "value": "At any point in time, if it is found that you have been availing services of “SELECT” and ”RESERVE” or any other advisory product, together in any of the manner specified above, then in that case the company (including its group companies) have the sole right to decide upon stopping any one service immediately."
+        },
+        {
+          "type": "text",
+          "value": "Select is a platform of Finology Technologies Private Limited. | © 2026 All Rights Reserved. Disclaimer | Terms | Privacy"
+        }
+      ]
     }
   ],
   "images": [
-    {
-      "alt": null,
-      "src": "https://www.facebook.com/tr?id=230598415012625&ev=PageView&noscript=1"
-    },
     {
       "alt": null,
       "src": "https://select.finology.in/images/New-Select-Logo.svg?v=YBEVj54F0AmQi38ASk_Cr9CRQR3-kI-wBq2BgkwUzYI"
@@ -524,36 +531,6 @@
     }
   ],
   "tables": [],
-  "lists": [
-    {
-      "type": "ul",
-      "items": [
-        "Home (current)",
-        "Brokers All Stock Brokers Find My Broker Broker Comparison Brokerage Calculators Demat Account Brokerage Comparison Broker Customer Reviews Stock Market Glossary",
-        "Credit Cards All Credit Cards Card Genie Card Issuers Card Comparison Application Status Credit Card Calculators Credit Card Glossary Check Credit Score",
-        "Discover",
-        "Account"
-      ]
-    },
-    {
-      "type": "ol",
-      "items": [
-        "Select >",
-        "Stock Brokers >",
-        "Broker Customer Reviews"
-      ]
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Individual Customer Reviews",
-        "Overall ratings",
-        "Feature-wise ratings"
-      ]
-    }
-  ],
-  "structured_data": [
-    "{\r\n\t\t\t\t\"@context\": \"https://schema.org\",\r\n\t\t\t\t\"@type\": \"WebPage\",\r\n\t\t\t\t\"name\": \"\",\r\n\t\t\t\t\"description\": \"\",\r\n\t\t\t\t\"url\": \"https://select.finology.in/broker/broker-customer-reviews\",\r\n\t\t\t\t\"publisher\": {\r\n\t\t\t\t\t\"@type\": \"Organization\",\r\n\t\t\t\t\t\"name\": \"Finology Select\",\r\n\t\t\t\t\t\"url\": \"https://select.finology.in/\",\r\n\t\t\t\t\t\"logo\": {\r\n\t\t\t\t\t\t\"@type\": \"ImageObject\",\r\n\t\t\t\t\t\t\"contentUrl\": \"https://select.finology.in/images/New-Select-Logo.svg\"\r\n\t\t\t\t\t}\r\n\t\t\t\t}\r\n\t\t\t}"
-  ],
-  "canonical_url": "https://select.finology.in/broker/broker-customer-reviews"
+  "structured_data": [],
+  "canonical_url": null
 }
